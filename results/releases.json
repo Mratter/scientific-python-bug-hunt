@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-11-27T19:08:12.229216+00:00",
+  "releases": {
+    "torch": {
+      "version": "2.15.0",
+      "url": "https://pypi.org/pypi/torch/json"
+    },
+    "onnx": {
+      "version": "1.23.2",
+      "url": "https://pypi.org/pypi/onnx/json"
+    },
+    "onnxruntime": {
+      "version": "1.32.0",
+      "url": "https://pypi.org/pypi/onnxruntime/json"
+    },
+    "gymnasium": {
+      "version": "1.4.0",
+      "url": "https://pypi.org/pypi/gymnasium/json"
+    },
+    "stable-baselines3": {
+      "version": "2.9.2",
+      "url": "https://pypi.org/pypi/stable-baselines3/json"
+    },
+    "xgboost": {
+      "version": "3.4.1",
+      "url": "https://pypi.org/pypi/xgboost/json"
+    },
+    "numpy": {
+      "version": "2.5.5",
+      "url": "https://pypi.org/pypi/numpy/json"
+    },
+    "h3": {
+      "version": "4.5.1",
+      "url": "https://pypi.org/pypi/h3/json"
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "url": "https://pypi.org/pypi/scipy/json"
+    },
+    "scikit-learn": {
+      "version": "1.9.1",
+      "url": "https://pypi.org/pypi/scikit-learn/json"
+    }
+  }
+}

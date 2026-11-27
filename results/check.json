@@ -1,0 +1,345 @@
+{
+  "checked_at": "2026-11-27T19:47:45.930555+00:00",
+  "release_snapshot": "2026-11-27T19:08:12.229216+00:00",
+  "environments_passed": 17,
+  "environments_expected": 20,
+  "candidates": {
+    "generated": 0,
+    "queued": 0,
+    "uncertain": 0,
+    "security": 0,
+    "rejected": 0,
+    "rejected_by_reason": {}
+  },
+  "environments": {
+    "torch-release": {
+      "status": "probe failed",
+      "exit_code": 1,
+      "reason": [
+        "ModuleNotFoundError: No module named 'torch'"
+      ]
+    },
+    "torch-dev": {
+      "python": "3.12.13",
+      "runtime_version": "2.16.0.dev20261127+cu132",
+      "distribution": "torch",
+      "version": "2.16.0.dev20261127+cu132",
+      "record_sha256": "04c092bec326f9aa98c9271dd3accecb7578903b9a7e1dff3d302c917caafd67",
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.2",
+        "cuda-pathfinder": "1.9.0",
+        "cuda-toolkit": "13.2.2",
+        "filelock": "4.2.12",
+        "flatbuffers": "25.12.19",
+        "fsspec": "2026.9.0",
+        "ml_dtypes": "0.7.0",
+        "mpmath": "1.3.0",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "nvidia-cublas": "13.4.1.3",
+        "nvidia-cuda-cupti": "13.2.86",
+        "nvidia-cuda-nvrtc": "13.2.86",
+        "nvidia-cuda-runtime": "13.2.86",
+        "nvidia-cudnn-cu13": "9.28.1.4",
+        "nvidia-cufft": "12.2.0.57",
+        "nvidia-curand": "10.4.2.66",
+        "nvidia-cusolver": "12.2.0.11",
+        "nvidia-cusparse": "12.7.10.12",
+        "nvidia-cusparselt-cu13": "0.8.1.post1",
+        "nvidia-nvjitlink": "13.5.37",
+        "nvidia-nvtx": "13.2.86",
+        "onnx": "1.23.2",
+        "onnx-ir": "1.1.0",
+        "onnxruntime": "1.32.0",
+        "onnxscript": "0.7.2",
+        "packaging": "25.0",
+        "protobuf": "6.32.1",
+        "setuptools": "78.1.0",
+        "sympy": "1.14.0",
+        "torch": "2.16.0.dev20261127+cu132",
+        "typing_extensions": "4.16.0"
+      },
+      "git_revision": "e603b97c7ee0ca79dd3880c6eb84033f0eff2f77",
+      "cuda": "13.2",
+      "device": "NVIDIA GeForce RTX 3050",
+      "smoke": "cpu == cuda, eager == ONNX Runtime for float32 [2, 3] + itself",
+      "status": "passed"
+    },
+    "onnx-release": {
+      "python": "3.12.13",
+      "runtime_version": "1.23.2",
+      "distribution": "onnx",
+      "version": "1.23.2",
+      "record_sha256": "e915b8bd36dd5b55aa6b0dc9e3cd9e3f6132e539cbbd3a2eabd63d308a68cea0",
+      "packages": {
+        "ml_dtypes": "0.7.0",
+        "numpy": "2.5.5",
+        "onnx": "1.23.2",
+        "protobuf": "7.36.2",
+        "typing_extensions": "4.16.0"
+      },
+      "status": "passed"
+    },
+    "onnx-dev": {
+      "python": "3.12.13",
+      "runtime_version": "1.24.0.dev20261123",
+      "distribution": "onnx-weekly",
+      "version": "1.24.0.dev20261123",
+      "record_sha256": "200e8c87de9c48af96ee2139c3e0a1e7fbcd2136d48686d95ebe59ea15459c6c",
+      "packages": {
+        "ml_dtypes": "0.7.0",
+        "numpy": "2.5.5",
+        "onnx-weekly": "1.24.0.dev20261123",
+        "protobuf": "7.36.2"
+      },
+      "status": "passed"
+    },
+    "onnxruntime-release": {
+      "python": "3.12.13",
+      "runtime_version": "1.32.0",
+      "distribution": "onnxruntime",
+      "version": "1.32.0",
+      "record_sha256": "66b230a77d04d9bcf80917bf39bacff478e05c77a899fa8bb90036e08e825ce5",
+      "packages": {
+        "flatbuffers": "25.12.19",
+        "numpy": "2.5.5",
+        "onnxruntime": "1.32.0",
+        "packaging": "26.4",
+        "protobuf": "7.36.2"
+      },
+      "providers": [
+        "AzureExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "status": "passed"
+    },
+    "onnxruntime-dev": {
+      "status": "probe failed",
+      "exit_code": 1,
+      "reason": [
+        "ModuleNotFoundError: No module named 'onnxruntime'"
+      ]
+    },
+    "gymnasium-release": {
+      "python": "3.12.13",
+      "runtime_version": "1.4.0",
+      "distribution": "gymnasium",
+      "version": "1.4.0",
+      "record_sha256": "c5f618a651ec7952ced8267dc1e74162284996242871453c712cf84878ade51f",
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "cloudpickle": "3.1.3",
+        "gymnasium": "1.4.0",
+        "numpy": "2.5.5",
+        "typing_extensions": "4.16.0"
+      },
+      "status": "passed"
+    },
+    "gymnasium-dev": {
+      "python": "3.12.13",
+      "runtime_version": "1.4.0",
+      "distribution": "gymnasium",
+      "version": "1.4.0",
+      "record_sha256": "a22a9a044a95d3fde2787b8039592061a9f66a7329bf47091e928ca3c8769b65",
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "cloudpickle": "3.1.3",
+        "gymnasium": "1.4.0",
+        "numpy": "2.5.5",
+        "typing_extensions": "4.16.0"
+      },
+      "checkout": "Gymnasium",
+      "checkout_head": "36698b07d82b2c7018952e4939cb6b1906957c3c",
+      "status": "passed"
+    },
+    "stable-baselines3-release": {
+      "python": "3.12.13",
+      "runtime_version": "2.9.2",
+      "distribution": "stable-baselines3",
+      "version": "2.9.2",
+      "record_sha256": "3ded92ff901aeb102f746ad627b4b375f37b794d4debb6e518b343ef9b1dcefb",
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "cloudpickle": "3.1.3",
+        "filelock": "4.2.4",
+        "fsspec": "2026.9.0",
+        "gymnasium": "1.4.0",
+        "mpmath": "1.3.0",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "setuptools": "78.1.0",
+        "stable_baselines3": "2.9.2",
+        "sympy": "1.14.0",
+        "torch": "2.15.0+cpu",
+        "typing_extensions": "4.16.0"
+      },
+      "status": "passed"
+    },
+    "stable-baselines3-dev": {
+      "python": "3.12.13",
+      "runtime_version": "2.9.2",
+      "distribution": "stable-baselines3",
+      "version": "2.9.2",
+      "record_sha256": "72f96f8c5d2064a9c886c81616daa44d0dade0340686533e25897b65326bbc5e",
+      "packages": {
+        "Farama-Notifications": "0.0.6",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "cloudpickle": "3.1.3",
+        "filelock": "4.2.4",
+        "fsspec": "2026.9.0",
+        "gymnasium": "1.4.0",
+        "mpmath": "1.3.0",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "setuptools": "78.1.0",
+        "stable_baselines3": "2.9.2",
+        "sympy": "1.14.0",
+        "torch": "2.15.0+cpu",
+        "typing_extensions": "4.16.0"
+      },
+      "checkout": "stable-baselines3",
+      "checkout_head": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+      "status": "passed"
+    },
+    "xgboost-release": {
+      "python": "3.12.13",
+      "runtime_version": "3.4.1",
+      "distribution": "xgboost",
+      "version": "3.4.1",
+      "record_sha256": "653935f0f69200df930dfe2b0f4dc72b8490dd6d19f9295362dc76985c8f38bf",
+      "packages": {
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "xgboost": "3.4.1"
+      },
+      "status": "passed"
+    },
+    "xgboost-dev": {
+      "python": "3.12.13",
+      "runtime_version": "3.5.0-dev",
+      "distribution": "xgboost",
+      "version": "3.5.0.dev0",
+      "record_sha256": "2133424b00466acb8dd50ac5b0429dd6047914faef5f8529b61b06d8a381d42e",
+      "packages": {
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "xgboost": "3.5.0.dev0"
+      },
+      "source": {
+        "url": "https://s3-us-west-2.amazonaws.com/xgboost-nightly-builds/master/4b6dcbabfba325f9b827c518d367dcadda95c93d/xgboost-3.5.0.dev0-py3-none-win_amd64.whl",
+        "archive_info": {}
+      },
+      "status": "passed"
+    },
+    "numpy-release": {
+      "python": "3.12.13",
+      "runtime_version": "2.5.5",
+      "distribution": "numpy",
+      "version": "2.5.5",
+      "record_sha256": "edb87d1347d13a87543b51c8db8a628f5861d0102c79882bc4216955391164d1",
+      "packages": {
+        "numpy": "2.5.5"
+      },
+      "git_revision": "afcbc6d21a88a7b59c5bfe115198e24ed51b3dae",
+      "status": "passed"
+    },
+    "numpy-dev": {
+      "python": "3.12.13",
+      "runtime_version": "2.6.0.dev0+git20261124.dbc9d8f",
+      "distribution": "numpy",
+      "version": "2.6.0.dev0",
+      "record_sha256": "5d980dcfb78ddf9ef3bae17424fe663b2796677c9caba7e66e23fbaf57ce78f5",
+      "packages": {
+        "numpy": "2.6.0.dev0"
+      },
+      "git_revision": "dbc9d8fb64dfd288cb59c7cdb225d5c693130759",
+      "status": "passed"
+    },
+    "h3-release": {
+      "python": "3.12.13",
+      "runtime_version": "4.5.1",
+      "distribution": "h3",
+      "version": "4.5.1",
+      "record_sha256": "2a228d63cad7a1f342510a38a100416030f3b365c1cca0aa153f23493626b23a",
+      "packages": {
+        "h3": "4.5.1"
+      },
+      "versions": {
+        "c": "4.5.0",
+        "python": "4.5.1"
+      },
+      "status": "passed"
+    },
+    "h3-dev": {
+      "status": "probe failed",
+      "exit_code": 1,
+      "reason": [
+        "SyntaxError: invalid syntax"
+      ]
+    },
+    "scipy-release": {
+      "python": "3.12.13",
+      "runtime_version": "1.18.1",
+      "distribution": "scipy",
+      "version": "1.18.1",
+      "record_sha256": "483f156162db81c9305e925f7af6edc03b6a603d219aa8e5affbb163d24fba11",
+      "packages": {
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+      },
+      "git_revision": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+      "status": "passed"
+    },
+    "scipy-dev": {
+      "python": "3.12.13",
+      "runtime_version": "2.0.0.dev0+git20261116.287d3f4",
+      "distribution": "scipy",
+      "version": "2.0.0.dev0",
+      "record_sha256": "5bc1d35ba1b6191ea22a1a5960b9de8d7944bbcf9ee0aaca791b9901bb45933e",
+      "packages": {
+        "numpy": "2.6.0.dev0",
+        "scipy": "2.0.0.dev0"
+      },
+      "git_revision": "287d3f49141351197aaf9142384307687469ea32",
+      "status": "passed"
+    },
+    "scikit-learn-release": {
+      "python": "3.12.13",
+      "runtime_version": "1.9.1",
+      "distribution": "scikit-learn",
+      "version": "1.9.1",
+      "record_sha256": "ad137ba2f94d9878fb1a671798105a9a1128bec75e78be0b125316d0dd70991e",
+      "packages": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.5.5",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "status": "passed"
+    },
+    "scikit-learn-dev": {
+      "python": "3.12.13",
+      "runtime_version": "1.10.dev0",
+      "distribution": "scikit-learn",
+      "version": "1.10.dev0",
+      "record_sha256": "4ff398d85acc8791b017a4fc7fde58b48affce93c01a7b9870c74c8b470a92ed",
+      "packages": {
+        "cloudpickle": "3.1.3",
+        "joblib": "1.6.0",
+        "narwhals": "2.29.0",
+        "numpy": "2.6.0.dev0",
+        "scikit-learn": "1.10.dev0",
+        "scipy": "2.0.0.dev0",
+        "threadpoolctl": "3.8.0"
+      },
+      "status": "passed"
+    }
+  }
+}

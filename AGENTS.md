@@ -33,8 +33,12 @@ A candidate enters the queue only when all of these hold:
 
 Anything short of that goes in `queue/_uncertain/` with a note on what is missing.
 
-Crashes in native code that might be memory-safety problems are **not** queued as public
-reports. Put them in `queue/_security/` and note the project's private reporting channel.
+**Correctness only.** This campaign looks for wrong results and for behaviour that
+contradicts the documentation. It is not security research. Do not look for, analyse or
+try to trigger memory-safety problems or anything exploitable, and do not write about how
+a finding could be misused. If a test happens to crash the interpreter, record the input
+and the fact in `queue/_crashes/`, do no further analysis, and move on. The owner decides
+what to do with those.
 
 ## Targets
 
@@ -67,8 +71,7 @@ yield:
 - **M0 Setup.** One isolated environment per library with both the latest release and
   the nightly or main build. For each project write `policies/<library>.md`: how they
   want bugs reported, their contribution rules, any policy on AI-assisted contributions,
-  whether a contributor agreement is required, and their security reporting channel.
-  Quote the source for each.
+  and whether a contributor agreement is required. Quote the source for each.
 - **M1 Harness.** The differential, metamorphic and property-based engines, an automatic
   minimizer, a version matrix runner, and a deduplication tool that searches upstream
   issues read-only.
