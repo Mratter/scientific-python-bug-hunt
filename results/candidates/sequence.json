@@ -1,0 +1,8 @@
+{
+  "id": "sequence",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "Gymnasium PR #1693 covers the same empty stacked Sequence operation.",
+  "searches": "results/searches/sequence.json"
+}

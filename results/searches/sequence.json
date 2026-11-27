@@ -1,0 +1,87 @@
+{
+  "at": "2026-11-27T19:48:31.777280+00:00",
+  "searches": [
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Sequence stacked empty",
+      "kind": "issues",
+      "url": "https://api.github.com/search/issues?q=repo%3AFarama-Foundation%2FGymnasium+Sequence+stacked+empty&per_page=100&page=1",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Correct Sequence sampling-length type annotations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1797"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693"
+        },
+        {
+          "title": "[Proposal] Add strict type hinting for core.py and spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/9"
+        },
+        {
+          "title": "Handle empty Dict and Tuple spaces when flattening",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1800"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Sequence \"length\" \"stack\"",
+      "kind": "issues",
+      "url": "https://api.github.com/search/issues?q=repo%3AFarama-Foundation%2FGymnasium+Sequence+%22length%22+%22stack%22&per_page=100&page=1",
+      "total": 8,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Correct Sequence sampling-length type annotations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1797"
+        },
+        {
+          "title": "[Proposal] Add strict type hinting for core.py and spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/9"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693"
+        },
+        {
+          "title": "[Bug Report] Sequence(stack=True).contains raises for non-batch inputs instead of returning False",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1754"
+        },
+        {
+          "title": "Handle empty Dict and Tuple spaces when flattening",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1800"
+        },
+        {
+          "title": "Fix AsyncVectorEnv NEXT_STEP autoreset reward/done dtypes",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1643"
+        },
+        {
+          "title": "[Bug Report] FlattenObservation is not working with Sequence space as expected",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1454"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Sequence empty committer-date:>=2025-11-27",
+      "kind": "commits",
+      "url": "https://api.github.com/search/commits?q=repo%3AFarama-Foundation%2FGymnasium+Sequence+empty+committer-date%3A%3E%3D2025-11-27&per_page=100&page=1",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Sequence stack committer-date:>=2025-11-27",
+      "kind": "commits",
+      "url": "https://api.github.com/search/commits?q=repo%3AFarama-Foundation%2FGymnasium+Sequence+stack+committer-date%3A%3E%3D2025-11-27&per_page=100&page=1",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}
