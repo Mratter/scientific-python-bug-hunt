@@ -19,12 +19,18 @@ def gh_get(endpoint, params):
     cmd = ["gh", "api", "-X", "GET", endpoint]
     for k, v in params.items():
         cmd += ["-f", f"{k}={v}"]
+    err = ""
     for attempt in range(3):
-        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        try:
+            res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=60)
+        except subprocess.TimeoutExpired:
+            err = "gh api timed out after 60 s"
+            continue
         if res.returncode == 0:
             return json.loads(res.stdout), None
+        err = res.stderr.strip()[-300:]
         time.sleep(20 * (attempt + 1))  # search API: 30 requests per minute when signed in
-    return None, res.stderr.strip()[-300:]
+    return None, err
 
 
 def search(repo, kind, terms):

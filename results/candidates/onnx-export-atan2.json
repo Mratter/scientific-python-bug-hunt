@@ -1,0 +1,9 @@
+{
+  "id": "onnx-export-atan2",
+  "library": "torch",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "Exported atan2 (onnxscript torchlib _atan2) ignores the sign of zero and maps every NaN to 0: atan2(1,-0) -> -pi/2, atan2(+0,-1) -> -pi, atan2(nan,1) -> 0. Open PyTorch issue #206626 (2026-11-25) sweeps the same grid and names the same root cause.",
+  "found_by": "scripts/cases_torch.py export_float:atan2 (dev)",
+  "searches": "results/searches/onnx-atan2-signed-zero.json"
+}

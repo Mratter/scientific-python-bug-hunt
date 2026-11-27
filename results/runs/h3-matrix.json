@@ -1,0 +1,42 @@
+{
+  "target": "h3",
+  "suite": "h3",
+  "only": null,
+  "at": "2026-11-27T21:03:59.685692+00:00",
+  "versions": {
+    "release": "4.5.1",
+    "dev": "4.5.1"
+  },
+  "properties": [
+    "api_front_ends_agree",
+    "center_maps_back_to_cell",
+    "compact_uncompact_roundtrip",
+    "disk_is_union_of_rings",
+    "edges_and_vertices",
+    "latlng_cell_containment",
+    "local_ij_roundtrip",
+    "parent_child_consistency",
+    "path_matches_distance"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "compact_uncompact_roundtrip | FlakyFailure | HYPOTHESIS-INTERNAL core.py:2027",
+      "both": false,
+      "property": "compact_uncompact_roundtrip",
+      "error": [
+        "FlakyFailure",
+        "Hypothesis compact_uncompact_roundtrip(seeds=['817e3ffffffffff', '86f160347ffffff'], extra=2) produces unreliable results: Falsified on the first call but did not on a subsequent one (1 sub-exception)"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: compact_uncompact_roundtrip(\n    seeds=['817e3ffffffffff', '86f160347ffffff'],\n    extra=2,\n)",
+          "Failed to reproduce exception. Expected: \nTraceback (most recent call last):\n  File \"E:\\Flagships\\bughunt\\scripts\\cases_h3.py\", line 57, in compact_uncompact_roundtrip\n    cellset = sorted({k for s in seeds for k in h3.cell_to_children(s, r)})\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Flagships\\bughunt\\.envs\\h3-release\\Lib\\site-packages\\h3\\api\\basic_str\\__init__.py\", line 383, in cell_to_children\n    return _out_collection(mv)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Flagships\\bughunt\\.envs\\h3-release\\Lib\\site-packages\\h3\\api\\basic_str\\_convert.py\", line 14, in _out_collection\n    return list(_cy.int_to_str(h) for h in mv)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError\n"
+        ]
+      }
+    }
+  ]
+}

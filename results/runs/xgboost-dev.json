@@ -1,0 +1,64 @@
+{
+  "target": "xgboost",
+  "track": "dev",
+  "suite": "xgboost",
+  "only": null,
+  "at": "2026-11-27T20:56:24.797164+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "hypothesis": "6.135.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "sortedcontainers": "2.4.0",
+      "xgboost": "3.5.0.dev0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "save_load_roundtrips_are_exact",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "prediction_paths_agree",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "shap_contributions_are_additive",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "missing_value_encodings_agree",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "integer_weight_equals_duplication",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "slicing_matches_iteration_range",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "training_is_deterministic",
+      "kind": "hypothesis",
+      "failures": []
+    }
+  ]
+}

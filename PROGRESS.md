@@ -36,6 +36,25 @@ Run `python scripts/check.py` (through `scripts/check.ps1`) for the live tallies
 
 Observation that should steer effort: Gymnasium, PyTorch eager and SB3 trackers are full of recent reports from similar automated campaigns. Almost every failure found so far in those libraries was already reported. Yield is low and duplicates are the main rejection reason.
 
+## Bandwidth (AGENTS.md rule added 2026-11-27, overrides everything)
+
+No new environments; `scripts/local.ps1` now points `UV_CACHE_DIR` at the shared `E:/Flagships/_cache/uv`.
+Budget from the rule onward: at most 200 MB per download, 1 GB in total. This project may not use Modal.
+
+Download log (items over 20 MB):
+- Before the rule, this session: an attempted `torch==2.15.0+cu132` install into `torch-release`
+  (several GB wheel plus CUDA dependencies) ran for about an hour on a slow link and was stopped as soon as
+  the rule arrived. The bytes transferred are unknown, and nothing was installed. Every other install this
+  session was under 20 MB each: Hypothesis, the ORT nightly wheel, onnx, numpy.
+- After the rule: none.
+
+## Waiting for the owner
+
+- **torch-release environment** (empty). It needs `torch==2.15.0` (the CUDA wheel is several GB; the CPU
+  wheel `torch-2.15.0+cpu` is about 200-250 MB) plus onnx/onnxruntime/onnxscript. Without it, PyTorch
+  candidates can be checked only on the nightly, so none can meet the "release and dev" bar. No PyTorch
+  candidate is waiting on it now: all three were duplicates.
+
 ## Next
 
 1. Finish triage of the export run (`results/runs/` and the candidate list), with a three-way check against `onnx.reference`.

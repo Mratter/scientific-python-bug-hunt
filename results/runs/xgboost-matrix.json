@@ -1,0 +1,24 @@
+{
+  "target": "xgboost",
+  "suite": "xgboost",
+  "only": null,
+  "at": "2026-11-27T20:56:24.797695+00:00",
+  "versions": {
+    "release": "3.4.1",
+    "dev": "3.5.0.dev0"
+  },
+  "properties": [
+    "integer_weight_equals_duplication",
+    "missing_value_encodings_agree",
+    "prediction_paths_agree",
+    "save_load_roundtrips_are_exact",
+    "shap_contributions_are_additive",
+    "slicing_matches_iteration_range",
+    "training_is_deterministic"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": []
+}

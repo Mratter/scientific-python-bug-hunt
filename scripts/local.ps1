@@ -1,6 +1,6 @@
 # Dot-source from the repository root before installing or running campaign code.
 $campaignRoot = (Resolve-Path "$PSScriptRoot/..").Path
-$env:UV_CACHE_DIR = "$campaignRoot/.cache/uv"
+$env:UV_CACHE_DIR = "E:/Flagships/_cache/uv"  # shared cache (AGENTS.md, Bandwidth)
 $env:UV_TOOL_DIR = "$campaignRoot/.cache/tools"
 $env:UV_PYTHON_DOWNLOADS = "never"
 $env:UV_LINK_MODE = "hardlink"

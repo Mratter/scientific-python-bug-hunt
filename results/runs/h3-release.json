@@ -1,0 +1,87 @@
+{
+  "target": "h3",
+  "track": "release",
+  "suite": "h3",
+  "only": null,
+  "at": "2026-11-27T21:01:22.816748+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "h3": "4.5.1",
+      "hypothesis": "6.135.0",
+      "numpy": "2.5.5",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "center_maps_back_to_cell",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "parent_child_consistency",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "compact_uncompact_roundtrip",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "HYPOTHESIS-INTERNAL core.py:2027",
+          "error": [
+            "FlakyFailure",
+            "Hypothesis compact_uncompact_roundtrip(seeds=['817e3ffffffffff', '86f160347ffffff'], extra=2) produces unreliable results: Falsified on the first call but did not on a subsequent one (1 sub-exception)"
+          ],
+          "minimal": [
+            "Falsifying example: compact_uncompact_roundtrip(\n    seeds=['817e3ffffffffff', '86f160347ffffff'],\n    extra=2,\n)",
+            "Failed to reproduce exception. Expected: \nTraceback (most recent call last):\n  File \"E:\\Flagships\\bughunt\\scripts\\cases_h3.py\", line 57, in compact_uncompact_roundtrip\n    cellset = sorted({k for s in seeds for k in h3.cell_to_children(s, r)})\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Flagships\\bughunt\\.envs\\h3-release\\Lib\\site-packages\\h3\\api\\basic_str\\__init__.py\", line 383, in cell_to_children\n    return _out_collection(mv)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Flagships\\bughunt\\.envs\\h3-release\\Lib\\site-packages\\h3\\api\\basic_str\\_convert.py\", line 14, in _out_collection\n    return list(_cy.int_to_str(h) for h in mv)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError\n"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "disk_is_union_of_rings",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "path_matches_distance",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "local_ij_roundtrip",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "edges_and_vertices",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "api_front_ends_agree",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "latlng_cell_containment",
+      "kind": "hypothesis",
+      "failures": []
+    }
+  ]
+}

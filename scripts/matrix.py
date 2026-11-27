@@ -52,7 +52,7 @@ def worker(suite, only):
     module = importlib.import_module("cases_" + suite.replace("-", "_"))
     for item in module.properties():
         name = item[0]
-        if only and only not in name:
+        if only and not any(o in name for o in only.split(",")):
             continue
         if len(item) == 3:
             exercise(*item)
@@ -60,7 +60,7 @@ def worker(suite, only):
             emit("input", name=name, case="hypothesis")
             out = run_hypothesis(item[1])
             failures = [] if out["passed"] else [dict(site=out["site"], error=out["error"], minimal=out["minimal"])]
-            emit("result", name=name, kind="hypothesis", failures=failures)
+            emit("result", name=name, kind="hypothesis", failures=failures, skipped=out.get("skipped"))
 
 
 def run(target, track, suite, only, timeout):
@@ -131,7 +131,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("targets", nargs="+")
     p.add_argument("--suite", help="case module suffix (default: the target name)")
-    p.add_argument("--only", help="run only properties whose name contains this")
+    p.add_argument("--only", help="run only properties whose name contains this (comma = any of)")
     p.add_argument("--timeout", type=int, default=900)
     a = p.parse_args()
     bad = 0

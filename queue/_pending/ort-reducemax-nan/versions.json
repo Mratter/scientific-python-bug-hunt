@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-27T21:15:51.182422+00:00",
+  "repro": "queue\\_pending\\ort-reducemax-nan\\repro.py",
+  "runs": [
+    {
+      "env": "onnxruntime-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 numpy 2.5.5 onnx 1.23.2 onnxruntime 1.32.0",
+        "ReduceMax: onnxruntime [0.0, nan, 2.0]  onnx.reference [nan, nan, 2.0]  numpy [nan, nan, 2.0]",
+        "ReduceMin: onnxruntime [0.0, nan, 1.0]  onnx.reference [nan, nan, 1.0]  numpy [nan, nan, 1.0]"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"{bad}: NaN is dropped when it is not the first element of the reduced axis\"",
+        "           ^^^^^^^",
+        "AssertionError: ['ReduceMax', 'ReduceMin']: NaN is dropped when it is not the first element of the reduced axis"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "onnxruntime-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 numpy 2.5.5 onnx 1.23.2 onnxruntime 1.33.0.dev20261116006",
+        "ReduceMax: onnxruntime [0.0, nan, 2.0]  onnx.reference [nan, nan, 2.0]  numpy [nan, nan, 2.0]",
+        "ReduceMin: onnxruntime [0.0, nan, 1.0]  onnx.reference [nan, nan, 1.0]  numpy [nan, nan, 1.0]"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"{bad}: NaN is dropped when it is not the first element of the reduced axis\"",
+        "           ^^^^^^^",
+        "AssertionError: ['ReduceMax', 'ReduceMin']: NaN is dropped when it is not the first element of the reduced axis"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

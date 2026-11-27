@@ -1,0 +1,28 @@
+{
+  "target": "h3",
+  "track": "release",
+  "suite": "h3",
+  "only": "compact",
+  "at": "2026-11-27T21:04:26.661755+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "h3": "4.5.1",
+      "hypothesis": "6.135.0",
+      "numpy": "2.5.5",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "compact_uncompact_roundtrip",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    }
+  ]
+}

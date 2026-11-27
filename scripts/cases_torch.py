@@ -12,7 +12,7 @@ from hypothesis.extra import numpy as hnp
 import numpy as np
 import torch
 
-from harness import settings, same
+from harness import Skip, settings, same
 
 warnings.filterwarnings("ignore")
 torch.set_num_threads(1)
@@ -416,12 +416,15 @@ def export_and_run(fn, inputs):
 
     args = tuple(torch.from_numpy(x) for x in inputs)
     with torch.no_grad():
-        expected = fn(*args)
+        try:
+            expected = fn(*args)
+        except RuntimeError as exc:  # eager rejects the input (for example a pool larger than it): not exportable
+            note(f"eager rejected input: {exc}")
+            assume(False)
     try:
         program = torch.onnx.export(Fn(fn), args, dynamo=True, verbose=False, report=False)
     except Exception as exc:  # unsupported ops are not correctness findings
-        note(f"export failed: {type(exc).__name__}: {str(exc)[:200]}")
-        assume(False)
+        raise Skip(f"export unsupported: {type(exc).__name__}: {str(exc).splitlines()[0][:150]}") from None
     proto = program.model_proto
     opts = ort.SessionOptions()
     opts.intra_op_num_threads = opts.inter_op_num_threads = 1
@@ -491,7 +494,7 @@ def properties():
         yield f.__name__, f
     # One property per exported op, so each op gets its own examples and its own failure report.
     for name in sorted(EXPORT_OPS):
-        yield f"export_float:{name}", settings(12)(given(st.just(name), st.data())(export_float_ops_match_eager))
+        yield f"export_float:{name}", settings(8, shrink=False)(given(st.just(name), st.data())(export_float_ops_match_eager))
     for name in sorted(INT_EXPORT_OPS):
-        yield f"export_int:{name}", settings(12)(given(st.just(name), st.sampled_from([np.int32, np.int64]),
+        yield f"export_int:{name}", settings(8, shrink=False)(given(st.just(name), st.sampled_from([np.int32, np.int64]),
                                                        st.data())(export_int_ops_match_eager))

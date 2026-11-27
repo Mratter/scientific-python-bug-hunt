@@ -45,13 +45,22 @@ def tree_same(actual, expected, path="obs"):
 
 # ---------------------------------------------------------------- property engine
 
-def settings(max_examples=150):
-    """Deterministic Hypothesis settings: derandomized (so reruns repeat exactly), no deadline."""
-    from hypothesis import HealthCheck, settings as hsettings
+def settings(max_examples=150, shrink=True):
+    """Deterministic Hypothesis settings: derandomized (so reruns repeat exactly), no deadline.
 
-    return hsettings(max_examples=int(os.environ.get("BH_EXAMPLES", max_examples)), deadline=None,
+    shrink=False drops the shrink phase for properties whose every example is expensive
+    (model export) and whose inputs are already tiny.
+    """
+    from hypothesis import HealthCheck, Phase, settings as hsettings
+
+    phases = list(Phase) if shrink else [ph for ph in Phase if ph not in (Phase.shrink, Phase.explain)]
+    return hsettings(max_examples=int(os.environ.get("BH_EXAMPLES", max_examples)), deadline=None, phases=phases,
                      derandomize=True, database=None, report_multiple_bugs=False, print_blob=False,
                      suppress_health_check=list(HealthCheck))
+
+
+class Skip(Exception):
+    """Raised by a property when its subject cannot run at all (for example an op that does not export)."""
 
 
 def run_hypothesis(test):
@@ -65,6 +74,8 @@ def run_hypothesis(test):
         except BaseException as exc:  # noqa: BLE001 - every failure is a result
             if isinstance(exc, (KeyboardInterrupt, SystemExit)):
                 raise
+            if isinstance(exc, Skip):
+                return dict(passed=True, skipped=str(exc)[:200])
             notes = [n for n in getattr(exc, "__notes__", []) if n.strip()]
             return dict(passed=False, error=[type(exc).__name__, first_line(exc)],
                         site=site(exc), minimal=(notes + [l for l in lines if l.strip()])[-12:])

@@ -1,0 +1,7 @@
+{
+  "id": "h3-compact-memory",
+  "library": "h3",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Flaky MemoryError on release only while expanding a resolution-1 cell to resolution 8 (823,543 children as strings) on a memory-loaded shared machine. Input size, not an h3 defect. Expansion depth capped."
+}
