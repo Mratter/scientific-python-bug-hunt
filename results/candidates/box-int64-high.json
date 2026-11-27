@@ -1,0 +1,9 @@
+{
+  "id": "box-int64-high",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "Box.sample overflows high+1 for int64/uint64 bounds at the dtype maximum (constant samples or ValueError). Open PR #1758 describes the same three cases and root cause; the int64 limit is documented since #328/#331.",
+  "found_by": "scripts/cases_gymnasium_spaces.py jsonable_roundtrip, batch_concatenate_iterate, stacked_sequence_roundtrip (release and dev)",
+  "searches": "results/searches/box-int64-high.json"
+}

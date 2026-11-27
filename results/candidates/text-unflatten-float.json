@@ -1,0 +1,9 @@
+{
+  "id": "text-unflatten-float",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "unflatten(Tuple/Dict with Text and a float Box, flatten(x)) raises TypeError because the flat array is promoted to float and Text indexes its charset with floats. Open PR #1821 fixes the same promotion.",
+  "found_by": "scripts/cases_gymnasium_spaces.py flatten_roundtrip (release and dev)",
+  "searches": "results/searches/text-unflatten-float.json"
+}

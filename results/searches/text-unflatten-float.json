@@ -1,0 +1,212 @@
+{
+  "at": "2026-11-27T20:10:11.806905+00:00",
+  "searches": [
+    {
+      "query": "repo:Farama-Foundation/Gymnasium unflatten Text",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Restore Text observations after composite dtype promotion",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1821",
+          "state": "open"
+        },
+        {
+          "title": "Make Text.__eq__ depend on charset order",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1863",
+          "state": "closed"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "Fix non-deterministic Text charset ordering under hash randomization",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1626",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text flatten",
+      "kind": "issues",
+      "total": 10,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Restore Text observations after composite dtype promotion",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1821",
+          "state": "open"
+        },
+        {
+          "title": "Make Text.__eq__ depend on charset order",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1863",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693",
+          "state": "closed"
+        },
+        {
+          "title": "Fix non-deterministic Text charset ordering under hash randomization",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1626",
+          "state": "closed"
+        },
+        {
+          "title": "Update Graph to accept arbitrary node and edge spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1514",
+          "state": "closed"
+        },
+        {
+          "title": "Add a OneOf space for exclusive unions",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/812",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] gymnasium.error.DependencyNotInstalled: moviepy is not installed, run `pip install moviepy`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/356",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        },
+        {
+          "title": "BlackJack Jax implementation",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/263",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text unflatten Tuple",
+      "kind": "issues",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Restore Text observations after composite dtype promotion",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1821",
+          "state": "open"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text \"tuple indices must be integers\"",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text flatten_space dtype",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Dict Text flatten",
+      "kind": "issues",
+      "total": 8,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Restore Text observations after composite dtype promotion",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1821",
+          "state": "open"
+        },
+        {
+          "title": "Make Text.__eq__ depend on charset order",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1863",
+          "state": "closed"
+        },
+        {
+          "title": "Support empty stacked Sequence operations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1693",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "Fix non-deterministic Text charset ordering under hash randomization",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1626",
+          "state": "closed"
+        },
+        {
+          "title": "Update Graph to accept arbitrary node and edge spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1514",
+          "state": "closed"
+        },
+        {
+          "title": "Add a OneOf space for exclusive unions",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/812",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text unflatten committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Text flatten committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

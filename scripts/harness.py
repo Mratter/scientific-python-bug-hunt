@@ -46,13 +46,11 @@ def tree_same(actual, expected, path="obs"):
 # ---------------------------------------------------------------- property engine
 
 def settings(max_examples=150):
-    """Deterministic Hypothesis settings: derandomized, no deadline, local example database."""
+    """Deterministic Hypothesis settings: derandomized (so reruns repeat exactly), no deadline."""
     from hypothesis import HealthCheck, settings as hsettings
-    from hypothesis.database import DirectoryBasedExampleDatabase
 
-    db = DirectoryBasedExampleDatabase(str(ROOT / ".cache/hypothesis" / os.environ.get("BH_TRACK", "any")))
     return hsettings(max_examples=int(os.environ.get("BH_EXAMPLES", max_examples)), deadline=None,
-                     derandomize=True, database=db, report_multiple_bugs=False, print_blob=False,
+                     derandomize=True, database=None, report_multiple_bugs=False, print_blob=False,
                      suppress_health_check=list(HealthCheck))
 
 
@@ -67,8 +65,9 @@ def run_hypothesis(test):
         except BaseException as exc:  # noqa: BLE001 - every failure is a result
             if isinstance(exc, (KeyboardInterrupt, SystemExit)):
                 raise
+            notes = [n for n in getattr(exc, "__notes__", []) if n.strip()]
             return dict(passed=False, error=[type(exc).__name__, first_line(exc)],
-                        site=site(exc), minimal=[l for l in lines if l.strip()][-6:])
+                        site=site(exc), minimal=(notes + [l for l in lines if l.strip()])[-12:])
     return dict(passed=True)
 
 
@@ -80,6 +79,8 @@ def first_line(exc):
 def site(exc):
     """Innermost frame outside the harness and Hypothesis: identifies the failure kind."""
     frames = traceback.extract_tb(exc.__traceback__)
+    if frames and "site-packages" in frames[-1].filename and "hypothesis" in frames[-1].filename:
+        return f"HYPOTHESIS-INTERNAL {Path(frames[-1].filename).name}:{frames[-1].lineno}"
     keep = [f for f in frames if "hypothesis" not in f.filename and not f.filename.endswith("harness.py")]
     f = (keep or frames)[-1]
     return f"{Path(f.filename).name}:{f.lineno}"

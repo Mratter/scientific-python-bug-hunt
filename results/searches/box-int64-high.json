@@ -1,0 +1,800 @@
+{
+  "at": "2026-11-27T20:08:08.809385+00:00",
+  "searches": [
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample int64",
+      "kind": "issues",
+      "total": 19,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        },
+        {
+          "title": "Preserve exact uint64 starts in MultiDiscrete masked sampling",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1737",
+          "state": "open"
+        },
+        {
+          "title": "Preserve empty graph edge-link shapes in JSON round trips",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1873",
+          "state": "open"
+        },
+        {
+          "title": "[Bug Report] `OneOf.to_jsonable` / `from_jsonable` fail for `Dict` and `Tuple` subspaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1750",
+          "state": "open"
+        },
+        {
+          "title": "[Question] On the Redundancy of Discrete Spaces: Could MultiDiscrete Supersede Discrete and MultiBinary?",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1448",
+          "state": "open"
+        },
+        {
+          "title": "Keep MultiDiscrete flatten indices integral for uint64 values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1739",
+          "state": "open"
+        },
+        {
+          "title": "Resolve ty warnings in fundamental spaces (Box, Discrete, MultiBinary, MultiDiscrete)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1796",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Sequence(stack=True).contains raises for non-batch inputs instead of returning False",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1754",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1666",
+          "state": "closed"
+        },
+        {
+          "title": "Keep Discrete support when DtypeObservation changes dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1688",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Allow to specify dtype for Discrete ",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1118",
+          "state": "closed"
+        },
+        {
+          "title": "Add dtype parameter to Discrete",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1467",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Providing type arguments to gymnasium.Env?",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/845",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box casting and sampling edge-cases",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/774",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Overflow when sampling Box with high=np.iinfo(np.int64).max",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/328",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        },
+        {
+          "title": "Update the spaces for complete type hinting (and updates numpy to 1.21)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/37",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample uint64",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Preserve exact uint64 starts in MultiDiscrete masked sampling",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1737",
+          "state": "open"
+        },
+        {
+          "title": "Keep MultiDiscrete flatten indices integral for uint64 values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1739",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample overflow",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        },
+        {
+          "title": "Fix Box casting and sampling edge-cases",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/774",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Box casting during init can cause invalid sampled values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/768",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Overflow when sampling Box with high=np.iinfo(np.int64).max",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/328",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium \"high - low\"",
+      "kind": "issues",
+      "total": 71,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Reject out-of-range finite Box bounds hidden behind an infinite entry in the same array",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1848",
+          "state": "open"
+        },
+        {
+          "title": "Box accepts out-of-range finite bounds when another entry in the same array is infinite",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1847",
+          "state": "open"
+        },
+        {
+          "title": "[Proposal] Allowing environments with different Box action/observation space limits in a vector environment",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/775",
+          "state": "open"
+        },
+        {
+          "title": "Keep a fixed bound when rescaling a box",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1734",
+          "state": "open"
+        },
+        {
+          "title": "Fix OneOf flattening and unflattening with zero-dimensional subspaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1844",
+          "state": "closed"
+        },
+        {
+          "title": "Set an infinite bound's dtype limit after the cast, not into the caller's array",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1699",
+          "state": "closed"
+        },
+        {
+          "title": "Flatten n-d Box observations in DiscretizeObservation",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1691",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1666",
+          "state": "closed"
+        },
+        {
+          "title": "Flatten n-d Box actions in DiscretizeAction",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1703",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Making gymnasium framework agnostic",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1388",
+          "state": "open"
+        },
+        {
+          "title": "Disable CartPoleVectorEnv's time limit for a non-positive max_episode_steps",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1843",
+          "state": "closed"
+        },
+        {
+          "title": "[Documentation improvements] Incorrect example arguments in Mountain Car and Pendulum",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1659",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box.contains raising OverflowError for out-of-dtype ints",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1663",
+          "state": "closed"
+        },
+        {
+          "title": "Reject a min action equal to the max action in RescaleAction",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1665",
+          "state": "closed"
+        },
+        {
+          "title": "Fix rescale_box producing nan/inf for integer Box spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1679",
+          "state": "closed"
+        },
+        {
+          "title": "Fix incorrect argument examples in Mountain Car and Pendulum docs.",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1660",
+          "state": "closed"
+        },
+        {
+          "title": "Optimise Box `__init__`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1529",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] \"CarRacing-v3\" Appears to Reset before Completing a Lap causing it to Ignore lap_complete_percent",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1269",
+          "state": "open"
+        },
+        {
+          "title": "[Bug Report] check_step_determinism obscur working",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1111",
+          "state": "closed"
+        },
+        {
+          "title": "[Array-API] Add support for Box space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1399",
+          "state": "closed"
+        },
+        {
+          "title": "AssertionError: Values of the node_space should be instances of Box or Discrete, got <class 'int'>",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1152",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Wrapper looses env member variables in gymnasium > 1",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1422",
+          "state": "closed"
+        },
+        {
+          "title": "Wrapper to discretize observations and actions",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1411",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] jax_to_torch uses deprecated dlpack.to() and dlpack.from()",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1298",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Providing type arguments to gymnasium.Env?",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/845",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box casting and sampling edge-cases",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/774",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] `TimeAwareObservation` is no longer compatible out of the box with `TimeLimit` for custom environment with `None` spec",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1282",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] How to implement vector environment for observation space changeable environment?",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1236",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] `single_observation_space` not updated with vectorized `TransformObservation`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1287",
+          "state": "closed"
+        },
+        {
+          "title": "Add (A)syncVectorEnv support for sub-envs with different observation spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1140",
+          "state": "closed"
+        },
+        {
+          "title": "Add (A)syncVectorEnv support for sub-envs with different obs spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1126",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] AsyncVectorEnv observation not batched when observation space is not Box",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1164",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] VectorizeAction not working",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1169",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] self.metadata[\"render_modes\"] assertion error while building custom environment.",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1251",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] new continuous space `Continuous`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1046",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Lunar Lander Observation space bound",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/980",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] ValueError: not enough values to unpack (expected 5, got 4) on webgame",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1179",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] how to avoid warning when using the function envs.call()",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1089",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Custom dtype in observation space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/992",
+          "state": "closed"
+        },
+        {
+          "title": "Add NormalizeObservation wrapper observation space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/978",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Incorrect type annotation for Box",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/769",
+          "state": "closed"
+        },
+        {
+          "title": "Updates the action-space of wrappers.RescaleAction",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/569",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Box casting during init can cause invalid sampled values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/768",
+          "state": "closed"
+        },
+        {
+          "title": "Modify `Space.seed` such that the return can be used as seeding values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1033",
+          "state": "closed"
+        },
+        {
+          "title": "[Question]   AssertionError: Using `env.reset(seed=123)` is non-deterministic as the observations are not equivalent.",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/899",
+          "state": "closed"
+        },
+        {
+          "title": "Disallow `Box` `low > high` and `low == inf` and `high == -inf`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/495",
+          "state": "closed"
+        },
+        {
+          "title": "Possibilty of having box [a,b] excluding a range for one action in action space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/334",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Problem with the reset method of gymnasium ... again",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/907",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] AssertionError on Observation Space Boundaries Check",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/675",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report]  TimeAwareObservation wrapper",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/671",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] spaces.Box ValueError: Some low values are greater than high",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/617",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] AssertionError when combining discrete and continious action space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/717",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Environment not resetting at termination.",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/796",
+          "state": "closed"
+        },
+        {
+          "title": "Removing Action Space comparison with CTRL for MuJoco Envs",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/604",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Box contains treats float(inf) unexpectedly",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/493",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] (v1.0.0) Can't convert Box space to Dict space for vectorized environments",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/685",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Env checker is too strict",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/269",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Observation Space `dtype` change to `np.float32` for Mujoco environments",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/447",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Error message to upgrade to Gymnasium altough Gymnasium is with Stable-Baselines 3",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/648",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] `RescaleAction` wrapper does not change the `action_space` accordingly",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/568",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Overflow when sampling Box with high=np.iinfo(np.int64).max",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/328",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] High values of up-bounded ints are never sampled in spaces.Box",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/236",
+          "state": "closed"
+        },
+        {
+          "title": "Revert Lunar Lander Observation space change",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/512",
+          "state": "closed"
+        },
+        {
+          "title": "Improve the normalize vector wrapper tests",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/659",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Reset function leads to an Assertion error because of the seed",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/655",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Issues with provided RescaleAction wrapper",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/460",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Object of type type is not JSON serializable when registering env with EnvCreator",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/439",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] flatten space raise NotImplementedError(f\"Unknown space: `{space}`\")",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/311",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Expected shape of one element arrays",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/265",
+          "state": "closed"
+        },
+        {
+          "title": "BlackJack Jax implementation",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/263",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box int64 max",
+      "kind": "issues",
+      "total": 10,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        },
+        {
+          "title": "Keep MultiDiscrete flatten indices integral for uint64 values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1739",
+          "state": "open"
+        },
+        {
+          "title": "Set an infinite bound's dtype limit after the cast, not into the caller's array",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1699",
+          "state": "closed"
+        },
+        {
+          "title": "Fix rescale_box producing nan/inf for integer Box spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1679",
+          "state": "closed"
+        },
+        {
+          "title": "Accept `np.bool_` truncation signals in `check_step_determinism`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1818",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1666",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box casting and sampling edge-cases",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/774",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Overflow when sampling Box with high=np.iinfo(np.int64).max",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/328",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample integer bounds",
+      "kind": "issues",
+      "total": 9,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        },
+        {
+          "title": "Support floating-point MultiDiscrete observations in DtypeObservation",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1792",
+          "state": "open"
+        },
+        {
+          "title": "Fix OneOf flattening and unflattening with zero-dimensional subspaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1844",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1666",
+          "state": "closed"
+        },
+        {
+          "title": "Keep flatten and flatten_space in agreement for OneOf spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1674",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Box casting and sampling edge-cases",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/774",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Box casting during init can cause invalid sampled values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/768",
+          "state": "closed"
+        },
+        {
+          "title": "Disallow `Box` `low > high` and `low == inf` and `high == -inf`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/495",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample same value",
+      "kind": "issues",
+      "total": 26,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Box accepts out-of-range finite bounds when another entry in the same array is infinite",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1847",
+          "state": "open"
+        },
+        {
+          "title": "Support integer bounds up to the dtype limits in Box.sample",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1758",
+          "state": "open"
+        },
+        {
+          "title": "Advance composite Graph feature generators between samples",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1755",
+          "state": "open"
+        },
+        {
+          "title": "Correct Sequence sampling-length type annotations",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1797",
+          "state": "open"
+        },
+        {
+          "title": "Reject Discrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1793",
+          "state": "open"
+        },
+        {
+          "title": "[Bug Report] `OneOf.to_jsonable` / `from_jsonable` fail for `Dict` and `Tuple` subspaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1750",
+          "state": "open"
+        },
+        {
+          "title": "Port all environments from box2d to pymunk",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1597",
+          "state": "open"
+        },
+        {
+          "title": "Resolve ty warnings in fundamental spaces (Box, Discrete, MultiBinary, MultiDiscrete)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1796",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] `gymnasium.utils.play` for gymnasium-robotics environments",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/920",
+          "state": "open"
+        },
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1666",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] \"CarRacing-v3\" Appears to Reset before Completing a Lap causing it to Ignore lap_complete_percent",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1269",
+          "state": "open"
+        },
+        {
+          "title": "[Proposal] Expanding Graph Spaces to allow Node and Edge Spaces to include other Space Types including Dict",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/706",
+          "state": "closed"
+        },
+        {
+          "title": "Fix create_shared_memory for dtypes without an array module typecode (float16)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1632",
+          "state": "closed"
+        },
+        {
+          "title": "Fix create_shared_memory for dtypes without an array module typecode (float16)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1625",
+          "state": "closed"
+        },
+        {
+          "title": "[Array-API] Add support for Box space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1399",
+          "state": "closed"
+        },
+        {
+          "title": "Add dtype parameter to Discrete",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1467",
+          "state": "closed"
+        },
+        {
+          "title": "Add probability masking to `space.sample`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1310",
+          "state": "closed"
+        },
+        {
+          "title": "Add probability masking to `space.sample`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1296",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] new continuous space `Continuous`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1046",
+          "state": "closed"
+        },
+        {
+          "title": "[Bug Report] Box casting during init can cause invalid sampled values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/768",
+          "state": "closed"
+        },
+        {
+          "title": "Add a OneOf space for exclusive unions",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/812",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Add a flag to MultiBinary to allow one-hot encoding",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/508",
+          "state": "closed"
+        },
+        {
+          "title": "[Proposal] Numeric is in a Box Space",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/574",
+          "state": "closed"
+        },
+        {
+          "title": "Disallow `Box` `low > high` and `low == inf` and `high == -inf`",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/495",
+          "state": "closed"
+        },
+        {
+          "title": "Fix type hints errors in gymnasium/spaces",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/327",
+          "state": "closed"
+        },
+        {
+          "title": "[Question] Flatten Discrete box potentially problematic",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/102",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium Box sample committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Fix Box.sample never returning values near signed integer dtype limits (#1666)",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/commit/b8e70f27e6562b0ff3393cdee76d6e6d9c0031d2"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium int64 Box committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "target": "gymnasium",
+  "track": "release",
+  "suite": "gymnasium_spaces",
+  "only": null,
+  "at": "2026-11-27T20:11:23.852892+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "Farama-Notifications": "0.0.6",
+      "gymnasium": "1.4.0",
+      "hypothesis": "6.135.0",
+      "numpy": "2.5.5",
+      "sortedcontainers": "2.4.0",
+      "typing_extensions": "4.16.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "sample_is_member",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "flatten_roundtrip",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "jsonable_roundtrip",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "seeding_and_copy_determinism",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "batch_concatenate_iterate",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "bounds_are_members",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "masked_sample_respects_mask",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "stacked_sequence_roundtrip",
+      "kind": "hypothesis",
+      "failures": []
+    }
+  ]
+}

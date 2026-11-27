@@ -1,0 +1,7 @@
+{
+  "id": "oneof-sequence-flatten",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "flatten(OneOf([Discrete(1), Sequence(Box)])) raises a clear ValueError. OneOf.is_np_flattenable correctly returns False, and the property called flatten without checking it. Fixed in the property."
+}

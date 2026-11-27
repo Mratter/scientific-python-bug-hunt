@@ -1,0 +1,25 @@
+{
+  "target": "gymnasium",
+  "suite": "gymnasium_spaces",
+  "only": null,
+  "at": "2026-11-27T20:11:39.852021+00:00",
+  "versions": {
+    "release": "1.4.0",
+    "dev": "1.4.0"
+  },
+  "properties": [
+    "batch_concatenate_iterate",
+    "bounds_are_members",
+    "flatten_roundtrip",
+    "jsonable_roundtrip",
+    "masked_sample_respects_mask",
+    "sample_is_member",
+    "seeding_and_copy_determinism",
+    "stacked_sequence_roundtrip"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": []
+}

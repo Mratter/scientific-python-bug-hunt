@@ -1,0 +1,9 @@
+{
+  "id": "oneof-tuple-jsonable",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "OneOf.from_jsonable(to_jsonable(x)) fails with IndexError when a subspace is a Tuple. Open issue #1750 reports the same for Dict and Tuple subspaces.",
+  "found_by": "scripts/cases_gymnasium_spaces.py jsonable_roundtrip (release and dev)",
+  "searches": "results/searches/box-int64-high.json (query 'Box sample int64' and 'Box sample same value' list #1750)"
+}
