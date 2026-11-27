@@ -1,0 +1,97 @@
+{
+  "target": "gymnasium",
+  "track": "dev",
+  "suite": "gymnasium_envs",
+  "only": null,
+  "at": "2026-11-27T20:20:28.746377+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "Farama-Notifications": "0.0.6",
+      "gymnasium": "1.4.0",
+      "hypothesis": "6.135.0",
+      "iniconfig": "2.3.1",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "sortedcontainers": "2.4.0",
+      "typing_extensions": "4.16.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "wrapper_observations_in_declared_space",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "framestack_delay_timeaware_semantics",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "utils.py:389",
+          "error": [
+            "ValueError",
+            "[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0] is not a valid one-hot encoded vector and can not be unflattened to space Discrete(32). Not all valid samples in a flattened space can be unflattened."
+          ],
+          "minimal": [
+            "Falsifying example: framestack_delay_timeaware_semantics(\n    # The test always failed when commented parts were varied together.\n    env_id='Blackjack-v1',\n    seed=0,  # or any other generated value\n    k=2,\n    pad='zero',\n    d=0,  # or any other generated value\n    n=1,  # or any other generated value\n)",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:136",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:387",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:418",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:419",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1316",
+            "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1317"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "record_episode_statistics",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "rescale_action_is_affine",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "sync_vector_matches_single",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "async_vector_matches_sync",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "reset_seed_determinism",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "cartpole_vector_entry_point_matches_single",
+      "kind": "hypothesis",
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "target": "gymnasium",
+  "suite": "gymnasium_envs",
+  "only": null,
+  "at": "2026-11-27T20:20:28.747441+00:00",
+  "versions": {
+    "release": "1.4.0",
+    "dev": "1.4.0"
+  },
+  "properties": [
+    "async_vector_matches_sync",
+    "cartpole_vector_entry_point_matches_single",
+    "framestack_delay_timeaware_semantics",
+    "record_episode_statistics",
+    "rescale_action_is_affine",
+    "reset_seed_determinism",
+    "sync_vector_matches_single",
+    "wrapper_observations_in_declared_space"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "framestack_delay_timeaware_semantics | ValueError | utils.py:389",
+      "both": true,
+      "property": "framestack_delay_timeaware_semantics",
+      "error": [
+        "ValueError",
+        "[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0] is not a valid one-hot encoded vector and can not be unflattened to space Discrete(32). Not all valid samples in a flattened space can be unflattened."
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: framestack_delay_timeaware_semantics(\n    # The test always failed when commented parts were varied together.\n    env_id='Blackjack-v1',\n    seed=0,  # or any other generated value\n    k=2,\n    pad='zero',\n    d=0,  # or any other generated value\n    n=1,  # or any other generated value\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:136",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:387",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:418",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:419",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1316",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1317"
+        ],
+        "dev": [
+          "Falsifying example: framestack_delay_timeaware_semantics(\n    # The test always failed when commented parts were varied together.\n    env_id='Blackjack-v1',\n    seed=0,  # or any other generated value\n    k=2,\n    pad='zero',\n    d=0,  # or any other generated value\n    n=1,  # or any other generated value\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:136",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:387",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:418",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\gymnasium\\spaces\\utils.py:419",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1316",
+          "        E:\\Flagships\\bughunt\\.envs\\gymnasium-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1317"
+        ]
+      }
+    }
+  ]
+}

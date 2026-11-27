@@ -1,0 +1,18 @@
+{
+  "target": "gymnasium",
+  "suite": "gymnasium_envs",
+  "only": "framestack",
+  "at": "2026-11-27T20:21:35.968672+00:00",
+  "versions": {
+    "release": "1.4.0",
+    "dev": "1.4.0"
+  },
+  "properties": [
+    "framestack_delay_timeaware_semantics"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": []
+}
