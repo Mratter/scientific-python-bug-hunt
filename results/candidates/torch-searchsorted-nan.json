@@ -1,0 +1,9 @@
+{
+  "id": "torch-searchsorted-nan",
+  "library": "torch",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "torch.searchsorted with NaN in sorted_sequence returns len(seq) for every value, NumPy returns positions treating NaN as largest. Open PyTorch issue #158738 'searchsorted handling of nan'.",
+  "found_by": "scripts/cases_torch.py searchsorted_matches_numpy (dev, 2.16.0.dev20261127)",
+  "searches": "results/searches/torch-searchsorted-nan.json"
+}

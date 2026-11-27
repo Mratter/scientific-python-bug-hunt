@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-27T20:44:46.533168+00:00",
+  "repro": "queue\\numpy\\strings-case-truncation\\repro.py",
+  "runs": [
+    {
+      "env": "numpy-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 numpy 2.5.5",
+        "np.strings.upper('\\xdf') -> ['S'] dtype=<U1; str.upper -> 'SS'",
+        "np.strings.swapcase('\\xdf') -> ['S'] dtype=<U1; str.swapcase -> 'SS'",
+        "np.strings.capitalize('\\xdf') -> ['S'] dtype=<U1; str.capitalize -> 'Ss'",
+        "np.strings.title('\\xdf') -> ['S'] dtype=<U1; str.title -> 'Ss'",
+        "np.strings.upper('\\ufb01') -> ['F'] dtype=<U1; str.upper -> 'FI'",
+        "np.strings.lower('\\u0130') -> ['i'] dtype=<U1; str.lower -> 'i\\u0307'",
+        "StringDType: ['SS']",
+        "U5 input:    ['SS']"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"truncated results from: {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower']"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "numpy-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "np.strings.upper('\\xdf') -> ['S'] dtype=<U1; str.upper -> 'SS'",
+        "np.strings.swapcase('\\xdf') -> ['S'] dtype=<U1; str.swapcase -> 'SS'",
+        "np.strings.capitalize('\\xdf') -> ['S'] dtype=<U1; str.capitalize -> 'Ss'",
+        "np.strings.title('\\xdf') -> ['S'] dtype=<U1; str.title -> 'Ss'",
+        "np.strings.upper('\\ufb01') -> ['F'] dtype=<U1; str.upper -> 'FI'",
+        "np.strings.lower('\\u0130') -> ['i'] dtype=<U1; str.lower -> 'i\\u0307'",
+        "StringDType: ['SS']",
+        "U5 input:    ['SS']"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"truncated results from: {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower']"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

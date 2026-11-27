@@ -1,0 +1,8 @@
+{
+  "id": "numpy-replace-nul-empty",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "fixed on dev",
+  "detail": "np.strings.replace(StringDType [''], '\u0000', 'a', 1) returns ['a'] on 2.5.5 and [''] (correct) on main 2.6.0.dev0+git20261124.dbc9d8f.",
+  "found_by": "scripts/cases_numpy.py replace_matches_str (release only)"
+}

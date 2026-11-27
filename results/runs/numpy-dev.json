@@ -1,0 +1,134 @@
+{
+  "target": "numpy",
+  "track": "dev",
+  "suite": "numpy",
+  "only": null,
+  "at": "2026-11-27T20:41:15.948114+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "hypothesis": "6.135.0",
+      "numpy": "2.6.0.dev0",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "unary_string_functions",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy.py:35",
+          "error": [
+            "AssertionError",
+            "upper differs from str.upper"
+          ],
+          "minimal": [
+            "Falsifying example: unary_string_functions(\n    values=['\u00df'],\n    kind='U',\n    name='upper',\n)",
+            "upper: got=['S'] expected=['SS'] input=['\u00df']"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "search_functions",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "replace_matches_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "padding_matches_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "zfill_matches_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "strip_chars_matches_str",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy.py:35",
+          "error": [
+            "AssertionError",
+            "strip(None) differs from str.strip"
+          ],
+          "minimal": [
+            "Falsifying example: strip_chars_matches_str(\n    values=['\\x00 '],\n    kind='U',\n    chars=None,  # or any other generated value\n    name='strip',\n)",
+            "strip(None): got=[''] expected=['\\x00'] input=['\\x00 ']"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "partition_matches_str",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy.py:35",
+          "error": [
+            "AssertionError",
+            "partition differs from str.partition"
+          ],
+          "minimal": [
+            "Falsifying example: partition_matches_str(\n    values=['\\x00\ud83d\ude00'],\n    kind='U',\n    sep='\ud83d\ude00',\n    name='partition',  # or any other generated value\n)",
+            "partition: got=[('', '\ud83d\ude00', '')] expected=[('\\x00', '\ud83d\ude00', '')] input=['\\x00\ud83d\ude00']"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "expandtabs_matches_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "slice_matches_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "comparison_and_add_match_str",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "string_cast_roundtrips",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy.py:35",
+          "error": [
+            "AssertionError",
+            "astype round trip differs from str.astype round trip"
+          ],
+          "minimal": [
+            "Falsifying example: string_cast_roundtrips(\n    values=['\\x00'],\n    kind='T',  # or any other generated value\n)",
+            "astype round trip: got=[''] expected=['\\x00'] input=['\\x00']"
+          ]
+        }
+      ]
+    }
+  ]
+}

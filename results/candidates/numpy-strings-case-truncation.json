@@ -1,0 +1,8 @@
+{
+  "id": "strings-case-truncation",
+  "library": "numpy",
+  "status": "queued",
+  "detail": "np.strings.upper/lower/swapcase/capitalize/title on fixed-width str_ arrays keep the input itemsize, so length-increasing Unicode case mappings are silently truncated (upper('\u00df') -> 'S', not 'SS'). Docstrings say 'Calls str.upper element-wise'; StringDType and wider inputs are correct.",
+  "found_by": "scripts/cases_numpy.py unary_string_functions (release and dev)",
+  "searches": ["results/searches/numpy-strings-case-truncation.json", "results/searches/numpy-strings-case-truncation-2.json", "results/searches/numpy-strings-case-truncation-3.json"]
+}

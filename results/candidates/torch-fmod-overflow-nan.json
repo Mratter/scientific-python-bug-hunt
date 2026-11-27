@@ -1,0 +1,9 @@
+{
+  "id": "torch-fmod-overflow-nan",
+  "library": "torch",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "CPU tensor-tensor torch.fmod/remainder return NaN when |x/y| overflows (float32, float64, bfloat16); tensor-scalar, CUDA, math.fmod and NumPy are exact. Open PyTorch issue #193753 reports the same vectorized-path NaN.",
+  "found_by": "scripts/cases_torch.py float_division_modes (dev 2.16.0.dev20261127)",
+  "searches": "results/searches/torch-fmod-overflow-nan.json"
+}

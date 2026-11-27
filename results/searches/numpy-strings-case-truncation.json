@@ -1,0 +1,147 @@
+{
+  "at": "2026-11-27T20:41:59.953259+00:00",
+  "searches": [
+    {
+      "query": "repo:numpy/numpy strings.upper truncate",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy upper \u00df",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Crash when load pickle from pandas",
+          "url": "https://github.com/numpy/numpy/issues/9307",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix nonrandom first uint32 in MT19937 state initialization.",
+          "url": "https://github.com/numpy/numpy/pull/14847",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy char.upper German",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy np.strings.upper length",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy strings upper SS",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy np.char.upper sharp s",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy case mapping truncated",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: allow larger than C int sized structured dtypes",
+          "url": "https://github.com/numpy/numpy/pull/31332",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump the python-deps group across 1 directory with 6 updates",
+          "url": "https://github.com/numpy/numpy/pull/31772",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump pyrefly from 0.49.0 to 0.52.0 in /requirements",
+          "url": "https://github.com/numpy/numpy/pull/30863",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump ruff from 0.15.4 to 0.15.5 in /requirements",
+          "url": "https://github.com/numpy/numpy/pull/31006",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump the python-deps group in /requirements with 7 updates",
+          "url": "https://github.com/numpy/numpy/pull/31306",
+          "state": "closed"
+        },
+        {
+          "title": "DEP: Deprecate setting the strides attribute of a numpy array",
+          "url": "https://github.com/numpy/numpy/pull/28925",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add fstring_fmt support to numpy.savetxt for modern string formatting",
+          "url": "https://github.com/numpy/numpy/pull/28040",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Multiprocessing issue for .npz files",
+          "url": "https://github.com/numpy/numpy/issues/18124",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Error installing NumPy via Pip on macOS Big Sur with python from HomeBrew",
+          "url": "https://github.com/numpy/numpy/issues/17784",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on what the resolution rules for __op__/__rop__/__numpy_ufunc__ actually are",
+          "url": "https://github.com/numpy/numpy/issues/5844",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on new PRNG BitGenerator default",
+          "url": "https://github.com/numpy/numpy/issues/13635",
+          "state": "closed"
+        },
+        {
+          "title": "memmap docstring doesn't say how a new mapping is filled",
+          "url": "https://github.com/numpy/numpy/issues/5157",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy strings.title truncated",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy strings upper committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy case mapping committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

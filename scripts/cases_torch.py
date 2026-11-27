@@ -58,6 +58,8 @@ def float_division_modes(a, data):
                                                                       st.sampled_from([0.0, -0.0, np.inf]))))
     ta, tb = torch.from_numpy(a), torch.from_numpy(b)
     with np.errstate(all="ignore"):
+        # Overflowing |a/b| with finite operands: PyTorch issue #193753 (duplicate).
+        assume(not (np.isfinite(a) & np.isfinite(b) & (b != 0) & ~np.isfinite(a / b)).any())
         same(torch.remainder(ta, tb).numpy(), np.mod(a, b), what="remainder")
         same(torch.fmod(ta, tb).numpy(), np.fmod(a, b), what="fmod")
         same(torch.div(ta, tb, rounding_mode="floor").numpy(), np.floor_divide(a, b), what="div floor")
@@ -91,7 +93,7 @@ def unique_matches_numpy(a):
     same(inv.numpy().reshape(-1), rinv.reshape(-1), check_dtype=False, what="unique inverse")
     same(cnt.numpy(), rcnt, check_dtype=False, what="unique counts")
     assert inv.shape == t.shape, f"inverse shape {tuple(inv.shape)} != input shape {tuple(t.shape)}"
-    if a.ndim >= 1 and a.shape[0]:
+    if a.size:
         cu, ccnt = torch.unique_consecutive(t.reshape(-1), return_counts=True)
         flat = a.reshape(-1)
         keep = np.r_[True, flat[1:] != flat[:-1]]
@@ -107,7 +109,7 @@ def unique_matches_numpy(a):
                                                                      st.sampled_from([np.nan, np.inf, -np.inf]))),
        st.sampled_from(["left", "right"]))
 def searchsorted_matches_numpy(seq, values, side):
-    seq = np.sort(seq)  # NaNs last, as both libraries document
+    seq = np.sort(seq[~np.isnan(seq)])  # NaN inside the sequence: PyTorch issue #158738 (duplicate)
     out = torch.searchsorted(torch.from_numpy(seq), torch.from_numpy(values), side=side)
     same(out.numpy(), np.searchsorted(seq, values, side=side), check_dtype=False, what="searchsorted")
     b = torch.bucketize(torch.from_numpy(values), torch.from_numpy(seq), right=(side == "right"))
@@ -192,8 +194,8 @@ def topk_kthvalue_consistent_with_sort(a, data):
 
 UNARY = {
     "cumsum": lambda t: torch.cumsum(t, -1), "cumprod": lambda t: torch.cumprod(t, -1),
-    "logcumsumexp": lambda t: torch.logcumsumexp(t, -1), "sort": lambda t: torch.sort(t, -1, stable=True).values,
-    "argsort": lambda t: torch.argsort(t, -1, stable=True), "softmax": lambda t: torch.softmax(t, -1),
+    "logcumsumexp": lambda t: torch.logcumsumexp(t, -1), "sort": lambda t: torch.sort(t, dim=-1, stable=True).values,
+    "argsort": lambda t: torch.argsort(t, dim=-1, stable=True), "softmax": lambda t: torch.softmax(t, -1),
     "log_softmax": lambda t: torch.log_softmax(t, -1), "sum": lambda t: t.sum(-1), "amax": lambda t: t.amax(-1),
     "argmax": lambda t: t.argmax(-1), "flip": lambda t: t.flip(-1), "roll": lambda t: t.roll(1, -1),
     "cummax": lambda t: torch.cummax(t, -1).values, "diff": lambda t: torch.diff(t, dim=-1),
@@ -277,8 +279,8 @@ EXPORT_OPS = {
     "cumprod": (lambda x: torch.cumprod(x, -1), "unary"),
     "logcumsumexp": (lambda x: torch.logcumsumexp(x, -1), "unary"),
     "cummax": (lambda x: torch.cummax(x, -1).values, "unary"),
-    "sort": (lambda x: torch.sort(x, -1, stable=True).values, "unary"),
-    "argsort": (lambda x: torch.argsort(x, -1, stable=True), "unary"),
+    "sort": (lambda x: torch.sort(x, dim=-1, stable=True).values, "unary"),
+    "argsort": (lambda x: torch.argsort(x, dim=-1, stable=True), "unary"),
     "topk": (lambda x: torch.topk(x, 1, -1).values, "unary"),
     "topk_idx": (lambda x: torch.topk(x, 1, -1).indices, "unary"),
     "clamp": (lambda x: torch.clamp(x, -1.5, 2.0), "unary"),
@@ -454,8 +456,6 @@ EXACT = {"remainder", "fmod", "floor_divide", "div_trunc", "div_floor", "maximum
          "clamp_tensor", "pixel_shuffle", "norm_inf", "frac"}
 
 
-@settings(250)
-@given(st.sampled_from(sorted(EXPORT_OPS)), st.data())
 def export_float_ops_match_eager(name, data):
     fn, kind = EXPORT_OPS[name]
     special = data.draw(st.booleans())
@@ -476,8 +476,6 @@ def export_float_ops_match_eager(name, data):
     compare_export(name, expected, actual, reference, None if name in EXACT else 2e-4)
 
 
-@settings(250)
-@given(st.sampled_from(sorted(INT_EXPORT_OPS)), st.sampled_from([np.int32, np.int64]), st.data())
 def export_int_ops_match_eager(name, dtype, data):
     shape = data.draw(hnp.array_shapes(min_dims=2, max_dims=2, min_side=1, max_side=4))
     x = data.draw(hnp.arrays(dtype, shape, elements=st.integers(-20, 20)))
@@ -489,6 +487,11 @@ def export_int_ops_match_eager(name, dtype, data):
 def properties():
     for f in (integer_division_modes, float_division_modes, stable_sort_matches_numpy, unique_matches_numpy,
               searchsorted_matches_numpy, bincount_matches_numpy, quantile_matches_numpy, cumulative_ops_match_numpy,
-              argmax_argmin_match_numpy, topk_kthvalue_consistent_with_sort, layout_does_not_change_results,
-              export_float_ops_match_eager, export_int_ops_match_eager):
+              argmax_argmin_match_numpy, topk_kthvalue_consistent_with_sort, layout_does_not_change_results):
         yield f.__name__, f
+    # One property per exported op, so each op gets its own examples and its own failure report.
+    for name in sorted(EXPORT_OPS):
+        yield f"export_float:{name}", settings(12)(given(st.just(name), st.data())(export_float_ops_match_eager))
+    for name in sorted(INT_EXPORT_OPS):
+        yield f"export_int:{name}", settings(12)(given(st.just(name), st.sampled_from([np.int32, np.int64]),
+                                                       st.data())(export_int_ops_match_eager))

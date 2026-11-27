@@ -1,0 +1,7 @@
+{
+  "id": "torch-unique-empty-harness",
+  "library": "torch",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "unique_consecutive branch indexed an empty (1, 0) input; the property, not PyTorch, raised. Fixed."
+}

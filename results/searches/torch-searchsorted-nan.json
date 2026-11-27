@@ -1,0 +1,449 @@
+{
+  "at": "2026-11-27T20:28:40.182401+00:00",
+  "searches": [
+    {
+      "query": "repo:pytorch/pytorch searchsorted nan",
+      "kind": "issues",
+      "total": 27,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor] Fix isin_sorting missing a present inf when test_elements contain nan",
+          "url": "https://github.com/pytorch/pytorch/pull/199406",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] torch.isin returns False for a present inf when the test set contains nan",
+          "url": "https://github.com/pytorch/pytorch/issues/198484",
+          "state": "open"
+        },
+        {
+          "title": "searchsorted handling of nan",
+          "url": "https://github.com/pytorch/pytorch/issues/158738",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Add segment_reduce backward lowering",
+          "url": "https://github.com/pytorch/pytorch/pull/203994",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] searchsorted with `sorter` on a column-major `sorted_sequence` reads past the end of `sorter` (illegal memory access)",
+          "url": "https://github.com/pytorch/pytorch/issues/206380",
+          "state": "closed"
+        },
+        {
+          "title": "\u2602\ufe0f [PT2] Validation lost",
+          "url": "https://github.com/pytorch/pytorch/issues/197554",
+          "state": "open"
+        },
+        {
+          "title": "Function Request: np.interp",
+          "url": "https://github.com/pytorch/pytorch/issues/50334",
+          "state": "open"
+        },
+        {
+          "title": "`dtype` promotion of `out=` functions on meta inputs not consistent.",
+          "url": "https://github.com/pytorch/pytorch/issues/138399",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] weight_norm(..., name=\"bias\") returns wrong values and non-finite gradients",
+          "url": "https://github.com/pytorch/pytorch/issues/198676",
+          "state": "closed"
+        },
+        {
+          "title": "MPS: scatter/index_put_ raises out-of-range negative index errors on large tensors in a mesh-processing pipeline (dual contouring + QEM decimation)",
+          "url": "https://github.com/pytorch/pytorch/issues/195595",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] Stop hipify from rewriting std::max/std::min to ::max/::min",
+          "url": "https://github.com/pytorch/pytorch/pull/199444",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Add histogram and histogramdd kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/196280",
+          "state": "open"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[Testcase Refactoring] Add hardware classification to APoT linear tests",
+          "url": "https://github.com/pytorch/pytorch/pull/192636",
+          "state": "closed"
+        },
+        {
+          "title": "Fix vectorized float32 to uint8 conversion on AArch64",
+          "url": "https://github.com/pytorch/pytorch/pull/169937",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "`aot_eager` does not error on mismatching data-types in out tensors.",
+          "url": "https://github.com/pytorch/pytorch/issues/137213",
+          "state": "closed"
+        },
+        {
+          "title": "Fix torch.searchsorted behavior with inf and nan values (#158738), following up on PR #159403",
+          "url": "https://github.com/pytorch/pytorch/pull/159632",
+          "state": "closed"
+        },
+        {
+          "title": "Fix torch.searchsorted behavior with inf and nan values (#158738)",
+          "url": "https://github.com/pytorch/pytorch/pull/159403",
+          "state": "closed"
+        },
+        {
+          "title": "Error message doesn't fully cover all situations",
+          "url": "https://github.com/pytorch/pytorch/issues/146305",
+          "state": "closed"
+        },
+        {
+          "title": "Seq2Seq Model Training on MacBook Pro M3 MAX with MPS Results in NaN Loss",
+          "url": "https://github.com/pytorch/pytorch/issues/116601",
+          "state": "closed"
+        },
+        {
+          "title": "Pytorch -  cpu only & caffe2 build failing",
+          "url": "https://github.com/pytorch/pytorch/issues/105655",
+          "state": "closed"
+        },
+        {
+          "title": "Port kernels to be structured [tracker]",
+          "url": "https://github.com/pytorch/pytorch/issues/55070",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo][numpy] Add support for np.dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/103546",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "Implement histogram operator on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/58780",
+          "state": "closed"
+        },
+        {
+          "title": "Bucketization (#7284)",
+          "url": "https://github.com/pytorch/pytorch/pull/34577",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch searchsorted NaN sorted_sequence",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "searchsorted handling of nan",
+          "url": "https://github.com/pytorch/pytorch/issues/158738",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] searchsorted with `sorter` on a column-major `sorted_sequence` reads past the end of `sorter` (illegal memory access)",
+          "url": "https://github.com/pytorch/pytorch/issues/206380",
+          "state": "closed"
+        },
+        {
+          "title": "Error message doesn't fully cover all situations",
+          "url": "https://github.com/pytorch/pytorch/issues/146305",
+          "state": "closed"
+        },
+        {
+          "title": "Implement histogram operator on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/58780",
+          "state": "closed"
+        },
+        {
+          "title": "Bucketization (#7284)",
+          "url": "https://github.com/pytorch/pytorch/pull/34577",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch bucketize nan",
+      "kind": "issues",
+      "total": 52,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[DTensor] Drop Partial(min) rule for bucketize",
+          "url": "https://github.com/pytorch/pytorch/pull/205166",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Add segment_reduce backward lowering",
+          "url": "https://github.com/pytorch/pytorch/pull/203994",
+          "state": "open"
+        },
+        {
+          "title": "[DTensor] bucketize keeps Partial(min) but nan inputs map to the last bucket, giving wrong results",
+          "url": "https://github.com/pytorch/pytorch/issues/204977",
+          "state": "closed"
+        },
+        {
+          "title": "[DTensor] Remove partial pass-through rules that are wrong with NaN",
+          "url": "https://github.com/pytorch/pytorch/pull/205431",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Lower embedding_bag forward to a jagged reduction",
+          "url": "https://github.com/pytorch/pytorch/pull/203486",
+          "state": "open"
+        },
+        {
+          "title": "[CI fix] [DTensor] Run DistPartialNaNInfTest on CPU-only hosts",
+          "url": "https://github.com/pytorch/pytorch/pull/206412",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] searchsorted with `sorter` on a column-major `sorted_sequence` reads past the end of `sorter` (illegal memory access)",
+          "url": "https://github.com/pytorch/pytorch/issues/206380",
+          "state": "closed"
+        },
+        {
+          "title": "Add torch.tensor replacement and int_tensor prim",
+          "url": "https://github.com/pytorch/pytorch/pull/88221",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Lower aten._to_dtype_rounded",
+          "url": "https://github.com/pytorch/pytorch/pull/202755",
+          "state": "open"
+        },
+        {
+          "title": "`dtype` promotion of `out=` functions on meta inputs not consistent.",
+          "url": "https://github.com/pytorch/pytorch/issues/138399",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] Stop hipify from rewriting std::max/std::min to ::max/::min",
+          "url": "https://github.com/pytorch/pytorch/pull/199444",
+          "state": "closed"
+        },
+        {
+          "title": "[export_python] inductor: readable wrapper launches each kernel with its compile-time autotuned config",
+          "url": "https://github.com/pytorch/pytorch/pull/198311",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[Testcase Refactoring] Add hardware classification to APoT linear tests",
+          "url": "https://github.com/pytorch/pytorch/pull/192636",
+          "state": "closed"
+        },
+        {
+          "title": "[module-level kernels] inductor: launch each kernel with the config compile-time autotuning chose",
+          "url": "https://github.com/pytorch/pytorch/pull/200522",
+          "state": "closed"
+        },
+        {
+          "title": "Fix bucketize NaN handling in Triton codegen",
+          "url": "https://github.com/pytorch/pytorch/pull/176579",
+          "state": "closed"
+        },
+        {
+          "title": "Fix bucketize NaN handling in Triton codegen",
+          "url": "https://github.com/pytorch/pytorch/pull/176577",
+          "state": "closed"
+        },
+        {
+          "title": "Fix bucketize NaN handling in Triton codegen",
+          "url": "https://github.com/pytorch/pytorch/pull/176575",
+          "state": "closed"
+        },
+        {
+          "title": "Fix bucketize nan inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/173168",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "Mac build from source error ",
+          "url": "https://github.com/pytorch/pytorch/issues/34451",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] [CUDA] torch.bucketize produces inconsistent results for nan values between Eager and Inductor modes on CUDA",
+          "url": "https://github.com/pytorch/pytorch/issues/173133",
+          "state": "closed"
+        },
+        {
+          "title": "tmpxft_00008487_00000000-6_THCStorage.compute_86.cudafe1.cpp:(.text+0x60b): additional relocation overflows omitted from the output when build PyTorch 1.8.2 from source",
+          "url": "https://github.com/pytorch/pytorch/issues/70521",
+          "state": "open"
+        },
+        {
+          "title": "`aot_eager` does not error on mismatching data-types in out tensors.",
+          "url": "https://github.com/pytorch/pytorch/issues/137213",
+          "state": "closed"
+        },
+        {
+          "title": "caffe2 install VS2019 CUDA 10.1 lib\\torch.lib : fatal error LNK1248: image size (10028FA9F) exceeds maximum allowable size (FFFFFFFF) ",
+          "url": "https://github.com/pytorch/pytorch/issues/27840",
+          "state": "closed"
+        },
+        {
+          "title": "Confusing documentation for torch.bucketize",
+          "url": "https://github.com/pytorch/pytorch/issues/144504",
+          "state": "closed"
+        },
+        {
+          "title": "Seq2Seq Model Training on MacBook Pro M3 MAX with MPS Results in NaN Loss",
+          "url": "https://github.com/pytorch/pytorch/issues/116601",
+          "state": "closed"
+        },
+        {
+          "title": "Problem installing from source on CentOS 6.5",
+          "url": "https://github.com/pytorch/pytorch/issues/28444",
+          "state": "closed"
+        },
+        {
+          "title": "Problem when installing pytorch 1.4 from source on Centos 6.3",
+          "url": "https://github.com/pytorch/pytorch/issues/28497",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "Port kernels to be structured [tracker]",
+          "url": "https://github.com/pytorch/pytorch/issues/55070",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] lowering with aten.t.default  = missing decomposition, or 'found both a fallback and decomp for same kernel\", plus 19 other decomps",
+          "url": "https://github.com/pytorch/pytorch/issues/95107",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault (core dumped) when build pytorch from source",
+          "url": "https://github.com/pytorch/pytorch/issues/38638",
+          "state": "closed"
+        },
+        {
+          "title": "USE_SYSTEM_XNNPACK: relocation R_X86_64_PC32 against symbol `cpuinfo_isa' can not be used when making a shared object; recompile with -fPIC",
+          "url": "https://github.com/pytorch/pytorch/issues/60332",
+          "state": "closed"
+        },
+        {
+          "title": " fatal error LNK1248 for torch_cpu.lib ",
+          "url": "https://github.com/pytorch/pytorch/issues/31852",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "[caffe2] Failed to run 'bash ../tools/build_pytorch_libs.sh --use-cuda --use-fbgemm --use-nnpack --use-mkldnn --use-qnnpack caffe2'",
+          "url": "https://github.com/pytorch/pytorch/issues/13962",
+          "state": "closed"
+        },
+        {
+          "title": "/home/admin888/Desktop/NewDensePose/pytorch/aten/src/ATen/CUDAGenerator.h(16): error: member function declared with \"override\" does not override a base class member",
+          "url": "https://github.com/pytorch/pytorch/issues/22391",
+          "state": "closed"
+        },
+        {
+          "title": "Compilation error with CUDA 10.0/ninja on Linux",
+          "url": "https://github.com/pytorch/pytorch/issues/23573",
+          "state": "closed"
+        },
+        {
+          "title": "Bucketization (#7284)",
+          "url": "https://github.com/pytorch/pytorch/pull/34577",
+          "state": "closed"
+        },
+        {
+          "title": "Pytorch 1.6.0  linking error when linking `libtorch_cuda.dylib` on macOS 10.13.6 with CUDA support",
+          "url": "https://github.com/pytorch/pytorch/issues/42271",
+          "state": "closed"
+        },
+        {
+          "title": "[Windows CUDA Build] Unknown option '-Xcompiler /w -w'",
+          "url": "https://github.com/pytorch/pytorch/issues/44599",
+          "state": "closed"
+        },
+        {
+          "title": "Source build only uses 1 thread",
+          "url": "https://github.com/pytorch/pytorch/issues/32914",
+          "state": "closed"
+        },
+        {
+          "title": "Windows build failed: error C2672: 'convert_to_int_of_same_size': no matching overloaded function found",
+          "url": "https://github.com/pytorch/pytorch/issues/22332",
+          "state": "closed"
+        },
+        {
+          "title": "Caffe2 build on windows 10 fails with \"ninja: build stopped: subcommand failed.\"",
+          "url": "https://github.com/pytorch/pytorch/issues/20681",
+          "state": "closed"
+        },
+        {
+          "title": "Issue on installation from source",
+          "url": "https://github.com/pytorch/pytorch/issues/24380",
+          "state": "closed"
+        },
+        {
+          "title": "[Caffe2 & Windows] Unresolved external symbol from torch.pb",
+          "url": "https://github.com/pytorch/pytorch/issues/16134",
+          "state": "closed"
+        },
+        {
+          "title": "Build failing at torch/lib/c10d/ProcessGroupMPI.cpp",
+          "url": "https://github.com/pytorch/pytorch/issues/14078",
+          "state": "closed"
+        },
+        {
+          "title": "Failed to run 'bash ../tools/build_pytorch_libs.sh --use-cuda --use-nnpack --use-mkldnn --use-qnnpack caffe2'",
+          "url": "https://github.com/pytorch/pytorch/issues/14179",
+          "state": "closed"
+        },
+        {
+          "title": "Makefile:138: recipe for target 'all' failed make: *** [all] Error 2 Failed to run 'bash ../tools/build_pytorch_libs.sh --use-cuda --use-nnpack --use-mkldnn --use-qnnpack caffe2'",
+          "url": "https://github.com/pytorch/pytorch/issues/14178",
+          "state": "closed"
+        },
+        {
+          "title": "Build failure: /opt/pytorch/torch/csrc/Dtype.cpp:44:33: error: cast between incompatible function types from \u2018PyObject* (*)(THPDtype*)\u2019 {aka \u2018_object* (*)(THPDtype*)\u2019} to \u2018getter\u2019 {aka \u2018_object* (*)(_object*, void*)\u2019} [-Werror=cast-function-type]",
+          "url": "https://github.com/pytorch/pytorch/issues/14162",
+          "state": "closed"
+        },
+        {
+          "title": "Build failure /opt/pytorch/caffe2/core/common_gpu.h:5:10: fatal error: cuda.h: No such file or directory",
+          "url": "https://github.com/pytorch/pytorch/issues/14144",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

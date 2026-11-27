@@ -1,0 +1,7 @@
+{
+  "id": "numpy-u-trailing-nul",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "documented behaviour",
+  "detail": "strip/partition/astype results ending in NUL lose it in fixed-width str_ arrays. Trailing NULs are padding by definition of the dtype. Reference corrected."
+}

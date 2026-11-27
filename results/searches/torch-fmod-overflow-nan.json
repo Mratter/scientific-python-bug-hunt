@@ -1,0 +1,3125 @@
+{
+  "at": "2026-11-27T20:38:16.346418+00:00",
+  "searches": [
+    {
+      "query": "repo:pytorch/pytorch fmod nan",
+      "kind": "issues",
+      "total": 67,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor][cpu] Use fmod for vectorized float remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/202244",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "torch.fmod and torch.remainder return NaN on the vectorized path where the scalar path is correct (the fmod half of #77742)",
+          "url": "https://github.com/pytorch/pytorch/issues/193753",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cuda] `torch.remainder` / `torch.fmod` wrong results under `torch.compile` on CUDA for large |a/b| ratios",
+          "url": "https://github.com/pytorch/pytorch/issues/194345",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Match eager pointwise numerics in strict modes",
+          "url": "https://github.com/pytorch/pytorch/pull/200768",
+          "state": "open"
+        },
+        {
+          "title": "Add exact OpInfo checks for nextafter",
+          "url": "https://github.com/pytorch/pytorch/pull/203916",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "torch.Tensor.remainder raises a floating point exception when divisor is -1",
+          "url": "https://github.com/pytorch/pytorch/issues/124644",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "Widen Vectorized<Half>::fmod to float on NEON",
+          "url": "https://github.com/pytorch/pytorch/pull/193780",
+          "state": "closed"
+        },
+        {
+          "title": "IRSimplifier performs unsafe transformation on mod: m*n%m -> 0",
+          "url": "https://github.com/pytorch/pytorch/issues/53442",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "[`torch compile`] Wrong output under sdpa decode optimizations in transformers",
+          "url": "https://github.com/pytorch/pytorch/issues/203614",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] torch.remainder returns incorrect results for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/issues/200266",
+          "state": "closed"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "GCC 16.1 ICE compiling resolve_cubic_taps in GridSampler.cpp",
+          "url": "https://github.com/pytorch/pytorch/issues/203363",
+          "state": "closed"
+        },
+        {
+          "title": "Fix torch.remainder giving a zero result the dividend's sign",
+          "url": "https://github.com/pytorch/pytorch/pull/193776",
+          "state": "closed"
+        },
+        {
+          "title": "Add torch.tensor replacement and int_tensor prim",
+          "url": "https://github.com/pytorch/pytorch/pull/88221",
+          "state": "open"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CUDA] torch.div(rounding_mode=\"floor\") mismatches eager for infinite inputs",
+          "url": "https://github.com/pytorch/pytorch/issues/188048",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Inductor div floor nonfinite CUDA results",
+          "url": "https://github.com/pytorch/pytorch/pull/188049",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] torch.div(rounding_mode=\"floor\") has different nonfinite semantics from CPU/CUDA",
+          "url": "https://github.com/pytorch/pytorch/issues/189243",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "Move c10/util math helper headers into torch/headeronly",
+          "url": "https://github.com/pytorch/pytorch/pull/194673",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[mps/inductor] Add support for fmod().",
+          "url": "https://github.com/pytorch/pytorch/pull/144449",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/129536",
+          "state": "closed"
+        },
+        {
+          "title": "strange behaviour in torch.div",
+          "url": "https://github.com/pytorch/pytorch/issues/77742",
+          "state": "closed"
+        },
+        {
+          "title": "add testing support for Vectorized<Half>",
+          "url": "https://github.com/pytorch/pytorch/pull/122798",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.fmod` produces inconsistent results in eager and compile mode",
+          "url": "https://github.com/pytorch/pytorch/issues/97333",
+          "state": "closed"
+        },
+        {
+          "title": "nvrtc: error: invalid value for --gpu-architecture (-arch)",
+          "url": "https://github.com/pytorch/pytorch/issues/87595",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/98330",
+          "state": "closed"
+        },
+        {
+          "title": "Port kernels to be structured [tracker]",
+          "url": "https://github.com/pytorch/pytorch/issues/55070",
+          "state": "closed"
+        },
+        {
+          "title": "Add 1 test case for Convtranspose1D in op microbenchmark",
+          "url": "https://github.com/pytorch/pytorch/pull/127216",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "Failure to compile a function that takes a remainder of randint result",
+          "url": "https://github.com/pytorch/pytorch/issues/117435",
+          "state": "closed"
+        },
+        {
+          "title": "det_backward: correct & more robust & with complex support",
+          "url": "https://github.com/pytorch/pytorch/pull/58195",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo][numpy] Add support for np.dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/103546",
+          "state": "closed"
+        },
+        {
+          "title": "Dynamo ONNX export fails ",
+          "url": "https://github.com/pytorch/pytorch/issues/115509",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] fmod tests fail on CPU with bfloat16",
+          "url": "https://github.com/pytorch/pytorch/issues/78389",
+          "state": "closed"
+        },
+        {
+          "title": "Vectorized fmod on CPU computes wrong result",
+          "url": "https://github.com/pytorch/pytorch/issues/79009",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Elementwise binary ops I tests",
+          "url": "https://github.com/pytorch/pytorch/pull/78837",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Implements refs for gcd, lcm and remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/78747",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "Make addcmul and addcdiv support different dtypes",
+          "url": "https://github.com/pytorch/pytorch/pull/74234",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        },
+        {
+          "title": "adding a note to the documentation of polar",
+          "url": "https://github.com/pytorch/pytorch/pull/63259",
+          "state": "closed"
+        },
+        {
+          "title": "bitwise_or: Port to strucutred",
+          "url": "https://github.com/pytorch/pytorch/pull/60811",
+          "state": "closed"
+        },
+        {
+          "title": "OpInfo: `fmod` and `remainder`",
+          "url": "https://github.com/pytorch/pytorch/pull/57941",
+          "state": "closed"
+        },
+        {
+          "title": "Migrate `fmod` and `fmod_`  from TH to ATen (CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/47323",
+          "state": "closed"
+        },
+        {
+          "title": "avoid CPU std::copysign segfault when compiling on arm64 with gcc 7.5 / 8 for CUDA",
+          "url": "https://github.com/pytorch/pytorch/pull/51834",
+          "state": "closed"
+        },
+        {
+          "title": "Error occurs when inferring a scripted module with libtorch c++ on a cuda device ",
+          "url": "https://github.com/pytorch/pytorch/issues/48479",
+          "state": "closed"
+        },
+        {
+          "title": "Fix remainder type promotion",
+          "url": "https://github.com/pytorch/pytorch/pull/48668",
+          "state": "closed"
+        },
+        {
+          "title": "Add division overload with rounding_mode selection",
+          "url": "https://github.com/pytorch/pytorch/pull/50280",
+          "state": "closed"
+        },
+        {
+          "title": "[NNC] Fix lowering of aten::remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/47611",
+          "state": "closed"
+        },
+        {
+          "title": "Vsx initial support issue27678 ",
+          "url": "https://github.com/pytorch/pytorch/pull/41541",
+          "state": "closed"
+        },
+        {
+          "title": "[numpy compatibility] torch.fmod : Divisor  0",
+          "url": "https://github.com/pytorch/pytorch/pull/42668",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault when dividing by zero with integer tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/327",
+          "state": "closed"
+        },
+        {
+          "title": "Port `remainder` from TH to ATen (CPU and CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/34136",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        },
+        {
+          "title": "Make torch.arange consistent with numpy.arange",
+          "url": "https://github.com/pytorch/pytorch/pull/5600",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder nan",
+      "kind": "issues",
+      "total": 85,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor][cpu] Use fmod for vectorized float remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/202244",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Match eager pointwise numerics in strict modes",
+          "url": "https://github.com/pytorch/pytorch/pull/200768",
+          "state": "open"
+        },
+        {
+          "title": "[Test] Refactor test_equal to improve test reuse for OOT backends",
+          "url": "https://github.com/pytorch/pytorch/pull/196954",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cuda] `torch.remainder` / `torch.fmod` wrong results under `torch.compile` on CUDA for large |a/b| ratios",
+          "url": "https://github.com/pytorch/pytorch/issues/194345",
+          "state": "open"
+        },
+        {
+          "title": "torch.fmod and torch.remainder return NaN on the vectorized path where the scalar path is correct (the fmod half of #77742)",
+          "url": "https://github.com/pytorch/pytorch/issues/193753",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Handle non-comparable arguments in index_propagation Min/Max",
+          "url": "https://github.com/pytorch/pytorch/pull/188337",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Add Decimal support for math and cmath",
+          "url": "https://github.com/pytorch/pytorch/pull/203250",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Typed CuTeDSL scalar math and numerical helpers",
+          "url": "https://github.com/pytorch/pytorch/pull/205376",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "[CPU] Add RVV vectorized kernel for FusedAdam (float/double)",
+          "url": "https://github.com/pytorch/pytorch/pull/198351",
+          "state": "open"
+        },
+        {
+          "title": "[CPU] logit_backward and six activation backward kernels return a different gradient at NaN depending on tensor length",
+          "url": "https://github.com/pytorch/pytorch/issues/195075",
+          "state": "open"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "torch.Tensor.remainder raises a floating point exception when divisor is -1",
+          "url": "https://github.com/pytorch/pytorch/issues/124644",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] Statically typed, narrower remainder in vectorized_templated_elementwise_kernel",
+          "url": "https://github.com/pytorch/pytorch/pull/202201",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "fixes:division by zero check for inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/178591",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] torch.remainder returns incorrect results for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/issues/200266",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "Widen Vectorized<Half>::fmod to float on NEON",
+          "url": "https://github.com/pytorch/pytorch/pull/193780",
+          "state": "closed"
+        },
+        {
+          "title": "Fix NaN-dependent tensor length inconsistency in CPU backward kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/195204",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Keep layer_norm/rms_norm huge-M gamma/beta partial sums in fp32",
+          "url": "https://github.com/pytorch/pytorch/pull/201867",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Replicate contended atomic scatters into per-program copies (#203724)",
+          "url": "https://github.com/pytorch/pytorch/pull/203724",
+          "state": "open"
+        },
+        {
+          "title": "MPS: allocator-state-dependent silently wrong matmul results (10-30% of scale) on 2.7-2.13.0; masked (not root-fixed) by #187441",
+          "url": "https://github.com/pytorch/pytorch/issues/193487",
+          "state": "open"
+        },
+        {
+          "title": "Performance improvement in Autograd Forward AD using ZeroTensors",
+          "url": "https://github.com/pytorch/pytorch/issues/69687",
+          "state": "open"
+        },
+        {
+          "title": "[caffe2/layer_norm] Match AVX2 numerics on NEON in moments and bf16/half output (#204869)",
+          "url": "https://github.com/pytorch/pytorch/pull/204869",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] NHWC gather for upsample_bilinear2d_backward",
+          "url": "https://github.com/pytorch/pytorch/pull/201107",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Support math.atan2/copysign/remainder on user-defined objects",
+          "url": "https://github.com/pytorch/pytorch/pull/197498",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] [ROCm] [FlyDSL] Extend general gfx950 FlexAttention kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/204202",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Decide modular indexing per backend with a measured GPU heuristic",
+          "url": "https://github.com/pytorch/pytorch/pull/203528",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Vectorize aligned ragged row interiors",
+          "url": "https://github.com/pytorch/pytorch/pull/200090",
+          "state": "open"
+        },
+        {
+          "title": "Fix torch.remainder giving a zero result the dividend's sign",
+          "url": "https://github.com/pytorch/pytorch/pull/193776",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Add segment_reduce support with native Metal kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/186540",
+          "state": "closed"
+        },
+        {
+          "title": "Add torch.tensor replacement and int_tensor prim",
+          "url": "https://github.com/pytorch/pytorch/pull/88221",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Add gfx950 FlyDSL FlexAttention forward",
+          "url": "https://github.com/pytorch/pytorch/pull/194309",
+          "state": "closed"
+        },
+        {
+          "title": "Avoid UB in float to signed integer casts",
+          "url": "https://github.com/pytorch/pytorch/pull/185691",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CPU] Fix int8/uint8 min/max vectorized reductions polluted by inactive lanes",
+          "url": "https://github.com/pytorch/pytorch/pull/191543",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Skip folding inf/nan to int in index propagation",
+          "url": "https://github.com/pytorch/pytorch/pull/190427",
+          "state": "closed"
+        },
+        {
+          "title": "[ATen] Re-land: Handle vectorized_loop tail with masked vop, not scalar op (#200101)",
+          "url": "https://github.com/pytorch/pytorch/pull/200101",
+          "state": "closed"
+        },
+        {
+          "title": "upstream blockscaled_tma from quant_cast_bench to core",
+          "url": "https://github.com/pytorch/pytorch/pull/198947",
+          "state": "closed"
+        },
+        {
+          "title": "[SDPA] cuDNN backward returns NaN grad_q for seq_len % 128 == 64 with attn_mask on H100/H200 (regression since 2.11, default backend)",
+          "url": "https://github.com/pytorch/pytorch/issues/196678",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] Row-parallel last-dim and 1-D cumsum / cumprod on gfx950 and gfx1250",
+          "url": "https://github.com/pytorch/pytorch/pull/206268",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "[Eager] Add FlyDSL native RMSNorm forward override",
+          "url": "https://github.com/pytorch/pytorch/pull/191447",
+          "state": "closed"
+        },
+        {
+          "title": "Fix 1+erf catastrophic cancellation in gelu, Normal.cdf, and ndtr",
+          "url": "https://github.com/pytorch/pytorch/pull/189234",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "Raise runtime error if remainder by zero on compile similar like eager",
+          "url": "https://github.com/pytorch/pytorch/pull/174889",
+          "state": "closed"
+        },
+        {
+          "title": "[_native][3/8] Add shared tile reduction and the row driver",
+          "url": "https://github.com/pytorch/pytorch/pull/195052",
+          "state": "closed"
+        },
+        {
+          "title": "fix:  Silent Out-of-Bounds Read for Strided/OffSet Compiled Kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/192227",
+          "state": "closed"
+        },
+        {
+          "title": "[mtia][inductor] Fix clamp dtype preservation and acosh numerical stability",
+          "url": "https://github.com/pytorch/pytorch/pull/174999",
+          "state": "closed"
+        },
+        {
+          "title": "wrong gradients with compiled flex attention",
+          "url": "https://github.com/pytorch/pytorch/issues/158212",
+          "state": "closed"
+        },
+        {
+          "title": "nvrtc: error: invalid value for --gpu-architecture (-arch)",
+          "url": "https://github.com/pytorch/pytorch/issues/87595",
+          "state": "closed"
+        },
+        {
+          "title": "Failure to compile a function that takes a remainder of randint result",
+          "url": "https://github.com/pytorch/pytorch/issues/117435",
+          "state": "closed"
+        },
+        {
+          "title": "Add 1 test case for Convtranspose1D in op microbenchmark",
+          "url": "https://github.com/pytorch/pytorch/pull/127216",
+          "state": "closed"
+        },
+        {
+          "title": "Port kernels to be structured [tracker]",
+          "url": "https://github.com/pytorch/pytorch/issues/55070",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "improve unique performance on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/107846",
+          "state": "closed"
+        },
+        {
+          "title": "Dynamo ONNX export fails ",
+          "url": "https://github.com/pytorch/pytorch/issues/115509",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo][numpy] Add support for np.dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/103546",
+          "state": "closed"
+        },
+        {
+          "title": "Make the Index Rounding Mode Consistent Between the 2D and 3D GridSample Nearest Neighbor Interpolations",
+          "url": "https://github.com/pytorch/pytorch/pull/97000",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Implements refs for gcd, lcm and remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/78747",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Elementwise binary ops I tests",
+          "url": "https://github.com/pytorch/pytorch/pull/78837",
+          "state": "closed"
+        },
+        {
+          "title": "Complex Numbers Support",
+          "url": "https://github.com/pytorch/pytorch/issues/33152",
+          "state": "closed"
+        },
+        {
+          "title": "Make addcmul and addcdiv support different dtypes",
+          "url": "https://github.com/pytorch/pytorch/pull/74234",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "[opinfo] use dtypes instead of dtypesIfCPU",
+          "url": "https://github.com/pytorch/pytorch/pull/67619",
+          "state": "closed"
+        },
+        {
+          "title": "Clean Up ZeRO",
+          "url": "https://github.com/pytorch/pytorch/pull/60285",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        },
+        {
+          "title": "OpInfo: `fmod` and `remainder`",
+          "url": "https://github.com/pytorch/pytorch/pull/57941",
+          "state": "closed"
+        },
+        {
+          "title": "Update floor_divide behavior in line with NumPy 1.20",
+          "url": "https://github.com/pytorch/pytorch/pull/56893",
+          "state": "closed"
+        },
+        {
+          "title": "avoid CPU std::copysign segfault when compiling on arm64 with gcc 7.5 / 8 for CUDA",
+          "url": "https://github.com/pytorch/pytorch/pull/51834",
+          "state": "closed"
+        },
+        {
+          "title": "Fix remainder type promotion",
+          "url": "https://github.com/pytorch/pytorch/pull/48668",
+          "state": "closed"
+        },
+        {
+          "title": "Error occurs when inferring a scripted module with libtorch c++ on a cuda device ",
+          "url": "https://github.com/pytorch/pytorch/issues/48479",
+          "state": "closed"
+        },
+        {
+          "title": "Migrate `fmod` and `fmod_`  from TH to ATen (CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/47323",
+          "state": "closed"
+        },
+        {
+          "title": "[NNC] Fix lowering of aten::remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/47611",
+          "state": "closed"
+        },
+        {
+          "title": "Added better tests for math ops and unified them",
+          "url": "https://github.com/pytorch/pytorch/pull/21125",
+          "state": "closed"
+        },
+        {
+          "title": "Port `remainder` from TH to ATen (CPU and CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/34136",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault when dividing by zero with integer tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/327",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        },
+        {
+          "title": "Disable nondeterministic CTCLoss from cuDNN",
+          "url": "https://github.com/pytorch/pytorch/issues/21680",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Remainder function on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/1170",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod returns nan",
+      "kind": "issues",
+      "total": 32,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "Add exact OpInfo checks for nextafter",
+          "url": "https://github.com/pytorch/pytorch/pull/203916",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Match eager pointwise numerics in strict modes",
+          "url": "https://github.com/pytorch/pytorch/pull/200768",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "Widen Vectorized<Half>::fmod to float on NEON",
+          "url": "https://github.com/pytorch/pytorch/pull/193780",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] torch.remainder returns incorrect results for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/issues/200266",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Inductor div floor nonfinite CUDA results",
+          "url": "https://github.com/pytorch/pytorch/pull/188049",
+          "state": "closed"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CUDA] torch.div(rounding_mode=\"floor\") mismatches eager for infinite inputs",
+          "url": "https://github.com/pytorch/pytorch/issues/188048",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "Move c10/util math helper headers into torch/headeronly",
+          "url": "https://github.com/pytorch/pytorch/pull/194673",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/129536",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/98330",
+          "state": "closed"
+        },
+        {
+          "title": "Failure to compile a function that takes a remainder of randint result",
+          "url": "https://github.com/pytorch/pytorch/issues/117435",
+          "state": "closed"
+        },
+        {
+          "title": "det_backward: correct & more robust & with complex support",
+          "url": "https://github.com/pytorch/pytorch/pull/58195",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo][numpy] Add support for np.dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/103546",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] fmod tests fail on CPU with bfloat16",
+          "url": "https://github.com/pytorch/pytorch/issues/78389",
+          "state": "closed"
+        },
+        {
+          "title": "adding a note to the documentation of polar",
+          "url": "https://github.com/pytorch/pytorch/pull/63259",
+          "state": "closed"
+        },
+        {
+          "title": "OpInfo: `fmod` and `remainder`",
+          "url": "https://github.com/pytorch/pytorch/pull/57941",
+          "state": "closed"
+        },
+        {
+          "title": "Migrate `fmod` and `fmod_`  from TH to ATen (CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/47323",
+          "state": "closed"
+        },
+        {
+          "title": "[numpy compatibility] torch.fmod : Divisor  0",
+          "url": "https://github.com/pytorch/pytorch/pull/42668",
+          "state": "closed"
+        },
+        {
+          "title": "Port `remainder` from TH to ATen (CPU and CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/34136",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        },
+        {
+          "title": "Make torch.arange consistent with numpy.arange",
+          "url": "https://github.com/pytorch/pytorch/pull/5600",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder returns nan",
+      "kind": "issues",
+      "total": 44,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[Inductor] Match eager pointwise numerics in strict modes",
+          "url": "https://github.com/pytorch/pytorch/pull/200768",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "[Test] Refactor test_equal to improve test reuse for OOT backends",
+          "url": "https://github.com/pytorch/pytorch/pull/196954",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Handle non-comparable arguments in index_propagation Min/Max",
+          "url": "https://github.com/pytorch/pytorch/pull/188337",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Typed CuTeDSL scalar math and numerical helpers",
+          "url": "https://github.com/pytorch/pytorch/pull/205376",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Add Decimal support for math and cmath",
+          "url": "https://github.com/pytorch/pytorch/pull/203250",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "[CPU] Add RVV vectorized kernel for FusedAdam (float/double)",
+          "url": "https://github.com/pytorch/pytorch/pull/198351",
+          "state": "open"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] Statically typed, narrower remainder in vectorized_templated_elementwise_kernel",
+          "url": "https://github.com/pytorch/pytorch/pull/202201",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] torch.remainder returns incorrect results for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/issues/200266",
+          "state": "closed"
+        },
+        {
+          "title": "fixes:division by zero check for inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/178591",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "Widen Vectorized<Half>::fmod to float on NEON",
+          "url": "https://github.com/pytorch/pytorch/pull/193780",
+          "state": "closed"
+        },
+        {
+          "title": "MPS: allocator-state-dependent silently wrong matmul results (10-30% of scale) on 2.7-2.13.0; masked (not root-fixed) by #187441",
+          "url": "https://github.com/pytorch/pytorch/issues/193487",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Decide modular indexing per backend with a measured GPU heuristic",
+          "url": "https://github.com/pytorch/pytorch/pull/203528",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Replicate contended atomic scatters into per-program copies (#203724)",
+          "url": "https://github.com/pytorch/pytorch/pull/203724",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] NHWC gather for upsample_bilinear2d_backward",
+          "url": "https://github.com/pytorch/pytorch/pull/201107",
+          "state": "open"
+        },
+        {
+          "title": "[caffe2/layer_norm] Match AVX2 numerics on NEON in moments and bf16/half output (#204869)",
+          "url": "https://github.com/pytorch/pytorch/pull/204869",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] [ROCm] [FlyDSL] Extend general gfx950 FlexAttention kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/204202",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Support math.atan2/copysign/remainder on user-defined objects",
+          "url": "https://github.com/pytorch/pytorch/pull/197498",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Vectorize aligned ragged row interiors",
+          "url": "https://github.com/pytorch/pytorch/pull/200090",
+          "state": "open"
+        },
+        {
+          "title": "[SDPA] cuDNN backward returns NaN grad_q for seq_len % 128 == 64 with attn_mask on H100/H200 (regression since 2.11, default backend)",
+          "url": "https://github.com/pytorch/pytorch/issues/196678",
+          "state": "closed"
+        },
+        {
+          "title": "[ATen] Re-land: Handle vectorized_loop tail with masked vop, not scalar op (#200101)",
+          "url": "https://github.com/pytorch/pytorch/pull/200101",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Add gfx950 FlyDSL FlexAttention forward",
+          "url": "https://github.com/pytorch/pytorch/pull/194309",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CPU] Fix int8/uint8 min/max vectorized reductions polluted by inactive lanes",
+          "url": "https://github.com/pytorch/pytorch/pull/191543",
+          "state": "closed"
+        },
+        {
+          "title": "Avoid UB in float to signed integer casts",
+          "url": "https://github.com/pytorch/pytorch/pull/185691",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Skip folding inf/nan to int in index propagation",
+          "url": "https://github.com/pytorch/pytorch/pull/190427",
+          "state": "closed"
+        },
+        {
+          "title": "[Eager] Add FlyDSL native RMSNorm forward override",
+          "url": "https://github.com/pytorch/pytorch/pull/191447",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "[_native][3/8] Add shared tile reduction and the row driver",
+          "url": "https://github.com/pytorch/pytorch/pull/195052",
+          "state": "closed"
+        },
+        {
+          "title": "fix:  Silent Out-of-Bounds Read for Strided/OffSet Compiled Kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/192227",
+          "state": "closed"
+        },
+        {
+          "title": "Failure to compile a function that takes a remainder of randint result",
+          "url": "https://github.com/pytorch/pytorch/issues/117435",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo][numpy] Add support for np.dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/103546",
+          "state": "closed"
+        },
+        {
+          "title": "Complex Numbers Support",
+          "url": "https://github.com/pytorch/pytorch/issues/33152",
+          "state": "closed"
+        },
+        {
+          "title": "OpInfo: `fmod` and `remainder`",
+          "url": "https://github.com/pytorch/pytorch/pull/57941",
+          "state": "closed"
+        },
+        {
+          "title": "Update floor_divide behavior in line with NumPy 1.20",
+          "url": "https://github.com/pytorch/pytorch/pull/56893",
+          "state": "closed"
+        },
+        {
+          "title": "Migrate `fmod` and `fmod_`  from TH to ATen (CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/47323",
+          "state": "closed"
+        },
+        {
+          "title": "Port `remainder` from TH to ATen (CPU and CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/34136",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod overflow",
+      "kind": "issues",
+      "total": 43,
+      "complete": true,
+      "matches": [
+        {
+          "title": "torch.fmod and torch.remainder return NaN on the vectorized path where the scalar path is correct (the fmod half of #77742)",
+          "url": "https://github.com/pytorch/pytorch/issues/193753",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Cast out-of-range double CPU scalars to inf like CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/206240",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Wrap neg and abs of the integer minimum like eager",
+          "url": "https://github.com/pytorch/pytorch/pull/198601",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "Keep grid_sampler reflection fold counts in the float domain",
+          "url": "https://github.com/pytorch/pytorch/pull/203347",
+          "state": "open"
+        },
+        {
+          "title": "Floating Point Exception (core dumped) when running floordiv/remainder/fmod under torch.compile",
+          "url": "https://github.com/pytorch/pytorch/issues/143649",
+          "state": "open"
+        },
+        {
+          "title": "torch.remainder and torch.fmod produce wrong results",
+          "url": "https://github.com/pytorch/pytorch/issues/86074",
+          "state": "open"
+        },
+        {
+          "title": "grid_sampler reflection padding: int fold count is undefined past INT32_MAX and reflects far coordinates to the wrong side",
+          "url": "https://github.com/pytorch/pytorch/issues/203555",
+          "state": "open"
+        },
+        {
+          "title": "FPE Crash in torch.fmod with large negative integer modulo value",
+          "url": "https://github.com/pytorch/pytorch/issues/153203",
+          "state": "open"
+        },
+        {
+          "title": "[Testcase Refactoring] Classify test/test_binary_ufuncs.py for the test-case linter",
+          "url": "https://github.com/pytorch/pytorch/pull/206225",
+          "state": "closed"
+        },
+        {
+          "title": "IRSimplifier performs unsafe transformation on mod: m*n%m -> 0",
+          "url": "https://github.com/pytorch/pytorch/issues/53442",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Vectorized pointwise fast paths",
+          "url": "https://github.com/pytorch/pytorch/pull/205377",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor][CPU] Guard compiled integer div by zero",
+          "url": "https://github.com/pytorch/pytorch/pull/186021",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "[`torch compile`] Wrong output under sdpa decode optimizations in transformers",
+          "url": "https://github.com/pytorch/pytorch/issues/203614",
+          "state": "closed"
+        },
+        {
+          "title": "Update torch-xpu-ops commit pin",
+          "url": "https://github.com/pytorch/pytorch/pull/184337",
+          "state": "closed"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "FPE in torch.fmod with int32 minimum value and -1 divisor",
+          "url": "https://github.com/pytorch/pytorch/issues/190041",
+          "state": "closed"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "Add ONNX lowering for prims.remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/185793",
+          "state": "closed"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Vectorize elementwise ops on inner-contiguous (sliced/strided) views",
+          "url": "https://github.com/pytorch/pytorch/pull/188483",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA][TEST] Skip undefined behavior in tests",
+          "url": "https://github.com/pytorch/pytorch/pull/181733",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Round bf16/fp16 scalars to tensor dtype for add/sub on CPU and MPS",
+          "url": "https://github.com/pytorch/pytorch/pull/186818",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "`torch.fmod` crashes on integer tensors when dividend is the minimum representable value and divisor is -1",
+          "url": "https://github.com/pytorch/pytorch/issues/165649",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.ldexp` goes out of range when `2**other` is out of range",
+          "url": "https://github.com/pytorch/pytorch/issues/153069",
+          "state": "closed"
+        },
+        {
+          "title": "cryptic symbolic shape error with FSDP2 and torch.compile",
+          "url": "https://github.com/pytorch/pytorch/issues/165177",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/129536",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/98330",
+          "state": "closed"
+        },
+        {
+          "title": "graph got break with reason Reason: data dependent operator: aten._local_scalar_dense.default for one_hot_encoded = torch.nn.functional.one_hot(selected_experts, 32)",
+          "url": "https://github.com/pytorch/pytorch/issues/117628",
+          "state": "closed"
+        },
+        {
+          "title": "Stop filling in defaults in Python binding layer.",
+          "url": "https://github.com/pytorch/pytorch/pull/33826",
+          "state": "closed"
+        },
+        {
+          "title": "Add some missing (DEBUG-only) asserts to python_arg_parser.h",
+          "url": "https://github.com/pytorch/pytorch/pull/33771",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        },
+        {
+          "title": "avoid CPU std::copysign segfault when compiling on arm64 with gcc 7.5 / 8 for CUDA",
+          "url": "https://github.com/pytorch/pytorch/pull/51834",
+          "state": "closed"
+        },
+        {
+          "title": "Make `torch.det()` support complex input.",
+          "url": "https://github.com/pytorch/pytorch/pull/45980",
+          "state": "closed"
+        },
+        {
+          "title": "Fix overflow in torch.remainder when dividend is very large",
+          "url": "https://github.com/pytorch/pytorch/pull/37758",
+          "state": "closed"
+        },
+        {
+          "title": "Vsx initial support issue27678 ",
+          "url": "https://github.com/pytorch/pytorch/pull/41541",
+          "state": "closed"
+        },
+        {
+          "title": "Float overflow in torch.remainder",
+          "url": "https://github.com/pytorch/pytorch/issues/24861",
+          "state": "closed"
+        },
+        {
+          "title": "Stop filling in defaults in Python binding layer.",
+          "url": "https://github.com/pytorch/pytorch/pull/33759",
+          "state": "closed"
+        },
+        {
+          "title": "Also copy grad when performing deepcopy",
+          "url": "https://github.com/pytorch/pytorch/pull/33866",
+          "state": "closed"
+        },
+        {
+          "title": "Don't keep unnecessary saved_inputs alive",
+          "url": "https://github.com/pytorch/pytorch/pull/16583",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder overflow",
+      "kind": "issues",
+      "total": 86,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Cast out-of-range double CPU scalars to inf like CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/206240",
+          "state": "open"
+        },
+        {
+          "title": "FPE  in `torch.remainder`",
+          "url": "https://github.com/pytorch/pytorch/issues/153919",
+          "state": "open"
+        },
+        {
+          "title": "torch.fmod and torch.remainder return NaN on the vectorized path where the scalar path is correct (the fmod half of #77742)",
+          "url": "https://github.com/pytorch/pytorch/issues/193753",
+          "state": "open"
+        },
+        {
+          "title": "Floating Point Exception (core dumped) when running floordiv/remainder/fmod under torch.compile",
+          "url": "https://github.com/pytorch/pytorch/issues/143649",
+          "state": "open"
+        },
+        {
+          "title": "torch.remainder and torch.fmod produce wrong results",
+          "url": "https://github.com/pytorch/pytorch/issues/86074",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Typed CuTeDSL scalar math and numerical helpers",
+          "url": "https://github.com/pytorch/pytorch/pull/205376",
+          "state": "open"
+        },
+        {
+          "title": "A scalar with `input` argument of `remainder()` doesn't work ",
+          "url": "https://github.com/pytorch/pytorch/issues/126041",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] int64 vector multiply is signed overflow on AVX2: (x * x) % 72 and (x * x) // 72 are wrong when the square wraps",
+          "url": "https://github.com/pytorch/pytorch/issues/198606",
+          "state": "open"
+        },
+        {
+          "title": "[MPS][Inductor] Wrap int8, uint8 and int16 arithmetic like eager",
+          "url": "https://github.com/pytorch/pytorch/pull/203179",
+          "state": "open"
+        },
+        {
+          "title": "[Testcase Refactoring] Classify test/test_binary_ufuncs.py for the test-case linter",
+          "url": "https://github.com/pytorch/pytorch/pull/206225",
+          "state": "closed"
+        },
+        {
+          "title": "fixes:division by zero check for inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/178591",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] `NameError: ModularIndexing is not defined` \u2014 codegen emits a raw `ModularIndexing(...)` into `tl.load`",
+          "url": "https://github.com/pytorch/pytorch/issues/204916",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Extend ordered column reductions to split plans",
+          "url": "https://github.com/pytorch/pytorch/pull/200087",
+          "state": "open"
+        },
+        {
+          "title": "Support for `uint16`, `uint32`, and `uint64`",
+          "url": "https://github.com/pytorch/pytorch/issues/58734",
+          "state": "open"
+        },
+        {
+          "title": "Fix integer overflow in max_pool1d shape checks",
+          "url": "https://github.com/pytorch/pytorch/pull/194112",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Wrong values on CUDA: a fused mask is computed as (x0 + 4*((x5 + 1) % 4) - 1) % 4, whose base can be negative",
+          "url": "https://github.com/pytorch/pytorch/issues/198553",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Vectorized pointwise fast paths",
+          "url": "https://github.com/pytorch/pytorch/pull/205377",
+          "state": "open"
+        },
+        {
+          "title": "[tunableop] tune a range of sizes of a GEMM's dynamic dim",
+          "url": "https://github.com/pytorch/pytorch/pull/201768",
+          "state": "open"
+        },
+        {
+          "title": "[CUDA] Keep layer_norm/rms_norm huge-M gamma/beta partial sums in fp32",
+          "url": "https://github.com/pytorch/pytorch/pull/201867",
+          "state": "closed"
+        },
+        {
+          "title": "Memory leak when using get_model_state_dict with FSDP-sharded models",
+          "url": "https://github.com/pytorch/pytorch/issues/149100",
+          "state": "open"
+        },
+        {
+          "title": "Fix stack buffer overflow in libshm Unix socket path handling",
+          "url": "https://github.com/pytorch/pytorch/pull/195183",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CPU] Guard compiled integer div by zero",
+          "url": "https://github.com/pytorch/pytorch/pull/186021",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] NHWC gather for upsample_bilinear2d_backward",
+          "url": "https://github.com/pytorch/pytorch/pull/201107",
+          "state": "open"
+        },
+        {
+          "title": "Fix torch.gcd/lcm integer overflow on INT_MIN inputs",
+          "url": "https://github.com/pytorch/pytorch/pull/187595",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Preserve inner-tree order for arbitrary reduction dimensions",
+          "url": "https://github.com/pytorch/pytorch/pull/200078",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Fix Triton floordiv of the minimum integer by a negative divisor",
+          "url": "https://github.com/pytorch/pytorch/pull/198598",
+          "state": "closed"
+        },
+        {
+          "title": "[caffe2/layer_norm] Match AVX2 numerics on NEON in moments and bf16/half output (#204869)",
+          "url": "https://github.com/pytorch/pytorch/pull/204869",
+          "state": "closed"
+        },
+        {
+          "title": "Add ONNX lowering for prims.remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/185793",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Add segment_reduce support with native Metal kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/186540",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] Row-parallel last-dim and 1-D cumsum / cumprod on gfx950 and gfx1250",
+          "url": "https://github.com/pytorch/pytorch/pull/206268",
+          "state": "closed"
+        },
+        {
+          "title": "Fix SDPA mem-efficient attention crash when num_heads >= 65536",
+          "url": "https://github.com/pytorch/pytorch/pull/177985",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "Segmentation fault in max_pool1d",
+          "url": "https://github.com/pytorch/pytorch/issues/73190",
+          "state": "closed"
+        },
+        {
+          "title": "[AI Codemod][PerfAICT-General] Prefetch random gather source rows in index_select_out_cpu_dim1_",
+          "url": "https://github.com/pytorch/pytorch/pull/192270",
+          "state": "closed"
+        },
+        {
+          "title": "[Test] Make binary_ufuncs file device agnostic for out-of-tree backends",
+          "url": "https://github.com/pytorch/pytorch/pull/185189",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Add locality-domain green context support",
+          "url": "https://github.com/pytorch/pytorch/pull/190656",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Skip folding inf/nan to int in index propagation",
+          "url": "https://github.com/pytorch/pytorch/pull/190427",
+          "state": "closed"
+        },
+        {
+          "title": "Fix CPU Inductor integer floor divide overflow",
+          "url": "https://github.com/pytorch/pytorch/pull/184497",
+          "state": "closed"
+        },
+        {
+          "title": "Torch 2.1 compile + FSDP (mixed precision) + LlamaForCausalLM: `RuntimeError: attempting to assign a gradient with dtype 'c10::BFloat16' to a tensor with dtype 'float'.`",
+          "url": "https://github.com/pytorch/pytorch/issues/111317",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Vectorize elementwise ops on inner-contiguous (sliced/strided) views",
+          "url": "https://github.com/pytorch/pytorch/pull/188483",
+          "state": "closed"
+        },
+        {
+          "title": "[SDPA] cuDNN backward returns NaN grad_q for seq_len % 128 == 64 with attn_mask on H100/H200 (regression since 2.11, default backend)",
+          "url": "https://github.com/pytorch/pytorch/issues/196678",
+          "state": "closed"
+        },
+        {
+          "title": "Torch Onnx Export (with Dynamo) does not recognize `Remainder` function",
+          "url": "https://github.com/pytorch/pytorch/issues/147973",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA][TEST] Skip undefined behavior in tests",
+          "url": "https://github.com/pytorch/pytorch/pull/181733",
+          "state": "closed"
+        },
+        {
+          "title": "TorchDynamo fails to trace three-argument pow() dispatch to user-defined __pow__",
+          "url": "https://github.com/pytorch/pytorch/issues/196219",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Vectorize aligned ragged row interiors",
+          "url": "https://github.com/pytorch/pytorch/pull/200090",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Fix BMM Triton template grid_y overflow for large batch dims (#178617)",
+          "url": "https://github.com/pytorch/pytorch/pull/178617",
+          "state": "closed"
+        },
+        {
+          "title": "[ATen] Re-land: Handle vectorized_loop tail with masked vop, not scalar op (#200101)",
+          "url": "https://github.com/pytorch/pytorch/pull/200101",
+          "state": "closed"
+        },
+        {
+          "title": "FPE in torch.fmod with int32 minimum value and -1 divisor",
+          "url": "https://github.com/pytorch/pytorch/issues/190041",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Round bf16/fp16 scalars to tensor dtype for add/sub on CPU and MPS",
+          "url": "https://github.com/pytorch/pytorch/pull/186818",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] support for SparseCSR tensor and its unary operators",
+          "url": "https://github.com/pytorch/pytorch/pull/177757",
+          "state": "closed"
+        },
+        {
+          "title": "[_native][3/8] Add shared tile reduction and the row driver",
+          "url": "https://github.com/pytorch/pytorch/pull/195052",
+          "state": "closed"
+        },
+        {
+          "title": "wrong gradients with compiled flex attention",
+          "url": "https://github.com/pytorch/pytorch/issues/158212",
+          "state": "closed"
+        },
+        {
+          "title": "Fix torch.remainder crash when dividing INT_MIN by -1 on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/160582",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.fmod` crashes on integer tensors when dividend is the minimum representable value and divisor is -1",
+          "url": "https://github.com/pytorch/pytorch/issues/165649",
+          "state": "closed"
+        },
+        {
+          "title": "Nll_loss2d can cause heap corruption.",
+          "url": "https://github.com/pytorch/pytorch/issues/165340",
+          "state": "closed"
+        },
+        {
+          "title": "[rocm] HIP Graph (on AMD GPU) capture does not raise `operation not permitted` for illegal operation whereas CUDA Graph (Nvidia GPU) does",
+          "url": "https://github.com/pytorch/pytorch/issues/155684",
+          "state": "closed"
+        },
+        {
+          "title": "Profiler doesn't seem to work on AMD CPUs",
+          "url": "https://github.com/pytorch/pytorch/issues/150052",
+          "state": "closed"
+        },
+        {
+          "title": "torch 2.8 RC regression - part 3",
+          "url": "https://github.com/pytorch/pytorch/issues/158376",
+          "state": "closed"
+        },
+        {
+          "title": "[ARM] - Bug in SVE Vectorization, test_vec_remainder fails with torchinductor compiler error",
+          "url": "https://github.com/pytorch/pytorch/issues/146309",
+          "state": "closed"
+        },
+        {
+          "title": "RuntimeError: r INTERNAL ASSERT FAILED at \"../aten/src/ATen/core/jit_type_base.h\":545",
+          "url": "https://github.com/pytorch/pytorch/issues/84365",
+          "state": "closed"
+        },
+        {
+          "title": "performance bug: flex attention much slower than dense attention",
+          "url": "https://github.com/pytorch/pytorch/issues/139507",
+          "state": "closed"
+        },
+        {
+          "title": "Performance does not meet expectations when training OPT-30 with FSDP, there may be problems with cpu offloading",
+          "url": "https://github.com/pytorch/pytorch/issues/94511",
+          "state": "closed"
+        },
+        {
+          "title": "Graph break in submodule causes additional graph breaks at submodule boundaries",
+          "url": "https://github.com/pytorch/pytorch/issues/120009",
+          "state": "closed"
+        },
+        {
+          "title": "Vectorized operation on quantized tensors returns wrong values (different rounding)",
+          "url": "https://github.com/pytorch/pytorch/issues/107030",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update floor_divide behavior to match eager execution ",
+          "url": "https://github.com/pytorch/pytorch/pull/86146",
+          "state": "closed"
+        },
+        {
+          "title": "fix mul/div overflow issue on CPU float16",
+          "url": "https://github.com/pytorch/pytorch/pull/98820",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Adding drop_remainder to split function",
+          "url": "https://github.com/pytorch/pytorch/pull/64144",
+          "state": "closed"
+        },
+        {
+          "title": "Add windows support please",
+          "url": "https://github.com/pytorch/pytorch/issues/494",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        },
+        {
+          "title": "Align Caffe2 Slice op with ONNX Slice",
+          "url": "https://github.com/pytorch/pytorch/pull/32792",
+          "state": "closed"
+        },
+        {
+          "title": "less strict size check in scatter",
+          "url": "https://github.com/pytorch/pytorch/pull/63452",
+          "state": "closed"
+        },
+        {
+          "title": "avoid CPU std::copysign segfault when compiling on arm64 with gcc 7.5 / 8 for CUDA",
+          "url": "https://github.com/pytorch/pytorch/pull/51834",
+          "state": "closed"
+        },
+        {
+          "title": "[Take-2] [PyTorch Mobile] 15KiB size reduction by reducing MaxTypeIndex from 256 to 32",
+          "url": "https://github.com/pytorch/pytorch/pull/52466",
+          "state": "closed"
+        },
+        {
+          "title": "[PyTorch Mobile] 15KiB size reduction by reducing MaxTypeIndex from 256 to 32",
+          "url": "https://github.com/pytorch/pytorch/pull/51881",
+          "state": "closed"
+        },
+        {
+          "title": "Fix overflow in torch.remainder when dividend is very large",
+          "url": "https://github.com/pytorch/pytorch/pull/37758",
+          "state": "closed"
+        },
+        {
+          "title": "Add fast sums and sums of squares over quantized ranges to QuantizedOpKernels.cpp",
+          "url": "https://github.com/pytorch/pytorch/pull/35693",
+          "state": "closed"
+        },
+        {
+          "title": "[TESTING] Test if rrelu_with_noise is ever called with training=False.",
+          "url": "https://github.com/pytorch/pytorch/pull/50376",
+          "state": "closed"
+        },
+        {
+          "title": "Add nondeterministic alert to index_copy, median CUDA and kthvalue CUDA",
+          "url": "https://github.com/pytorch/pytorch/pull/46942",
+          "state": "closed"
+        },
+        {
+          "title": "Float overflow in torch.remainder",
+          "url": "https://github.com/pytorch/pytorch/issues/24861",
+          "state": "closed"
+        },
+        {
+          "title": "Wrap TypeErrors to NotImplemented Errors for Tensor Magic Methods",
+          "url": "https://github.com/pytorch/pytorch/pull/31769",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer overflow in remainder operator",
+          "url": "https://github.com/pytorch/pytorch/pull/5906",
+          "state": "closed"
+        },
+        {
+          "title": "Use fast integer division algorithm to avoid division ops inside kernels.",
+          "url": "https://github.com/pytorch/pytorch/pull/5054",
+          "state": "closed"
+        },
+        {
+          "title": "[Caffe2] undefined reference to mkldnn_*",
+          "url": "https://github.com/pytorch/pytorch/issues/9580",
+          "state": "closed"
+        },
+        {
+          "title": "Remainder operator breaks with divisor above 2**48 ",
+          "url": "https://github.com/pytorch/pytorch/issues/5875",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod large",
+      "kind": "issues",
+      "total": 63,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor][cpu] Use fmod for vectorized float remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/202244",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cuda] `torch.remainder` / `torch.fmod` wrong results under `torch.compile` on CUDA for large |a/b| ratios",
+          "url": "https://github.com/pytorch/pytorch/issues/194345",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "[ONNX] integer `floor_divide` exports through a float32 cast, so quotients of large integers can be wrong (dynamo only)",
+          "url": "https://github.com/pytorch/pytorch/issues/206285",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Wrap neg and abs of the integer minimum like eager",
+          "url": "https://github.com/pytorch/pytorch/pull/198601",
+          "state": "open"
+        },
+        {
+          "title": "floating point exception on `torch.fmod` when x is large negative integer and y is `-1`",
+          "url": "https://github.com/pytorch/pytorch/issues/120597",
+          "state": "open"
+        },
+        {
+          "title": "FPE Crash in torch.fmod with large negative integer modulo value",
+          "url": "https://github.com/pytorch/pytorch/issues/153203",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "floor_divide on float16/bfloat16 depends on tensor length, and the vectorized result can exceed the quotient",
+          "url": "https://github.com/pytorch/pytorch/issues/193754",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "`torch.remainder` with integer divisor 0 should raise, but returns large values in CUDA",
+          "url": "https://github.com/pytorch/pytorch/issues/165650",
+          "state": "open"
+        },
+        {
+          "title": "Tracker: Slow gradcheck failures possibly indicating incorrect gradients",
+          "url": "https://github.com/pytorch/pytorch/issues/80411",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Dispatch strided binary kernels on a 3D grid",
+          "url": "https://github.com/pytorch/pytorch/pull/206246",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Match eager pointwise numerics in strict modes",
+          "url": "https://github.com/pytorch/pytorch/pull/200768",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Vectorized pointwise fast paths",
+          "url": "https://github.com/pytorch/pytorch/pull/205377",
+          "state": "open"
+        },
+        {
+          "title": "Add numerically-stable function for angle between vectors",
+          "url": "https://github.com/pytorch/pytorch/issues/59194",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] torch.remainder returns incorrect results for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/issues/200266",
+          "state": "closed"
+        },
+        {
+          "title": "[`torch compile`] Wrong output under sdpa decode optimizations in transformers",
+          "url": "https://github.com/pytorch/pytorch/issues/203614",
+          "state": "closed"
+        },
+        {
+          "title": "Rollup: forward-mode AD operator coverage",
+          "url": "https://github.com/pytorch/pytorch/issues/71117",
+          "state": "open"
+        },
+        {
+          "title": "s390x: update tolerance thresholds for test_vjp_grid_sampler_2d_cpu_float32",
+          "url": "https://github.com/pytorch/pytorch/pull/203210",
+          "state": "closed"
+        },
+        {
+          "title": "GCC 16.1 ICE compiling resolve_cubic_taps in GridSampler.cpp",
+          "url": "https://github.com/pytorch/pytorch/issues/203363",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "fix aten.remainder in inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/175584",
+          "state": "closed"
+        },
+        {
+          "title": "Fix silent fake tensor resize in _make_inplace decompositions",
+          "url": "https://github.com/pytorch/pytorch/pull/191373",
+          "state": "closed"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "DISABLED MULTIPLE There are multiple flaky tests in test_torch.py",
+          "url": "https://github.com/pytorch/pytorch/issues/191283",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "[DRAFT] Evaluate feasability of using FunctionalTensor for Example Value",
+          "url": "https://github.com/pytorch/pytorch/pull/155606",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Raise split reduction threshold from 8K to 524K on Blackwell+",
+          "url": "https://github.com/pytorch/pytorch/pull/179729",
+          "state": "closed"
+        },
+        {
+          "title": "Add GitHub Action to auto-request PR reviewers from merge_rules.yaml",
+          "url": "https://github.com/pytorch/pytorch/pull/180605",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.ldexp` goes out of range when `2**other` is out of range",
+          "url": "https://github.com/pytorch/pytorch/issues/153069",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS][BE] Move fmod/remainder to Metal ops",
+          "url": "https://github.com/pytorch/pytorch/pull/154280",
+          "state": "closed"
+        },
+        {
+          "title": "error on unimplemented op",
+          "url": "https://github.com/pytorch/pytorch/pull/139948",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CPP] Support vectorization of remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/129849",
+          "state": "closed"
+        },
+        {
+          "title": "Generalise mod value ranges",
+          "url": "https://github.com/pytorch/pytorch/pull/123253",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "det_backward: correct & more robust & with complex support",
+          "url": "https://github.com/pytorch/pytorch/pull/58195",
+          "state": "closed"
+        },
+        {
+          "title": "Fix rerun disabled test uploading logic",
+          "url": "https://github.com/pytorch/pytorch/pull/103476",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] fmod tests fail on CPU with bfloat16",
+          "url": "https://github.com/pytorch/pytorch/issues/78389",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Implements refs for gcd, lcm and remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/78747",
+          "state": "closed"
+        },
+        {
+          "title": "Integrating complex tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/755",
+          "state": "closed"
+        },
+        {
+          "title": "Migrate `fmod` and `fmod_`  from TH to ATen (CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/47323",
+          "state": "closed"
+        },
+        {
+          "title": "Integral Tensor `fmod` to zero gives different result on AMD and TPU",
+          "url": "https://github.com/pytorch/pytorch/issues/48130",
+          "state": "closed"
+        },
+        {
+          "title": "Inconsistent behaviour of torch.fmod on CPU and GPU",
+          "url": "https://github.com/pytorch/pytorch/issues/15921",
+          "state": "closed"
+        },
+        {
+          "title": "Make `torch.det()` support complex input.",
+          "url": "https://github.com/pytorch/pytorch/pull/45980",
+          "state": "closed"
+        },
+        {
+          "title": "Add division overload with rounding_mode selection",
+          "url": "https://github.com/pytorch/pytorch/pull/50280",
+          "state": "closed"
+        },
+        {
+          "title": "Fix overflow in torch.remainder when dividend is very large",
+          "url": "https://github.com/pytorch/pytorch/pull/37758",
+          "state": "closed"
+        },
+        {
+          "title": "port fmod from TH to ATen",
+          "url": "https://github.com/pytorch/pytorch/pull/24405",
+          "state": "closed"
+        },
+        {
+          "title": "port masked_select from TH to ATen and optimize perf on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/33269",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault when dividing by zero with integer tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/327",
+          "state": "closed"
+        },
+        {
+          "title": "Port `remainder` from TH to ATen (CPU and CUDA)",
+          "url": "https://github.com/pytorch/pytorch/pull/34136",
+          "state": "closed"
+        },
+        {
+          "title": "torch.remainder gives a remainder larger than the divisor",
+          "url": "https://github.com/pytorch/pytorch/issues/37743",
+          "state": "closed"
+        },
+        {
+          "title": "Division by zero crashes for fmod operator(#32699)",
+          "url": "https://github.com/pytorch/pytorch/pull/38919",
+          "state": "closed"
+        },
+        {
+          "title": "Float overflow in torch.remainder",
+          "url": "https://github.com/pytorch/pytorch/issues/24861",
+          "state": "closed"
+        },
+        {
+          "title": "Check for memory overlap in more ATen ops",
+          "url": "https://github.com/pytorch/pytorch/pull/39878",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        },
+        {
+          "title": "port fmod from TH to ATen",
+          "url": "https://github.com/pytorch/pytorch/pull/24332",
+          "state": "closed"
+        },
+        {
+          "title": "Make torch.arange consistent with numpy.arange",
+          "url": "https://github.com/pytorch/pytorch/pull/5600",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder large values",
+      "kind": "issues",
+      "total": 90,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[ONNX] integer `floor_divide` exports through a float32 cast, so quotients of large integers can be wrong (dynamo only)",
+          "url": "https://github.com/pytorch/pytorch/issues/206285",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] Two 16-byte vectors per thread in vectorized_elementwise_kernel on gfx1250 (#206663)",
+          "url": "https://github.com/pytorch/pytorch/pull/206663",
+          "state": "open"
+        },
+        {
+          "title": "`torch.remainder` with integer divisor 0 should raise, but returns large values in CUDA",
+          "url": "https://github.com/pytorch/pytorch/issues/165650",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Offer decompose-K for a dynamic K",
+          "url": "https://github.com/pytorch/pytorch/pull/203756",
+          "state": "open"
+        },
+        {
+          "title": "[inductor][cpu] Vectorized `torch.remainder` / `%` returns NaN for an infinite divisor and 0 for large quotients; elements handled by the scalar tail are correct, so the result depends on the tensor length and on the CPU",
+          "url": "https://github.com/pytorch/pytorch/issues/198057",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] Run decompose-K on a dynamic K that no split divides",
+          "url": "https://github.com/pytorch/pytorch/pull/203861",
+          "state": "open"
+        },
+        {
+          "title": "floating point exception on `torch.fmod` when x is large negative integer and y is `-1`",
+          "url": "https://github.com/pytorch/pytorch/issues/120597",
+          "state": "open"
+        },
+        {
+          "title": "[CPU] Fix BF16 int8pack_mm for unaligned inputs and K tails",
+          "url": "https://github.com/pytorch/pytorch/pull/205278",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "[Inductor] [ROCm] [FlyDSL] Extend general gfx950 FlexAttention kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/204202",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] Make rocSHMEM all_to_all_vdev fully device-driven",
+          "url": "https://github.com/pytorch/pytorch/pull/197995",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "[FSDP2][NCCL] Large slowdown for non-16-byte-aligned per-rank collective payloads",
+          "url": "https://github.com/pytorch/pytorch/issues/195450",
+          "state": "open"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors",
+          "url": "https://github.com/pytorch/pytorch/pull/200267",
+          "state": "closed"
+        },
+        {
+          "title": "[_native] Typed CuTeDSL scalar math and numerical helpers",
+          "url": "https://github.com/pytorch/pytorch/pull/205376",
+          "state": "open"
+        },
+        {
+          "title": "floor_divide on float16/bfloat16 depends on tensor length, and the vectorized result can exceed the quotient",
+          "url": "https://github.com/pytorch/pytorch/issues/193754",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Vectorized pointwise fast paths",
+          "url": "https://github.com/pytorch/pytorch/pull/205377",
+          "state": "open"
+        },
+        {
+          "title": "[tunableop] tune a range of sizes of a GEMM's dynamic dim",
+          "url": "https://github.com/pytorch/pytorch/pull/201768",
+          "state": "open"
+        },
+        {
+          "title": "MPS: allocator-state-dependent silently wrong matmul results (10-30% of scale) on 2.7-2.13.0; masked (not root-fixed) by #187441",
+          "url": "https://github.com/pytorch/pytorch/issues/193487",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Extend ordered column reductions to split plans",
+          "url": "https://github.com/pytorch/pytorch/pull/200087",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm][symm_mem] FlyDSL fused matmul+reduce-scatter on gfx950",
+          "url": "https://github.com/pytorch/pytorch/pull/205040",
+          "state": "open"
+        },
+        {
+          "title": "PyTorch Stable ABI support",
+          "url": "https://github.com/pytorch/pytorch/issues/174507",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Decide modular indexing per backend with a measured GPU heuristic",
+          "url": "https://github.com/pytorch/pytorch/pull/203528",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Support constant class attribute writes",
+          "url": "https://github.com/pytorch/pytorch/pull/199904",
+          "state": "open"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[MPS][Inductor] Wrap int8, uint8 and int16 arithmetic like eager",
+          "url": "https://github.com/pytorch/pytorch/pull/203179",
+          "state": "open"
+        },
+        {
+          "title": "[ROCm] NHWC gather for upsample_bilinear2d_backward",
+          "url": "https://github.com/pytorch/pytorch/pull/201107",
+          "state": "open"
+        },
+        {
+          "title": "fixes:division by zero check for inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/178591",
+          "state": "open"
+        },
+        {
+          "title": "[BE][Test] Trim max_pool OpInfo sample inputs",
+          "url": "https://github.com/pytorch/pytorch/pull/203270",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Keep layer_norm/rms_norm huge-M gamma/beta partial sums in fp32",
+          "url": "https://github.com/pytorch/pytorch/pull/201867",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Replicate contended atomic scatters into per-program copies (#203724)",
+          "url": "https://github.com/pytorch/pytorch/pull/203724",
+          "state": "open"
+        },
+        {
+          "title": "[_native] Vectorize aligned ragged row interiors",
+          "url": "https://github.com/pytorch/pytorch/pull/200090",
+          "state": "open"
+        },
+        {
+          "title": "[FX][Dynamo] Add tests for nn_module_stack and source_fn_stack metadata contracts",
+          "url": "https://github.com/pytorch/pytorch/pull/187832",
+          "state": "open"
+        },
+        {
+          "title": "fix aten.remainder in inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/175584",
+          "state": "closed"
+        },
+        {
+          "title": "upstream blockscaled_tma from quant_cast_bench to core",
+          "url": "https://github.com/pytorch/pytorch/pull/198947",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] Row-parallel last-dim and 1-D cumsum / cumprod on gfx950 and gfx1250",
+          "url": "https://github.com/pytorch/pytorch/pull/206268",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Reduce allocator fragmentation with placement heaps",
+          "url": "https://github.com/pytorch/pytorch/pull/190438",
+          "state": "closed"
+        },
+        {
+          "title": "Fix SDPA mem-efficient attention crash when num_heads >= 65536",
+          "url": "https://github.com/pytorch/pytorch/pull/177985",
+          "state": "closed"
+        },
+        {
+          "title": "[ATen] Re-land: Handle vectorized_loop tail with masked vop, not scalar op (#200101)",
+          "url": "https://github.com/pytorch/pytorch/pull/200101",
+          "state": "closed"
+        },
+        {
+          "title": "[_native][4/8] Serve narrow rows on the tile body, TMA-staged where that wins",
+          "url": "https://github.com/pytorch/pytorch/pull/195056",
+          "state": "closed"
+        },
+        {
+          "title": " Vectorize LayerNormSecondPass null affine cases",
+          "url": "https://github.com/pytorch/pytorch/pull/188000",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Add segment_reduce support with native Metal kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/186540",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo] Support bytearray item and slice assignment and deletion",
+          "url": "https://github.com/pytorch/pytorch/pull/201964",
+          "state": "closed"
+        },
+        {
+          "title": "Keep tensors alive for Dynamo pointer reconstruction",
+          "url": "https://github.com/pytorch/pytorch/pull/185467",
+          "state": "closed"
+        },
+        {
+          "title": "Avoid UB in float to signed integer casts",
+          "url": "https://github.com/pytorch/pytorch/pull/185691",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor][NVGEMM] Share CuTeDSL epilogue lowering with FlexGEMM",
+          "url": "https://github.com/pytorch/pytorch/pull/191513",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault in max_pool1d",
+          "url": "https://github.com/pytorch/pytorch/issues/73190",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Add config.avoid_modular_indexing to keep load/store indices affine",
+          "url": "https://github.com/pytorch/pytorch/pull/203527",
+          "state": "closed"
+        },
+        {
+          "title": "[FR][RFC] Build a serving framework to host and serve trained PyTorch models",
+          "url": "https://github.com/pytorch/pytorch/issues/27610",
+          "state": "open"
+        },
+        {
+          "title": "[dynamo] Add ByteArrayVariable for bytearray support in Dynamo",
+          "url": "https://github.com/pytorch/pytorch/pull/192205",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] fix remainder for fp16/bf16 tensors and scalar inputs",
+          "url": "https://github.com/pytorch/pytorch/pull/185168",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm][Windows] Audit license-files: explicit enumeration + audit test (#183434)",
+          "url": "https://github.com/pytorch/pytorch/pull/185813",
+          "state": "closed"
+        },
+        {
+          "title": "[Eager] Add FlyDSL native RMSNorm forward override",
+          "url": "https://github.com/pytorch/pytorch/pull/191447",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo] Add support for list_reverseiterator",
+          "url": "https://github.com/pytorch/pytorch/pull/197454",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] support for SparseCSR tensor and its unary operators",
+          "url": "https://github.com/pytorch/pytorch/pull/177757",
+          "state": "closed"
+        },
+        {
+          "title": "fix:  Silent Out-of-Bounds Read for Strided/OffSet Compiled Kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/192227",
+          "state": "closed"
+        },
+        {
+          "title": "[Testcase Refactoring] Add hw_classification to generic dynamo test files",
+          "url": "https://github.com/pytorch/pytorch/pull/191825",
+          "state": "closed"
+        },
+        {
+          "title": "Fix non-strict export Tensor.__index__ specialization",
+          "url": "https://github.com/pytorch/pytorch/pull/185004",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "AOTInductor package segfaults for mixed CPU/CUDA model with CPU embedding parameter",
+          "url": "https://github.com/pytorch/pytorch/issues/190000",
+          "state": "closed"
+        },
+        {
+          "title": "[aot_compile] Bind the certified globals at load on every live-scope path, drop bytecode_reads_guard_scope",
+          "url": "https://github.com/pytorch/pytorch/pull/196909",
+          "state": "closed"
+        },
+        {
+          "title": "Fix partitioner SymInt bindings for backward",
+          "url": "https://github.com/pytorch/pytorch/pull/185473",
+          "state": "closed"
+        },
+        {
+          "title": "Fix CPU Inductor integer floor divide overflow",
+          "url": "https://github.com/pytorch/pytorch/pull/184497",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Add peak memory threshold for combo kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180578",
+          "state": "closed"
+        },
+        {
+          "title": "Enable  mark_dynamic() on nn.Parameter solves #133443",
+          "url": "https://github.com/pytorch/pytorch/pull/188387",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo] Concurrency and contract tests for the ExtraState lock",
+          "url": "https://github.com/pytorch/pytorch/pull/196120",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor] Gate deprecated Triton block-pointer codegen (`tl.make_block_ptr`)",
+          "url": "https://github.com/pytorch/pytorch/pull/191007",
+          "state": "closed"
+        },
+        {
+          "title": "Add GitHub Action to auto-request PR reviewers from merge_rules.yaml",
+          "url": "https://github.com/pytorch/pytorch/pull/180605",
+          "state": "closed"
+        },
+        {
+          "title": "wrong gradients with compiled flex attention",
+          "url": "https://github.com/pytorch/pytorch/issues/158212",
+          "state": "closed"
+        },
+        {
+          "title": "[ROCm] Optimize Radix Select by Caching Data on Shared Memory",
+          "url": "https://github.com/pytorch/pytorch/pull/172517",
+          "state": "closed"
+        },
+        {
+          "title": "Nll_loss2d can cause heap corruption.",
+          "url": "https://github.com/pytorch/pytorch/issues/165340",
+          "state": "closed"
+        },
+        {
+          "title": "[ARM][feat]: Add 4 bit dynamic quantization matmuls & KleidiAI Backend",
+          "url": "https://github.com/pytorch/pytorch/pull/134124",
+          "state": "closed"
+        },
+        {
+          "title": "Generalise mod value ranges",
+          "url": "https://github.com/pytorch/pytorch/pull/123253",
+          "state": "closed"
+        },
+        {
+          "title": "Complete revamp of float/promotion sympy handling",
+          "url": "https://github.com/pytorch/pytorch/pull/126905",
+          "state": "closed"
+        },
+        {
+          "title": "Inaccurate Remainder Calculation for Large Floats with Default Float32",
+          "url": "https://github.com/pytorch/pytorch/issues/115491",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "improve unique performance on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/107846",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor CUTLASS backend] Epilogue fusion codegen (Step 1)",
+          "url": "https://github.com/pytorch/pytorch/pull/110890",
+          "state": "closed"
+        },
+        {
+          "title": "dynamo: handle straight-line graph breaks for autocast context manager with constant args",
+          "url": "https://github.com/pytorch/pytorch/pull/94137",
+          "state": "closed"
+        },
+        {
+          "title": "port sparse_mm.reduce to pytorch and optimize it on CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/83727",
+          "state": "closed"
+        },
+        {
+          "title": "Add windows support please",
+          "url": "https://github.com/pytorch/pytorch/issues/494",
+          "state": "closed"
+        },
+        {
+          "title": "[primTorch] Implements refs for gcd, lcm and remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/78747",
+          "state": "closed"
+        },
+        {
+          "title": "Conversion between SparseBsr and Strided",
+          "url": "https://github.com/pytorch/pytorch/pull/78025",
+          "state": "closed"
+        },
+        {
+          "title": "Restore storage on meta tensors; increase meta coverage",
+          "url": "https://github.com/pytorch/pytorch/pull/53973",
+          "state": "closed"
+        },
+        {
+          "title": "Simplify precision-specification in tests.",
+          "url": "https://github.com/pytorch/pytorch/pull/37181",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault when dividing by zero with integer tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/327",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.nn.modules.LazyModuleMixin` and `torch.nn.LazyLinear` (Shape Inference II)",
+          "url": "https://github.com/pytorch/pytorch/pull/44538",
+          "state": "closed"
+        },
+        {
+          "title": " run run_test.py has error",
+          "url": "https://github.com/pytorch/pytorch/issues/28781",
+          "state": "closed"
+        },
+        {
+          "title": "Illegal instruction 4 in 1.3, OSX & GPU",
+          "url": "https://github.com/pytorch/pytorch/issues/27627",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod CPU CUDA mismatch",
+      "kind": "issues",
+      "total": 19,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[inductor][cuda] `torch.remainder` / `torch.fmod` wrong results under `torch.compile` on CUDA for large |a/b| ratios",
+          "url": "https://github.com/pytorch/pytorch/issues/194345",
+          "state": "open"
+        },
+        {
+          "title": "[dynamic shapes] Add missing TensorReferenceAnalysis SymPy handlers",
+          "url": "https://github.com/pytorch/pytorch/pull/197734",
+          "state": "open"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Round fmod/remainder scalars for bf16/fp16 CPU",
+          "url": "https://github.com/pytorch/pytorch/pull/186942",
+          "state": "closed"
+        },
+        {
+          "title": "[`torch compile`] Wrong output under sdpa decode optimizations in transformers",
+          "url": "https://github.com/pytorch/pytorch/issues/203614",
+          "state": "closed"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "fix aten.remainder in inductor",
+          "url": "https://github.com/pytorch/pytorch/pull/175584",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Inductor div floor nonfinite CUDA results",
+          "url": "https://github.com/pytorch/pytorch/pull/188049",
+          "state": "closed"
+        },
+        {
+          "title": "Fix torch.compile addmm with beta=0 and mismatched bias",
+          "url": "https://github.com/pytorch/pytorch/pull/180716",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Round bf16/fp16 scalars to tensor dtype for add/sub on CPU and MPS",
+          "url": "https://github.com/pytorch/pytorch/pull/186818",
+          "state": "closed"
+        },
+        {
+          "title": "Fix flex mask index dtypes for negative remainder",
+          "url": "https://github.com/pytorch/pytorch/pull/185423",
+          "state": "closed"
+        },
+        {
+          "title": "[inductor] Fix cpp_wrapper lazy compile for combo kernels with per-subkernel blocks",
+          "url": "https://github.com/pytorch/pytorch/pull/180462",
+          "state": "closed"
+        },
+        {
+          "title": "[shard prop] norm ops",
+          "url": "https://github.com/pytorch/pytorch/pull/176992",
+          "state": "closed"
+        },
+        {
+          "title": "[Inconsistency] inductor produces inconsistent results with inductor for aten.remainder",
+          "url": "https://github.com/pytorch/pytorch/issues/174174",
+          "state": "closed"
+        },
+        {
+          "title": "[2.3 dynamic shapes] backend='inductor' raised: LoweringException: AssertionError: indices must be int64, byte or bool. Got [torch.float32]",
+          "url": "https://github.com/pytorch/pytorch/issues/124006",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder denormal",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "Rollup: Top forward-over-reverse formulas",
+          "url": "https://github.com/pytorch/pytorch/issues/75432",
+          "state": "open"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "More type stubs",
+          "url": "https://github.com/pytorch/pytorch/pull/18511",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod inf division",
+      "kind": "issues",
+      "total": 15,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MPS] Run test_binary_ufuncs on MPS and drop redundant test_mps tests",
+          "url": "https://github.com/pytorch/pytorch/pull/204803",
+          "state": "open"
+        },
+        {
+          "title": "[inductor] Floating-point floor division is off by one: `torch.compile` makes `1.0 // 0.1` return `10.0` (eager and Python: `9.0`)",
+          "url": "https://github.com/pytorch/pytorch/issues/197895",
+          "state": "open"
+        },
+        {
+          "title": "Fix fmod and remainder returning NaN on the vectorized CPU path",
+          "url": "https://github.com/pytorch/pytorch/pull/193763",
+          "state": "closed"
+        },
+        {
+          "title": "Feat/divmod",
+          "url": "https://github.com/pytorch/pytorch/pull/192313",
+          "state": "open"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16",
+          "url": "https://github.com/pytorch/pytorch/pull/204074",
+          "state": "closed"
+        },
+        {
+          "title": "[CUDA] Divide by CPU scalars whose reciprocal overflows, and use true division for trunc",
+          "url": "https://github.com/pytorch/pytorch/pull/201302",
+          "state": "closed"
+        },
+        {
+          "title": "Fix Inductor div floor nonfinite CUDA results",
+          "url": "https://github.com/pytorch/pytorch/pull/188049",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] torch.div(rounding_mode=\"floor\") has different nonfinite semantics from CPU/CUDA",
+          "url": "https://github.com/pytorch/pytorch/issues/189243",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor][CUDA] torch.div(rounding_mode=\"floor\") mismatches eager for infinite inputs",
+          "url": "https://github.com/pytorch/pytorch/issues/188048",
+          "state": "closed"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "Fix integer divide-by-zero UB in CUDA binary kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/180781",
+          "state": "closed"
+        },
+        {
+          "title": "[cpu] Fix div with rounding_mode=\"floor\" when division overflows",
+          "url": "https://github.com/pytorch/pytorch/pull/98330",
+          "state": "closed"
+        },
+        {
+          "title": "OpInfo: `fmod` and `remainder`",
+          "url": "https://github.com/pytorch/pytorch/pull/57941",
+          "state": "closed"
+        },
+        {
+          "title": "Add division overload with rounding_mode selection",
+          "url": "https://github.com/pytorch/pytorch/pull/50280",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation fault when dividing by zero with integer tensors",
+          "url": "https://github.com/pytorch/pytorch/issues/327",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch fmod committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 17,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Fix silent fake tensor resize in _make_inplace decompositions (#191373)",
+          "url": "https://github.com/pytorch/pytorch/commit/56de3c7e2327b636c9f349ee926534a75ae18f3e"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors (#200267)",
+          "url": "https://github.com/pytorch/pytorch/commit/075e7179cecf6b713927a39a3d966b7dfbbca9d4"
+        },
+        {
+          "title": "[inductor][test] Remove stale fbcode numerical xfails in opinfo property tests (#200534)",
+          "url": "https://github.com/pytorch/pytorch/commit/712bee8219862c7267a02583b05fde8a83bbb318"
+        },
+        {
+          "title": "Inductor: raise on integer divide-by-zero for fmod / remainder (CPU) (#179923)",
+          "url": "https://github.com/pytorch/pytorch/commit/4f05f149d3223cf15b14223024aebc9b4c432507"
+        },
+        {
+          "title": "Update torch-xpu-ops commit pin (#184337)",
+          "url": "https://github.com/pytorch/pytorch/commit/fbd70f074256633f3e0afb990e8eb55edfa9e556"
+        },
+        {
+          "title": "[ROCm] Stop hipify from rewriting std:: math to the global namespace (#200419)",
+          "url": "https://github.com/pytorch/pytorch/commit/e986b621be942d527ac8d99b9d3a557849a89b51"
+        },
+        {
+          "title": "[UT] Exclude zero from __rmod__ lhs to avoid integer remainder by zero UB (#183529)",
+          "url": "https://github.com/pytorch/pytorch/commit/e9b0c9494254cc1195b7a1c015cce42577404526"
+        },
+        {
+          "title": "[UT] Exclude zero from __rmod__ lhs to avoid integer remainder by zero UB (#183529)",
+          "url": "https://github.com/pytorch/pytorch/commit/3846afb154f4f3681e11e606cba6022b359dbe11"
+        },
+        {
+          "title": "Fix Inductor div floor nonfinite CUDA results (#188049)",
+          "url": "https://github.com/pytorch/pytorch/commit/b1be3fd23ac821f68096ce64a1ef2e211fc0e131"
+        },
+        {
+          "title": "[CUDA][TEST] Skip undefined behavior in tests (#181733)",
+          "url": "https://github.com/pytorch/pytorch/commit/932b97b4573e65ae0225783d69ef4522cec1fe57"
+        },
+        {
+          "title": "[inductor] IS_FBCODE xfails for opinfo numeric-property tests (#189640)",
+          "url": "https://github.com/pytorch/pytorch/commit/84cc6889912b47a5a6161d9697530949c1eb8fb5"
+        },
+        {
+          "title": "[ROCm][CI] adjust paths for rocm-nightly Docker image (#179009)",
+          "url": "https://github.com/pytorch/pytorch/commit/06b951248862542ad6aab38ef57acd6dd8900f3f"
+        },
+        {
+          "title": "[inductor] Round bf16/fp16 scalars to tensor dtype for add/sub on CPU and MPS (#186818)",
+          "url": "https://github.com/pytorch/pytorch/commit/4a6676f9351a411d0d05510b67c0d82816d54949"
+        },
+        {
+          "title": "[MPS] Vectorize elementwise ops on inner-contiguous (sliced/strided) views (#188483)",
+          "url": "https://github.com/pytorch/pytorch/commit/703abdc7275635e5bbd3593736143e6f40d5511d"
+        },
+        {
+          "title": "[dde] use is_contiguous_or_false for function with out= arg (#169305)",
+          "url": "https://github.com/pytorch/pytorch/commit/36f60a9a0b532a580cd76638760b73849f47a7dd"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward (#194787)",
+          "url": "https://github.com/pytorch/pytorch/commit/20fb7bd04e0b24cd4299fa34d767388daa6a26a4"
+        },
+        {
+          "title": "Run the vec_test_all_types tests in CI and fix fused multiply-add for Half and BFloat16 (#204074)",
+          "url": "https://github.com/pytorch/pytorch/commit/601db96ff1539fec68dfcdd54fd509182a6ec1d1"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch remainder committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 52,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[ROCm] Statically typed, narrower remainder in vectorized_templated_elementwise_kernel (#202201)",
+          "url": "https://github.com/pytorch/pytorch/commit/15ff3c15a4d357ea0f38fdef30cb47eab53fd979"
+        },
+        {
+          "title": "[ROCm] Use a narrower unroll for short remainders in vectorized_elementwise_kernel (#202197)",
+          "url": "https://github.com/pytorch/pytorch/commit/9c0fed7877360803ddcf4972e8178925ea9685e4"
+        },
+        {
+          "title": "[MPS] Fix remainder for large quotients and infinite divisors (#200267)",
+          "url": "https://github.com/pytorch/pytorch/commit/075e7179cecf6b713927a39a3d966b7dfbbca9d4"
+        },
+        {
+          "title": "[MTIA] Remove the integer-remainder skip from the __rmod__ OpInfo (#199923)",
+          "url": "https://github.com/pytorch/pytorch/commit/d218078fc4ac6995f3f778dd0c3650a59cf2bfe5"
+        },
+        {
+          "title": "[dynamo] Support math.atan2/copysign/remainder on user-defined objects (#197498)",
+          "url": "https://github.com/pytorch/pytorch/commit/31984d346ee5d192930e913559d00dffff3984c5"
+        },
+        {
+          "title": "[Inductor] Keep padded tail divisors non-zero in vectorized integer remainder (#192025)",
+          "url": "https://github.com/pytorch/pytorch/commit/b09b4ddcee56374f42be00c8cd33e3dff7c9c10d"
+        },
+        {
+          "title": "[Operators] Implement remainder operator in Dynamo (#185654)",
+          "url": "https://github.com/pytorch/pytorch/commit/ba43e9e1bf6d015a6e4ea0b50e9beb530e0e1606"
+        },
+        {
+          "title": "Fix silent fake tensor resize in _make_inplace decompositions (#191373)",
+          "url": "https://github.com/pytorch/pytorch/commit/56de3c7e2327b636c9f349ee926534a75ae18f3e"
+        },
+        {
+          "title": "Inductor: raise on integer divide-by-zero for fmod / remainder (CPU) (#179923)",
+          "url": "https://github.com/pytorch/pytorch/commit/4f05f149d3223cf15b14223024aebc9b4c432507"
+        },
+        {
+          "title": "[UT] Exclude zero from __rmod__ lhs to avoid integer remainder by zero UB (#183529)",
+          "url": "https://github.com/pytorch/pytorch/commit/e9b0c9494254cc1195b7a1c015cce42577404526"
+        },
+        {
+          "title": "[ROCm] Stop hipify from rewriting std:: math to the global namespace (#200419)",
+          "url": "https://github.com/pytorch/pytorch/commit/e986b621be942d527ac8d99b9d3a557849a89b51"
+        },
+        {
+          "title": "[UT] Exclude zero from __rmod__ lhs to avoid integer remainder by zero UB (#183529)",
+          "url": "https://github.com/pytorch/pytorch/commit/3846afb154f4f3681e11e606cba6022b359dbe11"
+        },
+        {
+          "title": "[torchfuzz] Make gather/index_select indices deterministic across runs (#189553)",
+          "url": "https://github.com/pytorch/pytorch/commit/a452a9226512ab3cd1cf1544c7bd11bc7d728fd2"
+        },
+        {
+          "title": "[dynamo] Disable nested graph breaks across iterator host frames (#199218)",
+          "url": "https://github.com/pytorch/pytorch/commit/3a8fc417cbd2a2c55aaed34faded745fdb788928"
+        },
+        {
+          "title": "[ROCm] Accept single rounding in test_mixed_dtype_binary_low_precision_out (#203013)",
+          "url": "https://github.com/pytorch/pytorch/commit/dadc7bdebb36d1d0b77793d2c9ea13bef725b5b8"
+        },
+        {
+          "title": "[inductor] fix remainder for fp16/bf16 tensors and scalar inputs (#185168)",
+          "url": "https://github.com/pytorch/pytorch/commit/020bf1f03e7684e962dced71f6b7e5f6d5b30245"
+        },
+        {
+          "title": "[CUDA][TEST] Skip undefined behavior in tests (#181733)",
+          "url": "https://github.com/pytorch/pytorch/commit/932b97b4573e65ae0225783d69ef4522cec1fe57"
+        },
+        {
+          "title": "[dynamo] Propagate checkpoint loop breaks to caller frames (#202153)",
+          "url": "https://github.com/pytorch/pytorch/commit/cfa0c687b4ef1d7b9088de7281261dd819f23691"
+        },
+        {
+          "title": "Revert \"[UT] Exclude zero from __rmod__ lhs to avoid integer remainder by zero UB (#183529)\"",
+          "url": "https://github.com/pytorch/pytorch/commit/6affeb8dec818d041965e7468c4ee8ab5864a166"
+        },
+        {
+          "title": "[Inductor] Skip folding inf/nan to int in index propagation (#190427)",
+          "url": "https://github.com/pytorch/pytorch/commit/ca5c5d239a172770ef7193aee9d467c9d595cbc1"
+        },
+        {
+          "title": "[CUDA] Expose SM partitions and disjoint green-context splitting (#198278)",
+          "url": "https://github.com/pytorch/pytorch/commit/64bd799ac7508ba4d305869fd4ac93206ba843c3"
+        },
+        {
+          "title": "[dynamo] Implement the nb_positive slot (#182578)",
+          "url": "https://github.com/pytorch/pytorch/commit/23d32bcccf48cd4ed71194fd28ef2f22995c70b1"
+        },
+        {
+          "title": "[dynamo] Route simple VT construction through builders (#199828)",
+          "url": "https://github.com/pytorch/pytorch/commit/2e8b33289834529a0048efe22d5abfe386994820"
+        },
+        {
+          "title": "Fix Dynamo resume after f-string logging graph breaks (#186500)",
+          "url": "https://github.com/pytorch/pytorch/commit/03943929e0350ce6333b1658faf239c879a1c130"
+        },
+        {
+          "title": "[ROCm] Update CK submodule for gfx90c support (#191245)",
+          "url": "https://github.com/pytorch/pytorch/commit/9926bced18cef9b11906b834988b2dfd3c6a84e1"
+        },
+        {
+          "title": "[ROCm] Do not round inputs to the output dtype in vectorized_templated_elementwise_kernel (#202782)",
+          "url": "https://github.com/pytorch/pytorch/commit/81e20498b3650d0d5a6e98d4e51730bae4ece42f"
+        },
+        {
+          "title": "[CUDA] Keep layer_norm/rms_norm huge-M gamma/beta partial sums in fp32 (#201867)",
+          "url": "https://github.com/pytorch/pytorch/commit/33d390cf99084e78b73e35607f86bb22b6c78828"
+        },
+        {
+          "title": "[dynamic shapes] Keep the sign of a constant in _reduce_to_lowest_terms (#201524)",
+          "url": "https://github.com/pytorch/pytorch/commit/c34783a23ba7100919eeb6bacb42654059431403"
+        },
+        {
+          "title": "[symm_mem] Roll back partial CUDA VMM allocation setup (#201284)",
+          "url": "https://github.com/pytorch/pytorch/commit/16fc997b24083c5181d2b23a5c946601908fe8c7"
+        },
+        {
+          "title": "[Testcase Refactoring] Add hw_classification to generic dynamo test files (#191826)",
+          "url": "https://github.com/pytorch/pytorch/commit/6927af95fa563c8546c0988d568fa5d24e95c3f8"
+        },
+        {
+          "title": "[DDE] Fix data-dependent errors in pooling meta functions (#183774)",
+          "url": "https://github.com/pytorch/pytorch/commit/4c19df921ba6a2f9fd2318b740003fab2cfe8669"
+        },
+        {
+          "title": "[ROCm][Windows] Audit license-files: explicit enumeration + audit test (#183434) (#185813)",
+          "url": "https://github.com/pytorch/pytorch/commit/c35ef0a7369a80eed46d87c9832c8aa019300d99"
+        },
+        {
+          "title": "[inductor] Round bf16/fp16 scalars to tensor dtype for add/sub on CPU and MPS (#186818)",
+          "url": "https://github.com/pytorch/pytorch/commit/4a6676f9351a411d0d05510b67c0d82816d54949"
+        },
+        {
+          "title": "[dynamo, nested graph breaks] fix NGB for graph break in context manager __init__ (#191523)",
+          "url": "https://github.com/pytorch/pytorch/commit/05e2836e885650cc45773aadc1b10268896b6899"
+        },
+        {
+          "title": "Improve bound_sympy modulo subtraction ranges (#185757)",
+          "url": "https://github.com/pytorch/pytorch/commit/823855bd791463b370c8eae8ca8e9cddf4e218f0"
+        },
+        {
+          "title": "[MPS] Vectorize elementwise ops on inner-contiguous (sliced/strided) views (#188483)",
+          "url": "https://github.com/pytorch/pytorch/commit/703abdc7275635e5bbd3593736143e6f40d5511d"
+        },
+        {
+          "title": "[Operators] Implement divmod operator in Dynamo (#185655)",
+          "url": "https://github.com/pytorch/pytorch/commit/423814f4e6aea217908c9e0323da224735f360f9"
+        },
+        {
+          "title": "[Inductor] Fix BMM Triton template grid_y overflow for large batch dims (#178617) (#178617)",
+          "url": "https://github.com/pytorch/pytorch/commit/566c4167d4c01b084e3b2d62f5b0822897c41314"
+        },
+        {
+          "title": "[c10d] Add an opt-in uniform-rank simulation contract to FakeProcessGroup (#194545)",
+          "url": "https://github.com/pytorch/pytorch/commit/b4bd4b79585b3273bbdbb4e9feda9ac7c37406d0"
+        },
+        {
+          "title": "[caffe2/layer_norm] Match AVX2 numerics on NEON in moments and bf16/half output (#204869) (#204869)",
+          "url": "https://github.com/pytorch/pytorch/commit/a5baa0e6fab9e8b2bb9872937fd03d1df74f7672"
+        },
+        {
+          "title": "[cuDNN] Match Q and dQ layouts in varlen attention backward (#205562)",
+          "url": "https://github.com/pytorch/pytorch/commit/6c7b1e814850395ff605d7137d8b403a5c975cf8"
+        },
+        {
+          "title": "Fix skipped logic and wrong casts for fp16/bf16 for fused sgd cpu (#192545)",
+          "url": "https://github.com/pytorch/pytorch/commit/c144944b9a40d8d06cdc8c7dbadb67f7a728a946"
+        },
+        {
+          "title": "Fix integer overflow in max_pool1d shape checks (#194112)",
+          "url": "https://github.com/pytorch/pytorch/commit/60f968a6c73628f8f0d1e0f41c8c650ebc2140df"
+        },
+        {
+          "title": " [inductor] Fix bool minimum/maximum crash in index propagation (#188862) (#188862) (#188862)",
+          "url": "https://github.com/pytorch/pytorch/commit/3f859bc06a3e6479a17805ae36071265acd5f1e4"
+        },
+        {
+          "title": "[inductor] bmm template specialised for a batch-broadcast left operand (#193049) (#193049)",
+          "url": "https://github.com/pytorch/pytorch/commit/1a300c357c4df18d9ba7d8fc301e3b8c67fe9ec7"
+        },
+        {
+          "title": "Type annotations (and runtime fallout) for torch/__init__.py (#186323) (#186323)",
+          "url": "https://github.com/pytorch/pytorch/commit/d319852d3299f4e254c28962ed2cd49f67bbbdfe"
+        },
+        {
+          "title": "Type annotations (and runtime fallout) for torch/__init__.py (#186323) (#186323)",
+          "url": "https://github.com/pytorch/pytorch/commit/aaa39f0d947d641cc836b34a05d17a67ffcbae73"
+        },
+        {
+          "title": "Migrate build system from setuptools to scikit-build-core (#180247)",
+          "url": "https://github.com/pytorch/pytorch/commit/94365ecbd4a10bd84adf066be1ca9c8965e8788b"
+        },
+        {
+          "title": "Fix InternalTorchDynamoError on attribute access of a compiled method (#190185)",
+          "url": "https://github.com/pytorch/pytorch/commit/5bcdfd46600b4ae673afe665544a7c574bd0dba2"
+        },
+        {
+          "title": "[precompile] Add PrecompileSummary, the coverage and guard report of a capture (#197260) (#197964)",
+          "url": "https://github.com/pytorch/pytorch/commit/aeb78efacc25fed9889ed92d67b2bef9e356c1fa"
+        },
+        {
+          "title": "[precompile] Add PrecompileSummary, the coverage and guard report of a capture (#197260)",
+          "url": "https://github.com/pytorch/pytorch/commit/82c0aacfedc6166a9bc756da40a690c067f0d3ff"
+        },
+        {
+          "title": "[ROCm] Optimize Radix Select by Caching Data on Shared Memory (#172517)",
+          "url": "https://github.com/pytorch/pytorch/commit/9a64128805a25cf805688d2b75f379b420c5ed27"
+        }
+      ]
+    }
+  ]
+}

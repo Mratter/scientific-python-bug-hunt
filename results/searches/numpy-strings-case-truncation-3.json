@@ -1,0 +1,234 @@
+{
+  "at": "2026-11-27T20:44:02.430313+00:00",
+  "searches": [
+    {
+      "query": "repo:numpy/numpy ligature upper",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy _vec_string upper",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: Some functions in `numpy.strings` cannot be overridden via __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/28732",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Remove partition and split-like functions from numpy.strings",
+          "url": "https://github.com/numpy/numpy/pull/26052",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.char.upper",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT: give np.char functions their own wrappers and docstrings",
+          "url": "https://github.com/numpy/numpy/issues/28559",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.strings.lower",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: MemoryError when using negative width in numpy.strings.xxx or numpy.char.xxx with StringDType arrays",
+          "url": "https://github.com/numpy/numpy/issues/29359",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy upper changes length",
+      "kind": "issues",
+      "total": 29,
+      "complete": true,
+      "matches": [
+        {
+          "title": "PERF: reuse insertion result for equivalent searchsorted queries",
+          "url": "https://github.com/numpy/numpy/pull/32895",
+          "state": "open"
+        },
+        {
+          "title": "ENH: ndarray.__format__ implementation for numeric dtypes",
+          "url": "https://github.com/numpy/numpy/pull/19550",
+          "state": "open"
+        },
+        {
+          "title": "ENH: implement `np.minmax`",
+          "url": "https://github.com/numpy/numpy/pull/32231",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Prepare umath module for the C++",
+          "url": "https://github.com/numpy/numpy/pull/19753",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Replace %-formatting with f-strings in numpy/f2py (UP031)",
+          "url": "https://github.com/numpy/numpy/pull/30854",
+          "state": "closed"
+        },
+        {
+          "title": "fix build",
+          "url": "https://github.com/numpy/numpy/pull/27836",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Transparent ``__array__`` shape-type",
+          "url": "https://github.com/numpy/numpy/pull/26927",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Make array _ShapeType bound and covariant",
+          "url": "https://github.com/numpy/numpy/pull/26081",
+          "state": "closed"
+        },
+        {
+          "title": "The PCG implementation provided by Numpy has significant, dangerous self-correlation",
+          "url": "https://github.com/numpy/numpy/issues/16313",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: mkl errors and segfaults with numpy 1.26.0 on i9-10900K",
+          "url": "https://github.com/numpy/numpy/issues/24846",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Added `changelog` spin command",
+          "url": "https://github.com/numpy/numpy/pull/24986",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: re-implement SIMD kernels of complex operations",
+          "url": "https://github.com/numpy/numpy/pull/21056",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: allow NumPy created .npy files to be appended in-place",
+          "url": "https://github.com/numpy/numpy/pull/20321",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Change recommendation away from pinning numpy+3",
+          "url": "https://github.com/numpy/numpy/pull/21144",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Add N-D fitting and evaluation methods to the chebyshev.py and polynomial.py library",
+          "url": "https://github.com/numpy/numpy/pull/6071",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Refactor UFunc core to use NEP 43 style dispatching/promotion",
+          "url": "https://github.com/numpy/numpy/pull/19384",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add datetime_strftime",
+          "url": "https://github.com/numpy/numpy/pull/14264",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Validate and disable CPU features in runtime",
+          "url": "https://github.com/numpy/numpy/pull/16395",
+          "state": "closed"
+        },
+        {
+          "title": "numpy crash",
+          "url": "https://github.com/numpy/numpy/issues/15603",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add type stubs from numpy-stubs",
+          "url": "https://github.com/numpy/numpy/pull/16515",
+          "state": "closed"
+        },
+        {
+          "title": "BUG,MAINT: Fix issues with non-reduce broadcasting axes",
+          "url": "https://github.com/numpy/numpy/pull/15162",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Rewrite of array-coercion to support new dtypes",
+          "url": "https://github.com/numpy/numpy/pull/16200",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix numpy.random.dirichlet returns NaN for small 'alpha' parameters.",
+          "url": "https://github.com/numpy/numpy/pull/14924",
+          "state": "closed"
+        },
+        {
+          "title": "WIP, NEP: add dtype design NEP",
+          "url": "https://github.com/numpy/numpy/pull/12630",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: random: Add multivariate_hypergeometric function.",
+          "url": "https://github.com/numpy/numpy/pull/8056",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add 'stone' estimator to np.histogram",
+          "url": "https://github.com/numpy/numpy/pull/8923",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: make matmul into a ufunc",
+          "url": "https://github.com/numpy/numpy/pull/12219",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: port np.core.overrides to C for speed",
+          "url": "https://github.com/numpy/numpy/pull/12317",
+          "state": "closed"
+        },
+        {
+          "title": "Ifft pads incorrectly (Trac #748)",
+          "url": "https://github.com/numpy/numpy/issues/1346",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy unicode uppercase longer",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy char.capitalize",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC: missing references when using -n in sphinx-build",
+          "url": "https://github.com/numpy/numpy/issues/13114",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Fix for building with sphinx 3",
+          "url": "https://github.com/numpy/numpy/pull/16370",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

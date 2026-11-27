@@ -1,0 +1,120 @@
+{
+  "target": "numpy",
+  "suite": "numpy",
+  "only": null,
+  "at": "2026-11-27T20:41:25.172460+00:00",
+  "versions": {
+    "release": "2.5.5",
+    "dev": "2.6.0.dev0"
+  },
+  "properties": [
+    "comparison_and_add_match_str",
+    "expandtabs_matches_str",
+    "padding_matches_str",
+    "partition_matches_str",
+    "replace_matches_str",
+    "search_functions",
+    "slice_matches_str",
+    "string_cast_roundtrips",
+    "strip_chars_matches_str",
+    "unary_string_functions",
+    "zfill_matches_str"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "partition_matches_str | AssertionError | cases_numpy.py:35",
+      "both": true,
+      "property": "partition_matches_str",
+      "error": [
+        "AssertionError",
+        "partition differs from str.partition"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: partition_matches_str(\n    values=['\\x00\ud83d\ude00'],\n    kind='U',\n    sep='\ud83d\ude00',\n    name='partition',  # or any other generated value\n)",
+          "partition: got=[('', '\ud83d\ude00', '')] expected=[('\\x00', '\ud83d\ude00', '')] input=['\\x00\ud83d\ude00']"
+        ],
+        "dev": [
+          "Falsifying example: partition_matches_str(\n    values=['\\x00\ud83d\ude00'],\n    kind='U',\n    sep='\ud83d\ude00',\n    name='partition',  # or any other generated value\n)",
+          "partition: got=[('', '\ud83d\ude00', '')] expected=[('\\x00', '\ud83d\ude00', '')] input=['\\x00\ud83d\ude00']"
+        ]
+      }
+    },
+    {
+      "signature": "replace_matches_str | AssertionError | cases_numpy.py:35",
+      "both": false,
+      "property": "replace_matches_str",
+      "error": [
+        "AssertionError",
+        "replace('\\x00', 'a', 1) differs from str.replace"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: replace_matches_str(\n    values=[''],  # or any other generated value\n    kind='T',  # or any other generated value\n    old='\\x00',\n    new='a',\n    count=1,\n)",
+          "replace('\\x00', 'a', 1): got=['a'] expected=[''] input=['']"
+        ]
+      }
+    },
+    {
+      "signature": "string_cast_roundtrips | AssertionError | cases_numpy.py:35",
+      "both": true,
+      "property": "string_cast_roundtrips",
+      "error": [
+        "AssertionError",
+        "astype round trip differs from str.astype round trip"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: string_cast_roundtrips(\n    values=['\\x00'],\n    kind='T',  # or any other generated value\n)",
+          "astype round trip: got=[''] expected=['\\x00'] input=['\\x00']"
+        ],
+        "dev": [
+          "Falsifying example: string_cast_roundtrips(\n    values=['\\x00'],\n    kind='T',  # or any other generated value\n)",
+          "astype round trip: got=[''] expected=['\\x00'] input=['\\x00']"
+        ]
+      }
+    },
+    {
+      "signature": "strip_chars_matches_str | AssertionError | cases_numpy.py:35",
+      "both": true,
+      "property": "strip_chars_matches_str",
+      "error": [
+        "AssertionError",
+        "strip(None) differs from str.strip"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: strip_chars_matches_str(\n    values=['\\x00 '],\n    kind='U',\n    chars=None,  # or any other generated value\n    name='strip',\n)",
+          "strip(None): got=[''] expected=['\\x00'] input=['\\x00 ']"
+        ],
+        "dev": [
+          "Falsifying example: strip_chars_matches_str(\n    values=['\\x00 '],\n    kind='U',\n    chars=None,  # or any other generated value\n    name='strip',\n)",
+          "strip(None): got=[''] expected=['\\x00'] input=['\\x00 ']"
+        ]
+      }
+    },
+    {
+      "signature": "unary_string_functions | AssertionError | cases_numpy.py:35",
+      "both": true,
+      "property": "unary_string_functions",
+      "error": [
+        "AssertionError",
+        "upper differs from str.upper"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: unary_string_functions(\n    values=['\u00df'],\n    kind='U',\n    name='upper',\n)",
+          "upper: got=['S'] expected=['SS'] input=['\u00df']"
+        ],
+        "dev": [
+          "Falsifying example: unary_string_functions(\n    values=['\u00df'],\n    kind='U',\n    name='upper',\n)",
+          "upper: got=['S'] expected=['SS'] input=['\u00df']"
+        ]
+      }
+    }
+  ]
+}
