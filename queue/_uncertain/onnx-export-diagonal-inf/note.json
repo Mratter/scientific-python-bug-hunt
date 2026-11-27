@@ -1,0 +1,9 @@
+{
+  "id": "onnx-export-diagonal-inf",
+  "missing": [
+    "Release build: torch-release is empty and torch 2.15.0 cannot be downloaded under the bandwidth rule (see PROGRESS.md, Waiting for the owner). Verified on 2.16.0.dev20261127 with onnxscript 0.7.2 only (dev-run.txt).",
+    "Exporter tracker: the graph comes from onnxscript's torchlib (EyeLike, Mul, ReduceSum), and the GitHub API returns 404 for microsoft/onnxscript, so only pytorch/pytorch was searched (dedup.json: 6 queries, no match)."
+  ],
+  "why_correct": "trace and diagonal select elements; values off the diagonal cannot affect them. Eager returns 5.0 and [1, 4] for [[1, 2], [inf, 4]]; the exported model returns NaN and [nan, 4] because it multiplies the whole matrix by an identity mask (inf * 0 = NaN) before summing.",
+  "next": "Install the torch 2.15.0 CPU wheel (~200-250 MB) if the owner approves, rerun repro.py with scripts/verify.py torch, and search the onnxscript tracker by hand."
+}

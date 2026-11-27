@@ -1,0 +1,1833 @@
+{
+  "note": "Copied from results/searches; produced by scripts/dedup.py (read-only gh api GET).",
+  "searches": [
+    {
+      "query": "repo:numpy/numpy strings.upper truncate",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy upper \u00df",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Crash when load pickle from pandas",
+          "url": "https://github.com/numpy/numpy/issues/9307",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix nonrandom first uint32 in MT19937 state initialization.",
+          "url": "https://github.com/numpy/numpy/pull/14847",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy char.upper German",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy np.strings.upper length",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy strings upper SS",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy np.char.upper sharp s",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy case mapping truncated",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: allow larger than C int sized structured dtypes",
+          "url": "https://github.com/numpy/numpy/pull/31332",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump the python-deps group across 1 directory with 6 updates",
+          "url": "https://github.com/numpy/numpy/pull/31772",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump pyrefly from 0.49.0 to 0.52.0 in /requirements",
+          "url": "https://github.com/numpy/numpy/pull/30863",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump ruff from 0.15.4 to 0.15.5 in /requirements",
+          "url": "https://github.com/numpy/numpy/pull/31006",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump the python-deps group in /requirements with 7 updates",
+          "url": "https://github.com/numpy/numpy/pull/31306",
+          "state": "closed"
+        },
+        {
+          "title": "DEP: Deprecate setting the strides attribute of a numpy array",
+          "url": "https://github.com/numpy/numpy/pull/28925",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add fstring_fmt support to numpy.savetxt for modern string formatting",
+          "url": "https://github.com/numpy/numpy/pull/28040",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Multiprocessing issue for .npz files",
+          "url": "https://github.com/numpy/numpy/issues/18124",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Error installing NumPy via Pip on macOS Big Sur with python from HomeBrew",
+          "url": "https://github.com/numpy/numpy/issues/17784",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on what the resolution rules for __op__/__rop__/__numpy_ufunc__ actually are",
+          "url": "https://github.com/numpy/numpy/issues/5844",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on new PRNG BitGenerator default",
+          "url": "https://github.com/numpy/numpy/issues/13635",
+          "state": "closed"
+        },
+        {
+          "title": "memmap docstring doesn't say how a new mapping is filled",
+          "url": "https://github.com/numpy/numpy/issues/5157",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy strings.title truncated",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy strings upper committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy case mapping committer-date:>=2025-11-27",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy eszett",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy char.upper unicode",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC: missing references when using -n in sphinx-build",
+          "url": "https://github.com/numpy/numpy/issues/13114",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Fix for building with sphinx 3",
+          "url": "https://github.com/numpy/numpy/pull/16370",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy upper itemsize",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Calling histogram with auto bins raises MemoryError",
+          "url": "https://github.com/numpy/numpy/issues/11879",
+          "state": "closed"
+        },
+        {
+          "title": "fix build",
+          "url": "https://github.com/numpy/numpy/pull/27836",
+          "state": "closed"
+        },
+        {
+          "title": "BUG 1.22.4: sphinx warnings `reference target not found`",
+          "url": "https://github.com/numpy/numpy/issues/21561",
+          "state": "closed"
+        },
+        {
+          "title": "WIP, NEP: add dtype design NEP - DtypeMeta, Dtype, and hierarchy",
+          "url": "https://github.com/numpy/numpy/pull/12660",
+          "state": "closed"
+        },
+        {
+          "title": "WIP, NEP: add dtype design NEP",
+          "url": "https://github.com/numpy/numpy/pull/12630",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: make matmul into a ufunc",
+          "url": "https://github.com/numpy/numpy/pull/12219",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: np.dtype(ctype) does not respect endianness",
+          "url": "https://github.com/numpy/numpy/issues/10533",
+          "state": "closed"
+        },
+        {
+          "title": "Broken __iadd__ behavior on views",
+          "url": "https://github.com/numpy/numpy/issues/6119",
+          "state": "closed"
+        },
+        {
+          "title": "Better memory overlap detection",
+          "url": "https://github.com/numpy/numpy/pull/6166",
+          "state": "closed"
+        },
+        {
+          "title": "Fix some large array sorts and memory error handling",
+          "url": "https://github.com/numpy/numpy/pull/2974",
+          "state": "closed"
+        },
+        {
+          "title": "64-bit safe _dotblas",
+          "url": "https://github.com/numpy/numpy/pull/3916",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add small memory chunk cache",
+          "url": "https://github.com/numpy/numpy/pull/4606",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.char.upper wrong",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy string upper dtype length",
+      "kind": "issues",
+      "total": 14,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: ndarray.__format__ implementation for numeric dtypes",
+          "url": "https://github.com/numpy/numpy/pull/19550",
+          "state": "open"
+        },
+        {
+          "title": "ENH: support reduction loops in `ufunc.reduceat`",
+          "url": "https://github.com/numpy/numpy/pull/32212",
+          "state": "closed"
+        },
+        {
+          "title": "Typing support for shapes",
+          "url": "https://github.com/numpy/numpy/issues/16544",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: implement `np.minmax`",
+          "url": "https://github.com/numpy/numpy/pull/32231",
+          "state": "closed"
+        },
+        {
+          "title": "fix build",
+          "url": "https://github.com/numpy/numpy/pull/27836",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Make array _ShapeType bound and covariant",
+          "url": "https://github.com/numpy/numpy/pull/26081",
+          "state": "closed"
+        },
+        {
+          "title": "BUG 1.22.4: sphinx warnings `reference target not found`",
+          "url": "https://github.com/numpy/numpy/issues/21561",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: allow NumPy created .npy files to be appended in-place",
+          "url": "https://github.com/numpy/numpy/pull/20321",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add datetime_strftime",
+          "url": "https://github.com/numpy/numpy/pull/14264",
+          "state": "closed"
+        },
+        {
+          "title": "Crash when load pickle from pandas",
+          "url": "https://github.com/numpy/numpy/issues/9307",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Rewrite of array-coercion to support new dtypes",
+          "url": "https://github.com/numpy/numpy/pull/16200",
+          "state": "closed"
+        },
+        {
+          "title": "WIP, NEP: add dtype design NEP",
+          "url": "https://github.com/numpy/numpy/pull/12630",
+          "state": "closed"
+        },
+        {
+          "title": "Add `isfinite` support for `datetime64` and `timedelta64`",
+          "url": "https://github.com/numpy/numpy/issues/5610",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation Fault when running numpy test (Trac #1815)",
+          "url": "https://github.com/numpy/numpy/issues/2408",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy capitalize unicode length",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "TYP: Add type stubs for stringdtype in np.char and np.strings",
+          "url": "https://github.com/numpy/numpy/pull/27470",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Add documentation explaining our promotion rules",
+          "url": "https://github.com/numpy/numpy/pull/25705",
+          "state": "closed"
+        },
+        {
+          "title": "BUG 1.22.4: sphinx warnings `reference target not found`",
+          "url": "https://github.com/numpy/numpy/issues/21561",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: allow NEP 42 dtypes to work with np.char",
+          "url": "https://github.com/numpy/numpy/pull/22863",
+          "state": "closed"
+        },
+        {
+          "title": "NEP 41: First steps towards improved Datatype Support",
+          "url": "https://github.com/numpy/numpy/pull/15506",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: remove unneeded spaces in float/bool reprs, fixes 0d str",
+          "url": "https://github.com/numpy/numpy/pull/9139",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation Fault when running numpy test (Trac #1815)",
+          "url": "https://github.com/numpy/numpy/issues/2408",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy swapcase",
+      "kind": "issues",
+      "total": 9,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT: give np.char functions their own wrappers and docstrings",
+          "url": "https://github.com/numpy/numpy/issues/28559",
+          "state": "open"
+        },
+        {
+          "title": "BUG: Some functions in `numpy.strings` cannot be overridden via __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/28732",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Invalid docstring for numpy.fix (?)",
+          "url": "https://github.com/numpy/numpy/issues/27257",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Remove partition and split-like functions from numpy.strings",
+          "url": "https://github.com/numpy/numpy/pull/26052",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: missing references when using -n in sphinx-build",
+          "url": "https://github.com/numpy/numpy/issues/13114",
+          "state": "closed"
+        },
+        {
+          "title": "BUG 1.22.4: sphinx warnings `reference target not found`",
+          "url": "https://github.com/numpy/numpy/issues/21561",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Listing of all numpy functions that support __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/15544",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Fix for building with sphinx 3",
+          "url": "https://github.com/numpy/numpy/pull/16370",
+          "state": "closed"
+        },
+        {
+          "title": "Segmentation Fault when running numpy test (Trac #1815)",
+          "url": "https://github.com/numpy/numpy/issues/2408",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.strings title",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DEP: deprecate implicit casts and promotion between text and bytes",
+          "url": "https://github.com/numpy/numpy/pull/32757",
+          "state": "open"
+        },
+        {
+          "title": "MAINT: give np.char functions their own wrappers and docstrings",
+          "url": "https://github.com/numpy/numpy/issues/28559",
+          "state": "open"
+        },
+        {
+          "title": "MAINT: Move np.char methods to np.strings",
+          "url": "https://github.com/numpy/numpy/pull/25636",
+          "state": "closed"
+        },
+        {
+          "title": "API: Introduce stringdtype [NEP 55]",
+          "url": "https://github.com/numpy/numpy/pull/25347",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy \"special casing\"",
+      "kind": "issues",
+      "total": 228,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Adding an empty range() to an empty slice throws \"Cannot cast ufunc 'add' output ...\"",
+          "url": "https://github.com/numpy/numpy/issues/14317",
+          "state": "open"
+        },
+        {
+          "title": "np.ma.masked_array(x, copy=False) never returns x by identity",
+          "url": "https://github.com/numpy/numpy/issues/8679",
+          "state": "open"
+        },
+        {
+          "title": "BUG: Setting an object array via slicing with nested lists invokes the objects `__array__` methods unnecessarily",
+          "url": "https://github.com/numpy/numpy/issues/24336",
+          "state": "open"
+        },
+        {
+          "title": "BUG: polyval with builtin python types for x follows NEP50",
+          "url": "https://github.com/numpy/numpy/pull/26508",
+          "state": "open"
+        },
+        {
+          "title": "bug in nansum with non-float64 dtypes",
+          "url": "https://github.com/numpy/numpy/issues/6209",
+          "state": "open"
+        },
+        {
+          "title": "Feature Request: add mergesorted and argmergesorted functions",
+          "url": "https://github.com/numpy/numpy/issues/8657",
+          "state": "open"
+        },
+        {
+          "title": "BUG: nanmin/nanmax with object dtype comparing nans",
+          "url": "https://github.com/numpy/numpy/issues/28839",
+          "state": "open"
+        },
+        {
+          "title": "BUG: Polynomial / ABCPolyBase.convert() should not reset domain if kind is given",
+          "url": "https://github.com/numpy/numpy/issues/26491",
+          "state": "open"
+        },
+        {
+          "title": "NumPy tries to be too smart when dispatching to BLAS (gemm vs gemv), which prevents using MKL's strict CNR in full",
+          "url": "https://github.com/numpy/numpy/issues/13732",
+          "state": "open"
+        },
+        {
+          "title": "\"assert_almost_equal\" does not fail when comparing a number and an empty list",
+          "url": "https://github.com/numpy/numpy/issues/11071",
+          "state": "open"
+        },
+        {
+          "title": "Numpy.array - wrong dtype for 'string enum'",
+          "url": "https://github.com/numpy/numpy/issues/15767",
+          "state": "open"
+        },
+        {
+          "title": "ENH: Fast dispatcher",
+          "url": "https://github.com/numpy/numpy/pull/32523",
+          "state": "open"
+        },
+        {
+          "title": "Object-type masked array special-cases elements that are ndarray",
+          "url": "https://github.com/numpy/numpy/issues/18981",
+          "state": "open"
+        },
+        {
+          "title": "BUG: `np.isnan` gives error with dtype `object` arrays",
+          "url": "https://github.com/numpy/numpy/issues/28602",
+          "state": "open"
+        },
+        {
+          "title": "BUG/API: return numpy scalars instead of ints from datetime64/timedelta64.astype(object)",
+          "url": "https://github.com/numpy/numpy/pull/31023",
+          "state": "open"
+        },
+        {
+          "title": "`concatenate` doesn't understand `dict_values`",
+          "url": "https://github.com/numpy/numpy/issues/17305",
+          "state": "open"
+        },
+        {
+          "title": "TYP: 0D arrays as ufunc arguments are not treated as scalars",
+          "url": "https://github.com/numpy/numpy/issues/33363",
+          "state": "closed"
+        },
+        {
+          "title": "API: No timedelta/datetimes are not integers and do not promote",
+          "url": "https://github.com/numpy/numpy/pull/22568",
+          "state": "open"
+        },
+        {
+          "title": "array_equal(a, b, equal_nan=True) throws errors for array with non-numeric values",
+          "url": "https://github.com/numpy/numpy/issues/16377",
+          "state": "open"
+        },
+        {
+          "title": "ENH: for one variable data, np.cov should return either a scalar or a (1, 1) array, not a ndim 0 array.",
+          "url": "https://github.com/numpy/numpy/issues/11502",
+          "state": "open"
+        },
+        {
+          "title": "error in np.lexsort axis kwarg",
+          "url": "https://github.com/numpy/numpy/issues/10521",
+          "state": "open"
+        },
+        {
+          "title": "BUG: assert_allclose chokes on large integers",
+          "url": "https://github.com/numpy/numpy/issues/21220",
+          "state": "open"
+        },
+        {
+          "title": "Sorting should work for array scalars.",
+          "url": "https://github.com/numpy/numpy/issues/7051",
+          "state": "open"
+        },
+        {
+          "title": "Feature request: Allow np.argmax to output top K maximum values",
+          "url": "https://github.com/numpy/numpy/issues/15128",
+          "state": "open"
+        },
+        {
+          "title": "BUG: Wrong message when calling `moveaxis` with `torch.Tensor` argument",
+          "url": "https://github.com/numpy/numpy/issues/21730",
+          "state": "open"
+        },
+        {
+          "title": "`np.asarray(masked_array)` should raise rather than silently dropping the mask",
+          "url": "https://github.com/numpy/numpy/issues/26669",
+          "state": "open"
+        },
+        {
+          "title": "BUG: arccos inaccurate for small complex numbers with mingw-w64",
+          "url": "https://github.com/numpy/numpy/issues/6081",
+          "state": "open"
+        },
+        {
+          "title": "BUG: object einsum assumes 0 identity",
+          "url": "https://github.com/numpy/numpy/issues/29200",
+          "state": "open"
+        },
+        {
+          "title": "ENH: make np.where a ufunc",
+          "url": "https://github.com/numpy/numpy/issues/8994",
+          "state": "open"
+        },
+        {
+          "title": "BUG: np.interp(nan, x, y) doesn't return nan when len(x)=1",
+          "url": "https://github.com/numpy/numpy/issues/13555",
+          "state": "open"
+        },
+        {
+          "title": "ENH, PERF: small arrays/dimensions on array object - with special allocator                           ",
+          "url": "https://github.com/numpy/numpy/pull/31108",
+          "state": "open"
+        },
+        {
+          "title": "Request: argmax2d",
+          "url": "https://github.com/numpy/numpy/issues/9283",
+          "state": "open"
+        },
+        {
+          "title": "BUG: np.array(x) converts np.nan to string, if an element in x is a string",
+          "url": "https://github.com/numpy/numpy/issues/22042",
+          "state": "open"
+        },
+        {
+          "title": "BUG: numpy.min_scalar_type",
+          "url": "https://github.com/numpy/numpy/issues/8207",
+          "state": "open"
+        },
+        {
+          "title": "np.matmul with `out` parameter slower than np.dot in some cases",
+          "url": "https://github.com/numpy/numpy/issues/18669",
+          "state": "open"
+        },
+        {
+          "title": "BUG: make void scalar ellipsis indexing consistent",
+          "url": "https://github.com/numpy/numpy/pull/32744",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Indexing a void array scalar with `(...,)` does not return an `ndarray`",
+          "url": "https://github.com/numpy/numpy/issues/32742",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: `np.spacing`: avoid warnings with NaN input",
+          "url": "https://github.com/numpy/numpy/pull/32602",
+          "state": "closed"
+        },
+        {
+          "title": "Surprising behaviors of NumPy",
+          "url": "https://github.com/numpy/numpy/issues/7967",
+          "state": "open"
+        },
+        {
+          "title": "TYP: ``ndarray.view`` improved shape-typing",
+          "url": "https://github.com/numpy/numpy/pull/32321",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Support the `dot` family for user-dtypes",
+          "url": "https://github.com/numpy/numpy/pull/31574",
+          "state": "open"
+        },
+        {
+          "title": "ENH: Release GIL in np.repeat when Python API is not needed",
+          "url": "https://github.com/numpy/numpy/pull/32910",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add NEP-50 style semantics for string scalars and StringDType",
+          "url": "https://github.com/numpy/numpy/pull/32040",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: fix specialized ufunc bool/int => float promotions",
+          "url": "https://github.com/numpy/numpy/pull/31873",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: specialized ``positive``, ``negative``, ``sign``, and ``abs[olute]`` ufuncs",
+          "url": "https://github.com/numpy/numpy/pull/31749",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: implement unwrap for masked arrays under `np.ma`",
+          "url": "https://github.com/numpy/numpy/pull/32091",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Improve astype performance and update documentation",
+          "url": "https://github.com/numpy/numpy/pull/29643",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Fix ``flatiter.__next__`` return type for ``object_`` and `StringDType`",
+          "url": "https://github.com/numpy/numpy/pull/31660",
+          "state": "closed"
+        },
+        {
+          "title": "API: Make np.squeeze always return an ndarray for scalar inputs",
+          "url": "https://github.com/numpy/numpy/pull/31545",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: np.testing.assert_equal() does not support collections.abc.Sequence objects.",
+          "url": "https://github.com/numpy/numpy/issues/22569",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: interp returns empty array for empty x input",
+          "url": "https://github.com/numpy/numpy/pull/31339",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: ``inner`` shape-typing and transparent dtypes",
+          "url": "https://github.com/numpy/numpy/pull/31133",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Significant copy performance regression for structured arrays",
+          "url": "https://github.com/numpy/numpy/issues/28194",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Make random numbers in documentation deterministic",
+          "url": "https://github.com/numpy/numpy/pull/30023",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: recarray, masked_array and datetime break fill value calculation",
+          "url": "https://github.com/numpy/numpy/pull/30301",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: avoid precision loss when printing user-defined floating dtypes",
+          "url": "https://github.com/numpy/numpy/pull/30798",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Removed `RuntimeWarning` when dividing Polynomial([inf]) by a float, Regarding Issue #21358",
+          "url": "https://github.com/numpy/numpy/pull/21980",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: linspace works with datetime64 and timedelta64.",
+          "url": "https://github.com/numpy/numpy/pull/14700",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add registration for sorting loops using new ufunc convenience function",
+          "url": "https://github.com/numpy/numpy/pull/29900",
+          "state": "closed"
+        },
+        {
+          "title": "CI: add check for numpy-release version of scipy-openblas",
+          "url": "https://github.com/numpy/numpy/pull/30166",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add riscv64 to the wheel build matrix",
+          "url": "https://github.com/numpy/numpy/pull/30995",
+          "state": "closed"
+        },
+        {
+          "title": "numpy.isclose vs math.isclose",
+          "url": "https://github.com/numpy/numpy/issues/10161",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: ``ufunc.__signature__``",
+          "url": "https://github.com/numpy/numpy/pull/30211",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Any dtype should call `square` on `arr ** 2`",
+          "url": "https://github.com/numpy/numpy/pull/29392",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Any dtype should call `square` on `arr ** 2` (#29392)",
+          "url": "https://github.com/numpy/numpy/pull/29417",
+          "state": "closed"
+        },
+        {
+          "title": "np.nanmax and np.nanmin use a lot of memory for mmap arrays",
+          "url": "https://github.com/numpy/numpy/issues/28721",
+          "state": "closed"
+        },
+        {
+          "title": "ENH, API: New sorting mechanism for DType API",
+          "url": "https://github.com/numpy/numpy/pull/28516",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: np.cov with rowvar=False returns the wrong shape for N=1",
+          "url": "https://github.com/numpy/numpy/issues/27658",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: regression between 2.1.3 and 2.2.0 (mypy only)",
+          "url": "https://github.com/numpy/numpy/issues/27957",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Issue in upgrading Spin to 0.11",
+          "url": "https://github.com/numpy/numpy/issues/26977",
+          "state": "closed"
+        },
+        {
+          "title": "numpy ufuncs don't have __qualname__",
+          "url": "https://github.com/numpy/numpy/issues/4952",
+          "state": "closed"
+        },
+        {
+          "title": "Special-casing particular scalars for np.power",
+          "url": "https://github.com/numpy/numpy/issues/6399",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: `concatenate` typing produces unexpected errors",
+          "url": "https://github.com/numpy/numpy/issues/20901",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: performance regression of polynomial evaluation",
+          "url": "https://github.com/numpy/numpy/issues/26843",
+          "state": "closed"
+        },
+        {
+          "title": "BUG,ENH: Fix generic scalar infinite recursion issues ",
+          "url": "https://github.com/numpy/numpy/pull/26904",
+          "state": "closed"
+        },
+        {
+          "title": "dtype signature for arithmetic is not fixed",
+          "url": "https://github.com/numpy/numpy/issues/6240",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Optimize np.power(x, 2) for double and float type",
+          "url": "https://github.com/numpy/numpy/pull/26055",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: ensure empty cholesky upper does not hang.",
+          "url": "https://github.com/numpy/numpy/pull/25843",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: `ufunc.reduceat` doc for `dtype` inaccurate?",
+          "url": "https://github.com/numpy/numpy/issues/25752",
+          "state": "closed"
+        },
+        {
+          "title": "API: Add ``rtol`` to ``matrix_rank`` and ``stable`` [Array API]",
+          "url": "https://github.com/numpy/numpy/pull/25437",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: refactor StringDType static_string implementation a bit.",
+          "url": "https://github.com/numpy/numpy/pull/25890",
+          "state": "closed"
+        },
+        {
+          "title": "CI: switch the Cygwin job to Meson",
+          "url": "https://github.com/numpy/numpy/pull/24523",
+          "state": "closed"
+        },
+        {
+          "title": "Sphinx 7.2.2 breaks CircleCI",
+          "url": "https://github.com/numpy/numpy/issues/24438",
+          "state": "closed"
+        },
+        {
+          "title": "API: Introduce stringdtype [NEP 55]",
+          "url": "https://github.com/numpy/numpy/pull/25347",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Make signed/unsigned integer comparisons exact",
+          "url": "https://github.com/numpy/numpy/pull/23713",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Fix typing of where method in multiarray ",
+          "url": "https://github.com/numpy/numpy/pull/23690",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: structured_to_unstructured: view more often",
+          "url": "https://github.com/numpy/numpy/pull/23652",
+          "state": "closed"
+        },
+        {
+          "title": "ENH,TYP: Add special casing for `ndarray`-based indexing",
+          "url": "https://github.com/numpy/numpy/pull/22358",
+          "state": "closed"
+        },
+        {
+          "title": "Incorrect result when computing 0^{complex number}",
+          "url": "https://github.com/numpy/numpy/issues/18378",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: strings of different capacity in structured arrays compare not-equal",
+          "url": "https://github.com/numpy/numpy/issues/8982",
+          "state": "closed"
+        },
+        {
+          "title": "TYP,BUG: Reduce argument validation in C-based ``__class_getitem__`` ",
+          "url": "https://github.com/numpy/numpy/pull/22222",
+          "state": "closed"
+        },
+        {
+          "title": "TYP,BUG: Reduce argument validation in C-based ``__class_getitem__``",
+          "url": "https://github.com/numpy/numpy/pull/22212",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: f2py ignores value attribute",
+          "url": "https://github.com/numpy/numpy/issues/21665",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Type hints disallow augmented assignment for unsigned arrays and a scalar.",
+          "url": "https://github.com/numpy/numpy/issues/21592",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: fix first power in polynomials display.",
+          "url": "https://github.com/numpy/numpy/pull/21696",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Adding element 1D array with empty array gives empty array instead of raising an error",
+          "url": "https://github.com/numpy/numpy/issues/21325",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Reduce f2py verbiage for valid parameters",
+          "url": "https://github.com/numpy/numpy/pull/21407",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Introduce numpy.core.setup_common.NPY_CXX_FLAGS",
+          "url": "https://github.com/numpy/numpy/pull/21306",
+          "state": "closed"
+        },
+        {
+          "title": "API: Introduce optional (and partial) NEP 50 weak scalar logic",
+          "url": "https://github.com/numpy/numpy/pull/21626",
+          "state": "closed"
+        },
+        {
+          "title": "PERF: Skip probing `__array_ufunc__` for NumPy builtin scalars",
+          "url": "https://github.com/numpy/numpy/pull/21470",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Fix two minor typing-related problems",
+          "url": "https://github.com/numpy/numpy/pull/20587",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Speedup ufunc.at when casting is not needed",
+          "url": "https://github.com/numpy/numpy/pull/22889",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Ensure equality/identity comparison with `__array_function__`",
+          "url": "https://github.com/numpy/numpy/pull/21071",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Input matrix with axis None was flattened before using median.",
+          "url": "https://github.com/numpy/numpy/pull/10656",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Support character and character string arrays",
+          "url": "https://github.com/numpy/numpy/pull/19388",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Fix two minor typing-related problems ",
+          "url": "https://github.com/numpy/numpy/pull/20599",
+          "state": "closed"
+        },
+        {
+          "title": "Overly Strict type definition for busday_offset",
+          "url": "https://github.com/numpy/numpy/issues/20746",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Masked Array support for `np.kron`",
+          "url": "https://github.com/numpy/numpy/pull/21262",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix issues (mainly) found using pytest-leaks (#20583)",
+          "url": "https://github.com/numpy/numpy/pull/20598",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: `np.full` with `like` argument does not trigger `__array_function__` interface",
+          "url": "https://github.com/numpy/numpy/issues/21033",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Build failure for macos universal2 wheels",
+          "url": "https://github.com/numpy/numpy/issues/20210",
+          "state": "closed"
+        },
+        {
+          "title": "unexpected result when subtracting an array from a set",
+          "url": "https://github.com/numpy/numpy/issues/10976",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: gracefully shuffle memoryviews",
+          "url": "https://github.com/numpy/numpy/pull/18282",
+          "state": "closed"
+        },
+        {
+          "title": "PERF: Avoid unnecessary string operations in loadtxt.",
+          "url": "https://github.com/numpy/numpy/pull/19734",
+          "state": "closed"
+        },
+        {
+          "title": "Strange KeyError 0 in asarray() when data only contains 1-length pandas.Series",
+          "url": "https://github.com/numpy/numpy/issues/15326",
+          "state": "closed"
+        },
+        {
+          "title": "API: Optimize np.isin and np.in1d for integer arrays and add `kind=`",
+          "url": "https://github.com/numpy/numpy/pull/12065",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Speedup np.quantile.",
+          "url": "https://github.com/numpy/numpy/pull/18203",
+          "state": "closed"
+        },
+        {
+          "title": "BLD: do not position 'cxx=-std=c++11' as a default compiler flag",
+          "url": "https://github.com/numpy/numpy/pull/20344",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Remove logical object ufuncs with bool output",
+          "url": "https://github.com/numpy/numpy/pull/19640",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Remove logical object ufuncs with bool output",
+          "url": "https://github.com/numpy/numpy/pull/19657",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Use asanyarray in quantile/percentile helper function",
+          "url": "https://github.com/numpy/numpy/pull/11162",
+          "state": "closed"
+        },
+        {
+          "title": "REV,BUG: Replace `NotImplemented` with `typing.Any`",
+          "url": "https://github.com/numpy/numpy/pull/19311",
+          "state": "closed"
+        },
+        {
+          "title": "REV,BUG: Replace `NotImplemented` with `typing.Any`",
+          "url": "https://github.com/numpy/numpy/pull/19176",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot cast one-element object array of empty string to string dtype on 1.21.0rc1",
+          "url": "https://github.com/numpy/numpy/issues/19085",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT, ENH: Refactor percentile and quantile methods",
+          "url": "https://github.com/numpy/numpy/pull/19857",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: shuffle warning specificity",
+          "url": "https://github.com/numpy/numpy/issues/18273",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: gracefully shuffle memoryviews",
+          "url": "https://github.com/numpy/numpy/pull/18327",
+          "state": "closed"
+        },
+        {
+          "title": "my norm is slow",
+          "url": "https://github.com/numpy/numpy/issues/5218",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump pydata-sphinx-theme from 0.4.1 to 0.4.2",
+          "url": "https://github.com/numpy/numpy/pull/18224",
+          "state": "closed"
+        },
+        {
+          "title": "API: Ensure that casting does not affect ufunc loop",
+          "url": "https://github.com/numpy/numpy/pull/18880",
+          "state": "closed"
+        },
+        {
+          "title": "Experiment/WIP:   require explicit `dtype='O'` for object array creation ",
+          "url": "https://github.com/numpy/numpy/pull/10147",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: start pushing docs to numpy/numpy.github.com",
+          "url": "https://github.com/numpy/numpy/pull/13921",
+          "state": "closed"
+        },
+        {
+          "title": "Initializing arrays with subarray dtype",
+          "url": "https://github.com/numpy/numpy/issues/17511",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add isinf, isnan, fmin, fmax loops for datetime64, timedelta64",
+          "url": "https://github.com/numpy/numpy/pull/14841",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: random: Add the method `permuted` to Generator.",
+          "url": "https://github.com/numpy/numpy/pull/15121",
+          "state": "closed"
+        },
+        {
+          "title": "NEP: add default-dtype-object-deprecation nep 34",
+          "url": "https://github.com/numpy/numpy/pull/14674",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: implement NEP-35's `like=` argument",
+          "url": "https://github.com/numpy/numpy/pull/16935",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add tool to find functions missing types",
+          "url": "https://github.com/numpy/numpy/pull/16629",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Clean up the implementation of quantile",
+          "url": "https://github.com/numpy/numpy/pull/16284",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add where argument to np.mean",
+          "url": "https://github.com/numpy/numpy/pull/15852",
+          "state": "closed"
+        },
+        {
+          "title": "BUG,DEP: Make `scalar.__round__()` behave like pythons round",
+          "url": "https://github.com/numpy/numpy/pull/15840",
+          "state": "closed"
+        },
+        {
+          "title": "Possible problem with ragged-array as object deprecation",
+          "url": "https://github.com/numpy/numpy/issues/15041",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: doc: Remove doc/summarize.py",
+          "url": "https://github.com/numpy/numpy/pull/15745",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: clean up some macros in scalarapi.c",
+          "url": "https://github.com/numpy/numpy/pull/15386",
+          "state": "closed"
+        },
+        {
+          "title": "np.copy(masked array) has unexpected behavior",
+          "url": "https://github.com/numpy/numpy/issues/3474",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Rewrite of array-coercion to support new dtypes",
+          "url": "https://github.com/numpy/numpy/pull/16200",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Ignore differences in NAN for computing ULP differences",
+          "url": "https://github.com/numpy/numpy/pull/15598",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix crash on 0d return value in apply_along_axis",
+          "url": "https://github.com/numpy/numpy/pull/8441",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Add a fast path to var for complex input",
+          "url": "https://github.com/numpy/numpy/pull/15696",
+          "state": "closed"
+        },
+        {
+          "title": "Computing max relative error on obj-type arrays raises wrong type of exception",
+          "url": "https://github.com/numpy/numpy/issues/14323",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: update np.around docstring with note about floating-point error",
+          "url": "https://github.com/numpy/numpy/pull/14392",
+          "state": "closed"
+        },
+        {
+          "title": " MAINT: Collect together the special-casing of 0d nonzero into one place",
+          "url": "https://github.com/numpy/numpy/pull/13632",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on what the resolution rules for __op__/__rop__/__numpy_ufunc__ actually are",
+          "url": "https://github.com/numpy/numpy/issues/5844",
+          "state": "closed"
+        },
+        {
+          "title": "savez fails on large array of objects",
+          "url": "https://github.com/numpy/numpy/issues/10776",
+          "state": "closed"
+        },
+        {
+          "title": "MNT: Do not test for nan and inf on exact dtypes",
+          "url": "https://github.com/numpy/numpy/pull/13538",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: avoid nested dispatch in numpy.core.shape_base",
+          "url": "https://github.com/numpy/numpy/pull/13634",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Improve the polynomial root solver",
+          "url": "https://github.com/numpy/numpy/pull/7888",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add sparse option to np.core.numeric.indices",
+          "url": "https://github.com/numpy/numpy/pull/13506",
+          "state": "closed"
+        },
+        {
+          "title": "Trying to use Numpy package as zip instead of installing NUMPy",
+          "url": "https://github.com/numpy/numpy/issues/13135",
+          "state": "closed"
+        },
+        {
+          "title": "FIX: Empty unravel fix",
+          "url": "https://github.com/numpy/numpy/pull/7170",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: preserve subclasses in ufunc.outer",
+          "url": "https://github.com/numpy/numpy/pull/8662",
+          "state": "closed"
+        },
+        {
+          "title": "BLD: move -std=c99 addition to CFLAGS to Azure config",
+          "url": "https://github.com/numpy/numpy/pull/12620",
+          "state": "closed"
+        },
+        {
+          "title": "TST: Update complex long double precision tests.",
+          "url": "https://github.com/numpy/numpy/pull/12378",
+          "state": "closed"
+        },
+        {
+          "title": "special-casing np.array(range(...))",
+          "url": "https://github.com/numpy/numpy/issues/7233",
+          "state": "closed"
+        },
+        {
+          "title": "ENH/DEP: Use a ufunc under the hood for ndarray.clip",
+          "url": "https://github.com/numpy/numpy/pull/12519",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add shape to *_like() array creation",
+          "url": "https://github.com/numpy/numpy/pull/13046",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Make sqrt handle 16 bit floats.",
+          "url": "https://github.com/numpy/numpy/pull/7899",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: add a NEP to split MaskedArray into a separate package",
+          "url": "https://github.com/numpy/numpy/pull/11146",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: improve precision of geomspace",
+          "url": "https://github.com/numpy/numpy/pull/9993",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: define \"uint-alignment\", fixes complex64 alignment",
+          "url": "https://github.com/numpy/numpy/pull/6377",
+          "state": "closed"
+        },
+        {
+          "title": "Feature request: axis and keepdims for gufuncs (and use it in np.median)",
+          "url": "https://github.com/numpy/numpy/issues/8810",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix pickle and memoryview for datetime64, timedelta64 scalars",
+          "url": "https://github.com/numpy/numpy/pull/11694",
+          "state": "closed"
+        },
+        {
+          "title": " MAINT: np.pad: Add helper functions for producing slices along axes",
+          "url": "https://github.com/numpy/numpy/pull/11012",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Improve speed of ufunc kwargs parsing",
+          "url": "https://github.com/numpy/numpy/pull/11351",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Fix all special-casing of dtypes in `count_nonzero`",
+          "url": "https://github.com/numpy/numpy/pull/9849",
+          "state": "closed"
+        },
+        {
+          "title": "New in NumPy 1.14: failures in PyTables ",
+          "url": "https://github.com/numpy/numpy/issues/10344",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Avoid repeated validation of percentiles in nanpercentile",
+          "url": "https://github.com/numpy/numpy/pull/10241",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Remove unnecessary special-casing of scalars in isclose",
+          "url": "https://github.com/numpy/numpy/pull/9720",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT/BUG: Remove special-casing for 0d arrays, now that indexing with a single boolean is ok",
+          "url": "https://github.com/numpy/numpy/pull/9900",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: ma.testutils.assert_equal on nans throws AssertionError #6661",
+          "url": "https://github.com/numpy/numpy/pull/6871",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix unicode(unicode_array_0d) on python 2.7",
+          "url": "https://github.com/numpy/numpy/pull/9201",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Implement initial kwarg for ufunc.add.reduce",
+          "url": "https://github.com/numpy/numpy/pull/10635",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: add.reduce gives wrong results for arrays with funny strides",
+          "url": "https://github.com/numpy/numpy/pull/9887",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: fix 0d array printing using `str` or `formatter`.",
+          "url": "https://github.com/numpy/numpy/pull/9332",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add geomspace function",
+          "url": "https://github.com/numpy/numpy/pull/7268",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix problems with obj2sctype",
+          "url": "https://github.com/numpy/numpy/pull/9522",
+          "state": "closed"
+        },
+        {
+          "title": "`np.random.normal` with 0 scale",
+          "url": "https://github.com/numpy/numpy/issues/5818",
+          "state": "closed"
+        },
+        {
+          "title": "Misleading __array_ufunc__ error",
+          "url": "https://github.com/numpy/numpy/issues/9079",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: np.float64(\"inf\").astype(np.int32) is negative on x86 but positive on ppc64le",
+          "url": "https://github.com/numpy/numpy/issues/9040",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: set default type for empty index array to `numpy.intp`",
+          "url": "https://github.com/numpy/numpy/pull/9142",
+          "state": "closed"
+        },
+        {
+          "title": "numpy.ma.masked_where produces array with wrong mask shape if input is of shape (1, 1)",
+          "url": "https://github.com/numpy/numpy/issues/8968",
+          "state": "closed"
+        },
+        {
+          "title": "Fix issues with zero-width string fields",
+          "url": "https://github.com/numpy/numpy/pull/6430",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: remove unneeded spaces in float/bool reprs, fixes 0d str",
+          "url": "https://github.com/numpy/numpy/pull/9139",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: fix ma.median for empty ndarrays",
+          "url": "https://github.com/numpy/numpy/pull/8705",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Look up methods on MaskedArray in _frommethod",
+          "url": "https://github.com/numpy/numpy/pull/8665",
+          "state": "closed"
+        },
+        {
+          "title": "meaningless RuntimeWarning by clang-compiled np.float32.__mul__",
+          "url": "https://github.com/numpy/numpy/issues/9007",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Make it possible to NpyIter_RemoveAxis an empty dimension",
+          "url": "https://github.com/numpy/numpy/pull/3861",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Rebuild lapack lite",
+          "url": "https://github.com/numpy/numpy/pull/8381",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Get common dtype in apply_along_axis",
+          "url": "https://github.com/numpy/numpy/pull/8363",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: umath: ensure ufuncs are well-defined with memory overlapping inputs",
+          "url": "https://github.com/numpy/numpy/pull/8043",
+          "state": "closed"
+        },
+        {
+          "title": "vectorize fails for zero-dimensioned arrays",
+          "url": "https://github.com/numpy/numpy/issues/5868",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add cube root function np.cbrt for real floats",
+          "url": "https://github.com/numpy/numpy/pull/5050",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Explicitly fill in None for np.empty_like",
+          "url": "https://github.com/numpy/numpy/pull/7857",
+          "state": "closed"
+        },
+        {
+          "title": "1.11.1 pip install fails on RHEL 7.2 (IBM Power8) with Python 2.7.12",
+          "url": "https://github.com/numpy/numpy/issues/7836",
+          "state": "closed"
+        },
+        {
+          "title": "Allow many distributions to have a scale of 0.",
+          "url": "https://github.com/numpy/numpy/pull/5822",
+          "state": "closed"
+        },
+        {
+          "title": "Improve np.histogram performance for uniform bins",
+          "url": "https://github.com/numpy/numpy/issues/6099",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: argmin/max of object dtype with NULLs, fixes #6032",
+          "url": "https://github.com/numpy/numpy/pull/6236",
+          "state": "closed"
+        },
+        {
+          "title": "BUG __numpy_ufunc__ does not properly deal with NotImplemented",
+          "url": "https://github.com/numpy/numpy/issues/5074",
+          "state": "closed"
+        },
+        {
+          "title": "Inconsistency in setdiff1d return value dtype",
+          "url": "https://github.com/numpy/numpy/issues/5846",
+          "state": "closed"
+        },
+        {
+          "title": "dtype \"f64\" silently results in \"float32\"",
+          "url": "https://github.com/numpy/numpy/issues/5790",
+          "state": "closed"
+        },
+        {
+          "title": "numpy.testing.assert_allclose reports wrong mismatch %",
+          "url": "https://github.com/numpy/numpy/issues/2912",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: refactor PyArray_Sort and PyArray_Partition",
+          "url": "https://github.com/numpy/numpy/pull/5670",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: linspace should return the same as arange when possible",
+          "url": "https://github.com/numpy/numpy/pull/5446",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: linspace handling of denormals, fixes #5437",
+          "url": "https://github.com/numpy/numpy/pull/5438",
+          "state": "closed"
+        },
+        {
+          "title": "in1d fails if second argument is a set",
+          "url": "https://github.com/numpy/numpy/issues/3892",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix bug with size 1-dims in CreateSortedStridePerm",
+          "url": "https://github.com/numpy/numpy/pull/2696",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Optimize array creation by avoiding errors",
+          "url": "https://github.com/numpy/numpy/pull/3410",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Make 1-dimensional axes not matter for contiguous flags",
+          "url": "https://github.com/numpy/numpy/pull/2694",
+          "state": "closed"
+        },
+        {
+          "title": "Fix structured compare",
+          "url": "https://github.com/numpy/numpy/pull/5",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: ma.compressed() function returns masked array",
+          "url": "https://github.com/numpy/numpy/pull/4039",
+          "state": "closed"
+        },
+        {
+          "title": "Fixing numpy.void pickling.",
+          "url": "https://github.com/numpy/numpy/pull/3188",
+          "state": "closed"
+        },
+        {
+          "title": "When indexing numpy arrays, treat lists and array input the same way",
+          "url": "https://github.com/numpy/numpy/issues/2811",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Add FutureWarnings for changes of np.insert/np.delete",
+          "url": "https://github.com/numpy/numpy/pull/2788",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add faster boolean count",
+          "url": "https://github.com/numpy/numpy/pull/3894",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: raise ValueError for nanarg(min|max) for all nan along axis",
+          "url": "https://github.com/numpy/numpy/pull/2903",
+          "state": "closed"
+        },
+        {
+          "title": "Indexing into 1-D arrays is slow (Trac #75)",
+          "url": "https://github.com/numpy/numpy/issues/559",
+          "state": "closed"
+        },
+        {
+          "title": "record arrays - bug (Trac #202)",
+          "url": "https://github.com/numpy/numpy/issues/800",
+          "state": "closed"
+        },
+        {
+          "title": "IndexError: index (%Ld) out of range (0<=index<%Ld) in dimension %d (Trac #1570)",
+          "url": "https://github.com/numpy/numpy/issues/2167",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy str.upper element-wise",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy ligature upper",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy _vec_string upper",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: Some functions in `numpy.strings` cannot be overridden via __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/28732",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Remove partition and split-like functions from numpy.strings",
+          "url": "https://github.com/numpy/numpy/pull/26052",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.char.upper",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT: give np.char functions their own wrappers and docstrings",
+          "url": "https://github.com/numpy/numpy/issues/28559",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.strings.lower",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: MemoryError when using negative width in numpy.strings.xxx or numpy.char.xxx with StringDType arrays",
+          "url": "https://github.com/numpy/numpy/issues/29359",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy upper changes length",
+      "kind": "issues",
+      "total": 29,
+      "complete": true,
+      "matches": [
+        {
+          "title": "PERF: reuse insertion result for equivalent searchsorted queries",
+          "url": "https://github.com/numpy/numpy/pull/32895",
+          "state": "open"
+        },
+        {
+          "title": "ENH: ndarray.__format__ implementation for numeric dtypes",
+          "url": "https://github.com/numpy/numpy/pull/19550",
+          "state": "open"
+        },
+        {
+          "title": "ENH: implement `np.minmax`",
+          "url": "https://github.com/numpy/numpy/pull/32231",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Prepare umath module for the C++",
+          "url": "https://github.com/numpy/numpy/pull/19753",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Replace %-formatting with f-strings in numpy/f2py (UP031)",
+          "url": "https://github.com/numpy/numpy/pull/30854",
+          "state": "closed"
+        },
+        {
+          "title": "fix build",
+          "url": "https://github.com/numpy/numpy/pull/27836",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Transparent ``__array__`` shape-type",
+          "url": "https://github.com/numpy/numpy/pull/26927",
+          "state": "closed"
+        },
+        {
+          "title": "TYP: Make array _ShapeType bound and covariant",
+          "url": "https://github.com/numpy/numpy/pull/26081",
+          "state": "closed"
+        },
+        {
+          "title": "The PCG implementation provided by Numpy has significant, dangerous self-correlation",
+          "url": "https://github.com/numpy/numpy/issues/16313",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: mkl errors and segfaults with numpy 1.26.0 on i9-10900K",
+          "url": "https://github.com/numpy/numpy/issues/24846",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Added `changelog` spin command",
+          "url": "https://github.com/numpy/numpy/pull/24986",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: re-implement SIMD kernels of complex operations",
+          "url": "https://github.com/numpy/numpy/pull/21056",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: allow NumPy created .npy files to be appended in-place",
+          "url": "https://github.com/numpy/numpy/pull/20321",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Change recommendation away from pinning numpy+3",
+          "url": "https://github.com/numpy/numpy/pull/21144",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Add N-D fitting and evaluation methods to the chebyshev.py and polynomial.py library",
+          "url": "https://github.com/numpy/numpy/pull/6071",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Refactor UFunc core to use NEP 43 style dispatching/promotion",
+          "url": "https://github.com/numpy/numpy/pull/19384",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add datetime_strftime",
+          "url": "https://github.com/numpy/numpy/pull/14264",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Validate and disable CPU features in runtime",
+          "url": "https://github.com/numpy/numpy/pull/16395",
+          "state": "closed"
+        },
+        {
+          "title": "numpy crash",
+          "url": "https://github.com/numpy/numpy/issues/15603",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add type stubs from numpy-stubs",
+          "url": "https://github.com/numpy/numpy/pull/16515",
+          "state": "closed"
+        },
+        {
+          "title": "BUG,MAINT: Fix issues with non-reduce broadcasting axes",
+          "url": "https://github.com/numpy/numpy/pull/15162",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Rewrite of array-coercion to support new dtypes",
+          "url": "https://github.com/numpy/numpy/pull/16200",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix numpy.random.dirichlet returns NaN for small 'alpha' parameters.",
+          "url": "https://github.com/numpy/numpy/pull/14924",
+          "state": "closed"
+        },
+        {
+          "title": "WIP, NEP: add dtype design NEP",
+          "url": "https://github.com/numpy/numpy/pull/12630",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: random: Add multivariate_hypergeometric function.",
+          "url": "https://github.com/numpy/numpy/pull/8056",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add 'stone' estimator to np.histogram",
+          "url": "https://github.com/numpy/numpy/pull/8923",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: make matmul into a ufunc",
+          "url": "https://github.com/numpy/numpy/pull/12219",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: port np.core.overrides to C for speed",
+          "url": "https://github.com/numpy/numpy/pull/12317",
+          "state": "closed"
+        },
+        {
+          "title": "Ifft pads incorrectly (Trac #748)",
+          "url": "https://github.com/numpy/numpy/issues/1346",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy unicode uppercase longer",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy char.capitalize",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC: missing references when using -n in sphinx-build",
+          "url": "https://github.com/numpy/numpy/issues/13114",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Fix for building with sphinx 3",
+          "url": "https://github.com/numpy/numpy/pull/16370",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

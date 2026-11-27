@@ -1,0 +1,10 @@
+
+python 3.12.13 torch 2.16.0.dev20261127+cu132 onnxscript 0.7.2 onnx 1.23.2 onnxruntime 1.32.0
+Trace eager 5.0 onnx nan nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice', 'ReduceSum']
+Diagonal eager [1.0, 4.0] onnx [nan, 4.0] nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice']
+Traceback (most recent call last):
+  File "E:\Flagships\bughunt\queue\_uncertain\onnx-export-diagonal-inf\repro.py", line 42, in <module>
+    assert not bad, f"{bad}: an off-diagonal inf turns the exported result into NaN"
+           ^^^^^^^
+AssertionError: ['Trace', 'Diagonal']: an off-diagonal inf turns the exported result into NaN
+

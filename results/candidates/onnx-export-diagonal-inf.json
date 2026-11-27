@@ -1,0 +1,7 @@
+{
+  "id": "onnx-export-diagonal-inf",
+  "library": "torch",
+  "status": "uncertain",
+  "detail": "torch.onnx.export (dynamo) of torch.trace/torch.diagonal returns NaN when an element off the diagonal is +-inf or NaN (identity-mask multiply). Verified on the nightly only; the release env is blocked by the bandwidth rule.",
+  "found_by": "scripts/cases_torch.py export_float:diagonal and export_float:trace (dev)"
+}

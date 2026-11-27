@@ -1,0 +1,167 @@
+CASE {"event": "environment", "python": "3.12.13", "packages": {"attrs": "26.1.0", "cuda-pathfinder": "1.9.0", "cuda-toolkit": "13.2.2", "filelock": "4.2.12", "flatbuffers": "25.12.19", "fsspec": "2026.9.0", "hypothesis": "6.135.0", "Jinja2": "3.1.6", "MarkupSafe": "3.0.2", "ml_dtypes": "0.7.0", "mpmath": "1.3.0", "networkx": "3.7", "numpy": "2.5.5", "nvidia-cublas": "13.4.1.3", "nvidia-cuda-cupti": "13.2.86", "nvidia-cuda-nvrtc": "13.2.86", "nvidia-cuda-runtime": "13.2.86", "nvidia-cudnn-cu13": "9.28.1.4", "nvidia-cufft": "12.2.0.57", "nvidia-curand": "10.4.2.66", "nvidia-cusolver": "12.2.0.11", "nvidia-cusparse": "12.7.10.12", "nvidia-cusparselt-cu13": "0.8.1.post1", "nvidia-nvjitlink": "13.5.37", "nvidia-nvtx": "13.2.86", "onnx": "1.23.2", "onnxruntime": "1.32.0", "onnxscript": "0.7.2", "onnx-ir": "1.1.0", "packaging": "25.0", "protobuf": "6.32.1", "setuptools": "78.1.0", "sortedcontainers": "2.4.0", "sympy": "1.14.0", "torch": "2.16.0.dev20261127+cu132", "typing_extensions": "4.16.0"}}
+CASE {"event": "input", "name": "export_float:masked_fill", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:masked_fill", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:max_dim", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:max_dim", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:max_idx", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:max_idx", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:max_pool_ceil", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:max_pool_ceil", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:max_pool_dil", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:max_pool_dil", "kind": "hypothesis", "failures": [{"site": "functional.py:764", "error": ["RuntimeError", "max_pool1d() Invalid computed output size: 0"], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='max_pool_dil',\n    data=data(...),\n)", "Draw 1: False", "Draw 2: (2, 2)", "Draw 3: array([[0., 0.],\n       [0., 0.]], dtype=float32)"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:maximum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:maximum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:mean", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:mean", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:median", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:median", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_float:minimum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:minimum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:mish", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:mish", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:nan_to_num", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:nan_to_num", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:nanmean", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:nanmean", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:nansum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:nansum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:norm", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:norm", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:norm_1", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:norm_1", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:norm_inf", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:norm_inf", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:normalize", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:normalize", "kind": "hypothesis", "failures": [{"site": "utils.py:795", "error": ["AssertionError", ""], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='normalize',\n    data=data(...),\n)", "Draw 1: True", "Draw 2: (3, 2)", "Draw 3: array([[-0.      , -2.725314],\n       [-0.      ,       inf],\n       [ 1.      ,  0.      ]], dtype=float32)", "non-finite expected values", "eager=array([[-0., -1.],\n       [-0., nan],\n       [ 1.,  0.]], dtype=float32)\nonnxruntime=array([[-0., -1.],\n       [-0., inf],\n       [ 1.,  0.]], dtype=float32)\nonnx.reference=array([[-0., -1.],\n       [-0., nan],\n       [ 1.,  0.]], dtype=float32)"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:one_hot_argmax", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:one_hot_argmax", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pad_circular", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pad_circular", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pad_reflect", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pad_reflect", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pad_replicate", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pad_replicate", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pairwise", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pairwise", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pixel_shuffle", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pixel_shuffle", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:pow", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:pow", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:prelu", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:prelu", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:prod", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:prod", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:reciprocal", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:reciprocal", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:relu6", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:relu6", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:remainder", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:remainder", "kind": "hypothesis", "failures": [{"site": "cases_torch.py:441", "error": ["AssertionError", "remainder: ORT values differ from eager"], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='remainder',\n    data=data(...),\n)", "Draw 1: True", "Draw 2: (3, 3)", "Draw 3: array([[-3.9154756, -0.5      , -3.9154756],\n       [-3.9154756, -3.9154756, -3.9154756],\n       [-3.9154756, -3.9154756, -3.9154756]], dtype=float32)", "Draw 4: array([[-0.       , -1.1150686,        nan],\n       [-1.0526963,  1.5      , -0.5      ],\n       [-2.0121508,  0.5      ,  3.1424596]], dtype=float32)", "non-finite expected values", "eager=array([[        nan, -0.5       ,         nan],\n       [-0.75738657,  0.5845244 , -0.4154756 ],\n       [-1.9033248 ,  0.08452439,  2.3694437 ]], dtype=float32)\nonnxruntime=array([[        nan, -0.5       ,         nan],\n       [-0.75738645,  0.5845244 , -0.4154756 ],\n       [-1.9033248 ,  0.08452439,  2.3694437 ]], dtype=float32)\nonnx.reference=array([[        nan, -0.5       ,         nan],\n       [-0.75738645,  0.5845244 , -0.4154756 ],\n       [-1.9033248 ,  0.08452439,  2.3694437 ]], dtype=float32)"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:renorm", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:renorm", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:rms_norm", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:rms_norm", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:roll", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:roll", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:round", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:round", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:round_dec", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:round_dec", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:rrelu_eval", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:rrelu_eval", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_float:rsqrt", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:rsqrt", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:selu", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:selu", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:sign", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:sign", "kind": "hypothesis", "failures": [{"site": "cases_torch.py:441", "error": ["AssertionError", "sign: ORT values differ from eager"], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='sign',\n    data=data(...),\n)", "Draw 1: True", "Draw 2: (4, 3)", "Draw 3: array([[-0.5      ,        nan, -0.       ],\n       [-0.5      , -2.0581253,  0.       ],\n       [-0.       ,  1.5      ,  0.       ],\n       [-0.       ,  0.99999  ,       -inf]], dtype=float32)", "eager=array([[-1.,  0.,  0.],\n       [-1., -1.,  0.],\n       [ 0.,  1.,  0.],\n       [ 0.,  1., -1.]], dtype=float32)\nonnxruntime=array([[-1., nan,  0.],\n       [-1., -1.,  0.],\n       [ 0.,  1.,  0.],\n       [ 0.,  1., -1.]], dtype=float32)\nonnx.reference=array([[-1., nan,  0.],\n       [-1., -1.,  0.],\n       [ 0.,  1.,  0.],\n       [ 0.,  1., -1.]], dtype=float32)"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:signbit", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:signbit", "kind": "hypothesis", "failures": [{"site": "cases_torch.py:441", "error": ["AssertionError", "signbit: ORT values differ from eager"], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='signbit',\n    data=data(...),\n)", "Draw 1: True", "Draw 2: (4, 3)", "Draw 3: array([[-0.5      ,        nan, -0.       ],\n       [-0.5      , -2.0581253,  0.       ],\n       [-0.       ,  1.5      ,  0.       ],\n       [-0.       ,  0.99999  ,       -inf]], dtype=float32)", "eager=array([[ True, False,  True],\n       [ True,  True, False],\n       [ True, False, False],\n       [ True, False,  True]])\nonnxruntime=array([[ True, False, False],\n       [ True,  True, False],\n       [False, False, False],\n       [False, False,  True]])\nonnx.reference=array([[ True, False, False],\n       [ True,  True, False],\n       [False, False, False],\n       [False, False,  True]])"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:silu", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:silu", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:sinc", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:sinc", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:slice_step", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:slice_step", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:softmax", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:softmax", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:softplus", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:softplus", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:softshrink", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:softshrink", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:softsign", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:softsign", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:sort", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:sort", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_float:std0", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:std0", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:std_mean", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:std_mean", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:tanhshrink", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:tanhshrink", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:threshold", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:threshold", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:topk", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:topk", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:topk_idx", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:topk_idx", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:trace", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:trace", "kind": "hypothesis", "failures": [{"site": "utils.py:795", "error": ["AssertionError", ""], "minimal": ["Falsifying example: export_float_ops_match_eager(\n    name='trace',\n    data=data(...),\n)", "Draw 1: True", "Draw 2: (2, 2)", "Draw 3: array([[-3.6398935,  0.5      ],\n       [      -inf,       -inf]], dtype=float32)", "non-finite expected values", "eager=array(-inf, dtype=float32)\nonnxruntime=array(nan, dtype=float32)\nonnx.reference=array(nan, dtype=float32)"]}], "skipped": null}
+CASE {"event": "input", "name": "export_float:tril", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:tril", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:triu_1", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:triu_1", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:trunc", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:trunc", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:var", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:var", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:where_scalar", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:where_scalar", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_float:xlogy", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_float:xlogy", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:abs", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:abs", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:argmax", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:argmax", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:bitwise_and", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:bitwise_and", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:bitwise_xor", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:bitwise_xor", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:clamp", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:clamp", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:cumsum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:cumsum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:div_floor", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:div_floor", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:div_trunc", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:div_trunc", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:floor_divide", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:floor_divide", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:fmod", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:fmod", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:gcd", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:gcd", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_int:maximum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:maximum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:mean_float", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:mean_float", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:mul", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:mul", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:neg", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:neg", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:pow_int", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:pow_int", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:remainder", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:remainder", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:shift_left", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:shift_left", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_int:shift_right", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:shift_right", "kind": "hypothesis", "failures": [], "skipped": "export unsupported: ConversionError: Failed to convert the exported program to an ONNX model. \u001b[96mThis is step 3/3\u001b[0m of exporting the model to ONNX. Next steps:"}
+CASE {"event": "input", "name": "export_int:sign", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:sign", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:sub", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:sub", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:sum", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:sum", "kind": "hypothesis", "failures": [], "skipped": null}
+CASE {"event": "input", "name": "export_int:true_div", "case": "hypothesis"}
+CASE {"event": "result", "name": "export_int:true_div", "kind": "hypothesis", "failures": [], "skipped": null}

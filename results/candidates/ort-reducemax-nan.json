@@ -1,0 +1,7 @@
+{
+  "id": "ort-reducemax-nan",
+  "library": "onnxruntime",
+  "status": "uncertain",
+  "detail": "ORT CPU ReduceMax/ReduceMin drop NaN unless it is the first element on the reduced axis (order-dependent). onnx.reference and NumPy propagate NaN. Upstream tracker not searchable from here; see queue/_uncertain/ort-reducemax-nan/note.json.",
+  "found_by": "scripts/cases_torch.py export_float:amax (dev), then a hand-built one-node ONNX model"
+}

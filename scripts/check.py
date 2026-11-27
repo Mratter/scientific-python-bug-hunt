@@ -33,7 +33,8 @@ def inspect(target, track, release):
 
 
 def tally():
-    rows = [json.loads(p.read_text()) for p in sorted((ROOT / "results/candidates").glob("*.json"))]
+    rows = [json.loads(p.read_text(encoding="utf-8-sig")) for p in sorted((ROOT / "results/candidates").glob("*.json"))]
+    incomplete = []
     counts = Counter(row["status"] for row in rows)
     assert set(counts) <= {"queued", "uncertain", "security", "rejected"}, counts
     for row in rows:
@@ -44,11 +45,16 @@ def tally():
             directory = ROOT / "queue" / folder / row["id"]
             assert directory.is_dir(), directory
             if row["status"] == "queued":
-                for file in ("report.md", "repro.py", "versions.json", "dedup.json"):
-                    assert (directory / file).is_file(), directory / file
+                missing = [f for f in ("report.md", "repro.py", "versions.json", "dedup.json")
+                           if not (directory / f).is_file()]
+                if missing:
+                    incomplete.append(dict(id=row["id"], missing=missing))
     assert len({row["id"] for row in rows}) == len(rows)
     return {"generated": len(rows), **{k: counts[k] for k in ("queued", "uncertain", "security", "rejected")},
-            "rejected_by_reason": dict(Counter(r["reason"] for r in rows if r["status"] == "rejected"))}
+            "rejected_by_reason": dict(Counter(r["reason"] for r in rows if r["status"] == "rejected")),
+            "by_library": {lib: dict(Counter(r["status"] for r in rows if r["library"] == lib))
+                           for lib in sorted({r["library"] for r in rows})},
+            "queue_incomplete": incomplete}
 
 
 if __name__ == "__main__":

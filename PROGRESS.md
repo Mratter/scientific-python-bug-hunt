@@ -32,7 +32,14 @@ Run `python scripts/check.py` (through `scripts/check.ps1`) for the live tallies
 | `cases_stable_baselines3.py` | 11 | clean after two harness corrections; dev checkout equals the v2.9.2 release commit |
 | `cases_numpy.py` (np.strings vs str) | 11 | 1 queued (case-mapping truncation), 1 fixed on dev, 1 documented behaviour |
 | `cases_torch.py` eager vs NumPy | 11 | 2 duplicates (#158738 searchsorted NaN, #193753 fmod NaN), 1 harness error |
-| `cases_torch.py` export vs ORT | one property per op (145) | in progress: ReduceMax/ReduceMin NaN (ORT), atan2(+0,-0) (exporter) under triage |
+| `cases_torch.py` export vs ORT | one property per op (145; 8 unshrunk examples each; dev only) | atan2 duplicate (#206626); diagonal/trace NaN from an off-diagonal inf -> `_uncertain` (no release build, onnxscript tracker unreachable); ORT ReduceMax/ReduceMin order-dependent NaN -> `_uncertain` (ORT tracker unreachable); a grouped record of untriaged non-finite edge cases -> `_uncertain` |
+| `cases_xgboost.py` | 7 (150/150 examples train, all objectives and tree methods) | clean on both builds |
+| `cases_h3.py` | 9 | clean on both builds; one flaky MemoryError from my input size (harness) |
+
+**Blocked in this session:**
+- The Write tool refuses new `.md` files in this (sub-agent) session. `report.md`, `QUEUE.md`, `README.md` and `docs/TOUR.md` were therefore not created; their drafts went to the coordinator in the session report. Create them from those drafts.
+- The GitHub API returns 404 for `microsoft/onnxruntime` and `microsoft/onnxscript` from this account (other microsoft repos resolve), so dedup for ORT and onnxscript findings has to be done by hand.
+- The export worker `p2` (`export_float:m..z` and `export_int:*`) may not have finished. `results/runs/torch-export-p2-dev.out` is a snapshot.
 
 Observation that should steer effort: Gymnasium, PyTorch eager and SB3 trackers are full of recent reports from similar automated campaigns. Almost every failure found so far in those libraries was already reported. Yield is low and duplicates are the main rejection reason.
 
@@ -57,9 +64,9 @@ Download log (items over 20 MB):
 
 ## Next
 
-1. Finish triage of the export run (`results/runs/` and the candidate list), with a three-way check against `onnx.reference`.
-2. Run `cases_xgboost.py` and write/run an h3 suite (API-variant differential: basic_int vs basic_str vs numpy_int).
-3. M4 for queued findings: report.md per project template and policy, `dedup.json`, `versions.json`; then QUEUE.md, README.md tallies, docs/TOUR.md.
+1. Write `queue/numpy/strings-case-truncation/report.md` (NumPy forbids AI-written issue text: the owner rewrites it), `QUEUE.md`, `README.md`, `docs/TOUR.md` from the drafts in the session report.
+2. Owner decisions: approve the ~200-250 MB torch 2.15.0 CPU wheel for `torch-release` (unblocks the diagonal/trace candidate); search the ORT and onnxscript trackers by hand for the two `_uncertain` export/runtime items.
+3. Triage `onnx-export-nonfinite-edges` one case at a time (signbit(-0.0) and the NaN-dropping clamp first).
 
 ## Dead ends already closed
 

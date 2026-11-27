@@ -1,0 +1,606 @@
+{
+  "at": "2026-11-27T21:26:45.551217+00:00",
+  "searches": [
+    {
+      "query": "repo:pytorch/pytorch onnx trace inf nan",
+      "kind": "issues",
+      "total": 20,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[ONNX] `log_ndtr` exports to an assembled graph that returns `-inf` and then `nan` in the lower tail",
+          "url": "https://github.com/pytorch/pytorch/issues/206459",
+          "state": "open"
+        },
+        {
+          "title": "[nn] Fix NaN gradients in MHA for fully-masked rows when `needs_weights=True`",
+          "url": "https://github.com/pytorch/pytorch/pull/196170",
+          "state": "open"
+        },
+        {
+          "title": "Inductor codegen errors on layer_norm(log2(zeros)) because -inf causes NaN in symbolic bounds",
+          "url": "https://github.com/pytorch/pytorch/issues/190417",
+          "state": "open"
+        },
+        {
+          "title": "Add the torch.float8_e5m3fnu (NVIDIA UE5M3) shell dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/201269",
+          "state": "closed"
+        },
+        {
+          "title": "Release 2.15 validations checklist and cherry-picks",
+          "url": "https://github.com/pytorch/pytorch/issues/201644",
+          "state": "closed"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "MPS backend produces corrupted output in SDXL image generation on macOS 27 beta; CPU output is correct (primitive ops match CPU)",
+          "url": "https://github.com/pytorch/pytorch/issues/187280",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[1/N][Optune][Fix] optune-strategy_02 : replace str-concatenation in loops by  \"\".join() ",
+          "url": "https://github.com/pytorch/pytorch/pull/166782",
+          "state": "closed"
+        },
+        {
+          "title": "Inductor error: NotImplementedError: Cannot access storage of SparseTensorImpl",
+          "url": "https://github.com/pytorch/pytorch/issues/170761",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor]Inconsistent suggest_memory_format results when convert_to_reinterpret_view introduces 0-stride",
+          "url": "https://github.com/pytorch/pytorch/issues/174869",
+          "state": "closed"
+        },
+        {
+          "title": "Errors with torch.compile after upgrading to 2.4.0",
+          "url": "https://github.com/pytorch/pytorch/issues/133571",
+          "state": "closed"
+        },
+        {
+          "title": "possible output mismatch with torch.compile",
+          "url": "https://github.com/pytorch/pytorch/issues/149496",
+          "state": "closed"
+        },
+        {
+          "title": "dynamo creates unnecessary buffers",
+          "url": "https://github.com/pytorch/pytorch/issues/124653",
+          "state": "closed"
+        },
+        {
+          "title": "Inductor generates sync copy_() on .to(device, non_blocking=False)",
+          "url": "https://github.com/pytorch/pytorch/issues/136260",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo-must-fix] Insert FUNCTION_MATCH guard for globals as well",
+          "url": "https://github.com/pytorch/pytorch/pull/119847",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds _safe_softmax_last_dim for multiheadattention ",
+          "url": "https://github.com/pytorch/pytorch/pull/63730",
+          "state": "closed"
+        },
+        {
+          "title": "clamp with max and min as tensors",
+          "url": "https://github.com/pytorch/pytorch/pull/32587",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Add torch.nan_to_num and torch.maximum/minimum symbolic",
+          "url": "https://github.com/pytorch/pytorch/pull/72090",
+          "state": "closed"
+        },
+        {
+          "title": "More BFloat16 CUDA ops",
+          "url": "https://github.com/pytorch/pytorch/pull/57801",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch onnx diagonal nan",
+      "kind": "issues",
+      "total": 17,
+      "complete": true,
+      "matches": [
+        {
+          "title": "torch.det results in nans for torch.func.hessian",
+          "url": "https://github.com/pytorch/pytorch/issues/149694",
+          "state": "open"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "Something wrong with the torch.triu function on mps device",
+          "url": "https://github.com/pytorch/pytorch/issues/144532",
+          "state": "closed"
+        },
+        {
+          "title": "MultiheadAttention returns NaNs when need_weights=False for long sequences with a mask that ignores old tokens",
+          "url": "https://github.com/pytorch/pytorch/issues/127055",
+          "state": "closed"
+        },
+        {
+          "title": "Pytorch -  cpu only & caffe2 build failing",
+          "url": "https://github.com/pytorch/pytorch/issues/105655",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "Dynamo ONNX export fails ",
+          "url": "https://github.com/pytorch/pytorch/issues/115509",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.linalg.householder_product` faster backward",
+          "url": "https://github.com/pytorch/pytorch/pull/63880",
+          "state": "closed"
+        },
+        {
+          "title": "Implement forward AD for linalg.svd and improve svd_backward",
+          "url": "https://github.com/pytorch/pytorch/pull/70253",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Add torch.nan_to_num and torch.maximum/minimum symbolic",
+          "url": "https://github.com/pytorch/pytorch/pull/72090",
+          "state": "closed"
+        },
+        {
+          "title": "A WIP patch for discussions of next steps",
+          "url": "https://github.com/pytorch/pytorch/pull/61374",
+          "state": "closed"
+        },
+        {
+          "title": "Can't convert model with torch.triu to ONNX",
+          "url": "https://github.com/pytorch/pytorch/issues/32968",
+          "state": "closed"
+        },
+        {
+          "title": "Rewrite svd and linalg.svd as structured kernels",
+          "url": "https://github.com/pytorch/pytorch/pull/69827",
+          "state": "closed"
+        },
+        {
+          "title": "Add linalg.lu_factor",
+          "url": "https://github.com/pytorch/pytorch/pull/66933",
+          "state": "closed"
+        },
+        {
+          "title": "Added forward derivatives for neg, diag, inverse, linalg_eig",
+          "url": "https://github.com/pytorch/pytorch/pull/67837",
+          "state": "closed"
+        },
+        {
+          "title": "Add linalg.solve_triangular",
+          "url": "https://github.com/pytorch/pytorch/pull/63568",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch onnx export diagonal inf",
+      "kind": "issues",
+      "total": 6,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Cannot view a tensor with shape torch.Size([2, 1, 8, 32]) and strides (32, 512, 64, 1) as a tensor with shape (2, 256)! for transfomer MHA with permute, view",
+          "url": "https://github.com/pytorch/pytorch/issues/141107",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot Export Dynamic Shape Decoder to Onnx",
+          "url": "https://github.com/pytorch/pytorch/issues/153955",
+          "state": "closed"
+        },
+        {
+          "title": "UnsupportedOperatorError: Exporting the operator 'aten::scaled_dot_product_attention' to ONNX opset version 14 is not supported.",
+          "url": "https://github.com/pytorch/pytorch/issues/97262",
+          "state": "closed"
+        },
+        {
+          "title": "Dynamo ONNX export fails ",
+          "url": "https://github.com/pytorch/pytorch/issues/115509",
+          "state": "closed"
+        },
+        {
+          "title": "Issue on OS X Monterey Building PyTorch with Support for Apple Metal",
+          "url": "https://github.com/pytorch/pytorch/issues/77867",
+          "state": "closed"
+        },
+        {
+          "title": "Can't convert model with torch.triu to ONNX",
+          "url": "https://github.com/pytorch/pytorch/issues/32968",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch EyeLike trace",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:pytorch/pytorch onnx trace nan",
+      "kind": "issues",
+      "total": 68,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[ONNX] `log_ndtr` exports to an assembled graph that returns `-inf` and then `nan` in the lower tail",
+          "url": "https://github.com/pytorch/pytorch/issues/206459",
+          "state": "open"
+        },
+        {
+          "title": "[nn] Fix NaN gradients in MHA for fully-masked rows when `needs_weights=True`",
+          "url": "https://github.com/pytorch/pytorch/pull/196170",
+          "state": "open"
+        },
+        {
+          "title": "fp16 parity issue with traced code on GPU",
+          "url": "https://github.com/pytorch/pytorch/issues/109753",
+          "state": "open"
+        },
+        {
+          "title": "Inductor codegen errors on layer_norm(log2(zeros)) because -inf causes NaN in symbolic bounds",
+          "url": "https://github.com/pytorch/pytorch/issues/190417",
+          "state": "open"
+        },
+        {
+          "title": "[proposal] \"Name\" string attribute for modules, parameters, buffers, tensors for more pleasant debugging (including distributed FSDP2 logging)",
+          "url": "https://github.com/pytorch/pytorch/issues/104247",
+          "state": "open"
+        },
+        {
+          "title": "CUDA error: an illegal memory access was encountered when use TORCH_NCCL_NAN_CHECK.",
+          "url": "https://github.com/pytorch/pytorch/issues/131755",
+          "state": "open"
+        },
+        {
+          "title": "Add the torch.float8_e5m3fnu (NVIDIA UE5M3) shell dtype",
+          "url": "https://github.com/pytorch/pytorch/pull/201269",
+          "state": "closed"
+        },
+        {
+          "title": "[export] Save and load flat_apply calls, such as indexing inside vmap",
+          "url": "https://github.com/pytorch/pytorch/pull/202785",
+          "state": "open"
+        },
+        {
+          "title": "bf16 matmul and linear weight gradients can silently omit the last rows on CUDA (cuBLAS)",
+          "url": "https://github.com/pytorch/pytorch/issues/203481",
+          "state": "closed"
+        },
+        {
+          "title": "NCCL hangs cause timeout",
+          "url": "https://github.com/pytorch/pytorch/issues/140563",
+          "state": "open"
+        },
+        {
+          "title": "Release 2.15 validations checklist and cherry-picks",
+          "url": "https://github.com/pytorch/pytorch/issues/201644",
+          "state": "closed"
+        },
+        {
+          "title": "Trace model with floor, Inconsistent performance",
+          "url": "https://github.com/pytorch/pytorch/issues/40696",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot build documentation (`RecursionError`)",
+          "url": "https://github.com/pytorch/pytorch/issues/178988",
+          "state": "open"
+        },
+        {
+          "title": "Mac build from source error ",
+          "url": "https://github.com/pytorch/pytorch/issues/34451",
+          "state": "open"
+        },
+        {
+          "title": "grid_sample: support mode='bicubic' with 5-D input, including its double backward",
+          "url": "https://github.com/pytorch/pytorch/pull/194787",
+          "state": "closed"
+        },
+        {
+          "title": "[no-ci][not-for-land][llm-selector] Add the offline scoring harness for LLM test selection",
+          "url": "https://github.com/pytorch/pytorch/pull/203150",
+          "state": "closed"
+        },
+        {
+          "title": "MPS backend produces corrupted output in SDXL image generation on macOS 27 beta; CPU output is correct (primitive ops match CPU)",
+          "url": "https://github.com/pytorch/pytorch/issues/187280",
+          "state": "closed"
+        },
+        {
+          "title": "Refactor CompositeExplicitAutograd for aten.native_group_norm",
+          "url": "https://github.com/pytorch/pytorch/pull/183001",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo] mimic tp_richcompare handling",
+          "url": "https://github.com/pytorch/pytorch/pull/182759",
+          "state": "closed"
+        },
+        {
+          "title": "[MPS] Correctness issues in `count_nonzero`, `mean`, `nansum`, `sum`, and `trace`",
+          "url": "https://github.com/pytorch/pytorch/issues/178497",
+          "state": "closed"
+        },
+        {
+          "title": "General MPS op coverage tracking issue",
+          "url": "https://github.com/pytorch/pytorch/issues/77764",
+          "state": "open"
+        },
+        {
+          "title": "[PyTorch] Register fast FakeTensor path for aten.where.self to preserve symbolic shapes",
+          "url": "https://github.com/pytorch/pytorch/pull/174996",
+          "state": "closed"
+        },
+        {
+          "title": "[Lint] Add TEST_LINTER linter for testcase linter checks",
+          "url": "https://github.com/pytorch/pytorch/pull/190173",
+          "state": "closed"
+        },
+        {
+          "title": "[no-ci][llm-selector] Shadow and optionally enforce the LLM selection in run_test.py",
+          "url": "https://github.com/pytorch/pytorch/pull/203151",
+          "state": "closed"
+        },
+        {
+          "title": "Division by zero in ONNX export with `dynamo=True` leading to NaN outputs",
+          "url": "https://github.com/pytorch/pytorch/issues/150623",
+          "state": "closed"
+        },
+        {
+          "title": "F.scaled_dot_product_attention calculation output is nan when in dynamic dim under torch.compile mode",
+          "url": "https://github.com/pytorch/pytorch/issues/148545",
+          "state": "closed"
+        },
+        {
+          "title": "`torch.compile` silent bug in GGUF dequant, possibly because of `view(dtype)`",
+          "url": "https://github.com/pytorch/pytorch/issues/172747",
+          "state": "closed"
+        },
+        {
+          "title": "[1/N][Optune][Fix] optune-strategy_02 : replace str-concatenation in loops by  \"\".join() ",
+          "url": "https://github.com/pytorch/pytorch/pull/166782",
+          "state": "closed"
+        },
+        {
+          "title": "Inductor error: NotImplementedError: Cannot access storage of SparseTensorImpl",
+          "url": "https://github.com/pytorch/pytorch/issues/170761",
+          "state": "closed"
+        },
+        {
+          "title": "[Inductor]Inconsistent suggest_memory_format results when convert_to_reinterpret_view introduces 0-stride",
+          "url": "https://github.com/pytorch/pytorch/issues/174869",
+          "state": "closed"
+        },
+        {
+          "title": "Compiling chroma in comfyui causes image output to be static on SM_75 but not ampere.",
+          "url": "https://github.com/pytorch/pytorch/issues/161861",
+          "state": "closed"
+        },
+        {
+          "title": "Errors with torch.compile after upgrading to 2.4.0",
+          "url": "https://github.com/pytorch/pytorch/issues/133571",
+          "state": "closed"
+        },
+        {
+          "title": "Problem installing from source on CentOS 6.5",
+          "url": "https://github.com/pytorch/pytorch/issues/28444",
+          "state": "closed"
+        },
+        {
+          "title": "possible output mismatch with torch.compile",
+          "url": "https://github.com/pytorch/pytorch/issues/149496",
+          "state": "closed"
+        },
+        {
+          "title": "Load model from jit script format. Repeating inference several times can lead to errors.",
+          "url": "https://github.com/pytorch/pytorch/issues/114035",
+          "state": "closed"
+        },
+        {
+          "title": "Assertion failed: (0 <= mpsAxis && mpsAxis < 4 && \"Runtime canonicalization must simplify reduction axes to minor 4 dimensions.\"), function getKernelAxes, file GPUReductionOps.mm, line 31.",
+          "url": "https://github.com/pytorch/pytorch/issues/129960",
+          "state": "closed"
+        },
+        {
+          "title": "dynamo creates unnecessary buffers",
+          "url": "https://github.com/pytorch/pytorch/issues/124653",
+          "state": "closed"
+        },
+        {
+          "title": "Inductor generates sync copy_() on .to(device, non_blocking=False)",
+          "url": "https://github.com/pytorch/pytorch/issues/136260",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] FX exporter 'test_pytorch_onnx_onnxruntime.py' tracker",
+          "url": "https://github.com/pytorch/pytorch/issues/96538",
+          "state": "closed"
+        },
+        {
+          "title": "[dynamo-must-fix] Insert FUNCTION_MATCH guard for globals as well",
+          "url": "https://github.com/pytorch/pytorch/pull/119847",
+          "state": "closed"
+        },
+        {
+          "title": " gfx906 ROCM print black images all ai torch: 2.0.1+rocm5.4.2/rocm5.5 only works with torch=1.13.0+rocm5.2",
+          "url": "https://github.com/pytorch/pytorch/issues/103973",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds _safe_softmax_last_dim for multiheadattention ",
+          "url": "https://github.com/pytorch/pytorch/pull/63730",
+          "state": "closed"
+        },
+        {
+          "title": "USE_SYSTEM_XNNPACK: relocation R_X86_64_PC32 against symbol `cpuinfo_isa' can not be used when making a shared object; recompile with -fPIC",
+          "url": "https://github.com/pytorch/pytorch/issues/60332",
+          "state": "closed"
+        },
+        {
+          "title": " fatal error LNK1248 for torch_cpu.lib ",
+          "url": "https://github.com/pytorch/pytorch/issues/31852",
+          "state": "closed"
+        },
+        {
+          "title": "ONNX export is incorrect on Apple Silicon M1 MPS",
+          "url": "https://github.com/pytorch/pytorch/issues/83230",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Update ONNX documentation to include unsupported operators",
+          "url": "https://github.com/pytorch/pytorch/pull/84496",
+          "state": "closed"
+        },
+        {
+          "title": "clamp with max and min as tensors",
+          "url": "https://github.com/pytorch/pytorch/pull/32587",
+          "state": "closed"
+        },
+        {
+          "title": "Re-enable vulkan test",
+          "url": "https://github.com/pytorch/pytorch/pull/81308",
+          "state": "closed"
+        },
+        {
+          "title": "[special] Add special.gammaincinv and special.gammainccinv",
+          "url": "https://github.com/pytorch/pytorch/pull/73307",
+          "state": "closed"
+        },
+        {
+          "title": "dbr quant: add torchscript pass to remove redundant aliases",
+          "url": "https://github.com/pytorch/pytorch/pull/71230",
+          "state": "closed"
+        },
+        {
+          "title": "Opinfo: embedding, add shape analysis",
+          "url": "https://github.com/pytorch/pytorch/pull/63959",
+          "state": "closed"
+        },
+        {
+          "title": "[ONNX] Add torch.nan_to_num and torch.maximum/minimum symbolic",
+          "url": "https://github.com/pytorch/pytorch/pull/72090",
+          "state": "closed"
+        },
+        {
+          "title": "add BFloat16 operators on CPU: trace, histc, atan2",
+          "url": "https://github.com/pytorch/pytorch/pull/67759",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] add `is_freezable_module` check",
+          "url": "https://github.com/pytorch/pytorch/pull/62203",
+          "state": "closed"
+        },
+        {
+          "title": "[fix] fix scalar behavior for `torch.where`",
+          "url": "https://github.com/pytorch/pytorch/pull/62084",
+          "state": "closed"
+        },
+        {
+          "title": "Can't convert Upsample to onnx",
+          "url": "https://github.com/pytorch/pytorch/issues/18113",
+          "state": "closed"
+        },
+        {
+          "title": "Add linalg.lu_factor",
+          "url": "https://github.com/pytorch/pytorch/pull/66933",
+          "state": "closed"
+        },
+        {
+          "title": "Clean up test autograd",
+          "url": "https://github.com/pytorch/pytorch/pull/67413",
+          "state": "closed"
+        },
+        {
+          "title": "[FSDP] CPU offload, params only",
+          "url": "https://github.com/pytorch/pytorch/pull/66959",
+          "state": "closed"
+        },
+        {
+          "title": "Codegen + Structured Kernels Lab Exercise",
+          "url": "https://github.com/pytorch/pytorch/pull/62665",
+          "state": "closed"
+        },
+        {
+          "title": "Implementation of Wishart distribution",
+          "url": "https://github.com/pytorch/pytorch/pull/68588",
+          "state": "closed"
+        },
+        {
+          "title": "More BFloat16 CUDA ops",
+          "url": "https://github.com/pytorch/pytorch/pull/57801",
+          "state": "closed"
+        },
+        {
+          "title": "Port addmm to structured",
+          "url": "https://github.com/pytorch/pytorch/pull/56387",
+          "state": "closed"
+        },
+        {
+          "title": "Implementation of mixture distributions",
+          "url": "https://github.com/pytorch/pytorch/pull/22742",
+          "state": "closed"
+        },
+        {
+          "title": "Unstable softmax trace when exporting to onnx",
+          "url": "https://github.com/pytorch/pytorch/issues/34585",
+          "state": "closed"
+        },
+        {
+          "title": "Cannot convert model to onnx",
+          "url": "https://github.com/pytorch/pytorch/issues/36069",
+          "state": "closed"
+        },
+        {
+          "title": "Caffe2 build on windows 10 fails with \"ninja: build stopped: subcommand failed.\"",
+          "url": "https://github.com/pytorch/pytorch/issues/20681",
+          "state": "closed"
+        },
+        {
+          "title": "Failed to run 'bash ../tools/build_pytorch_libs.sh --use-cuda --use-nnpack --use-mkldnn --use-qnnpack caffe2'",
+          "url": "https://github.com/pytorch/pytorch/issues/14179",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:pytorch/pytorch aten_trace",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

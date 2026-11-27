@@ -1,0 +1,7 @@
+{
+  "id": "onnx-export-nonfinite-edges",
+  "library": "torch",
+  "status": "uncertain",
+  "detail": "Untriaged export mismatches at non-finite or signed-zero inputs, nightly only. In each case ORT and onnx.reference agree with each other and differ from eager (exporter side) unless noted: floor_divide/div floor (-0.5 // inf: eager -1, export -0); heaviside(nan, 0.5) (eager 0, export 1); interpolate linear and logcumsumexp on -inf rows (eager -inf, export nan); logit(sigmoid(nan), eps) (eager nan, export 6.9: the clamp drops NaN); sign(nan) (eager 0, export nan: eager is the odd one out); signbit(-0.0) (eager True, export False); normalize on an inf row (ORT inf, onnx.reference and eager nan: runtime side); remainder last-ulp differences (likely noise from a - floor(a/b)*b). Needs per-case documentation review and dedup before any can be queued.",
+  "found_by": "scripts/cases_torch.py export_float:* (dev), raw output in results/runs/torch-export-p1-dev.out and -p2-dev.out"
+}

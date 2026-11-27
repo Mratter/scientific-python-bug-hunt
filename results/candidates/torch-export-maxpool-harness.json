@@ -1,0 +1,7 @@
+{
+  "id": "torch-export-maxpool-harness",
+  "library": "torch",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "max_pool1d with dilation raised in eager on a 2-wide input (output size 0); the property did not skip inputs eager rejects. Fixed."
+}

@@ -1,18 +1,51 @@
 {
-  "checked_at": "2026-11-27T19:55:44.775519+00:00",
+  "checked_at": "2026-11-27T21:35:06.801121+00:00",
   "release_snapshot": "2026-11-27T19:08:12.229216+00:00",
-  "environments_passed": 17,
+  "environments_passed": 19,
   "environments_expected": 20,
   "candidates": {
-    "generated": 3,
-    "queued": 0,
-    "uncertain": 0,
+    "generated": 21,
+    "queued": 1,
+    "uncertain": 3,
     "security": 0,
-    "rejected": 3,
+    "rejected": 17,
     "rejected_by_reason": {
-      "upstream duplicate": 2,
-      "harness error": 1
-    }
+      "upstream duplicate": 8,
+      "harness error": 6,
+      "fixed on dev": 1,
+      "documented behaviour": 1,
+      "invalid input": 1
+    },
+    "by_library": {
+      "gymnasium": {
+        "rejected": 7
+      },
+      "h3": {
+        "rejected": 1
+      },
+      "numpy": {
+        "rejected": 2,
+        "queued": 1
+      },
+      "onnxruntime": {
+        "uncertain": 1
+      },
+      "stable-baselines3": {
+        "rejected": 2
+      },
+      "torch": {
+        "rejected": 5,
+        "uncertain": 2
+      }
+    },
+    "queue_incomplete": [
+      {
+        "id": "strings-case-truncation",
+        "missing": [
+          "report.md"
+        ]
+      }
+    ]
   },
   "environments": {
     "torch-release": {
@@ -31,11 +64,13 @@
       "packages": {
         "Jinja2": "3.1.6",
         "MarkupSafe": "3.0.2",
+        "attrs": "26.1.0",
         "cuda-pathfinder": "1.9.0",
         "cuda-toolkit": "13.2.2",
         "filelock": "4.2.12",
         "flatbuffers": "25.12.19",
         "fsspec": "2026.9.0",
+        "hypothesis": "6.135.0",
         "ml_dtypes": "0.7.0",
         "mpmath": "1.3.0",
         "networkx": "3.7",
@@ -59,6 +94,7 @@
         "packaging": "25.0",
         "protobuf": "6.32.1",
         "setuptools": "78.1.0",
+        "sortedcontainers": "2.4.0",
         "sympy": "1.14.0",
         "torch": "2.16.0.dev20261127+cu132",
         "typing_extensions": "4.16.0"
@@ -106,10 +142,13 @@
       "record_sha256": "66b230a77d04d9bcf80917bf39bacff478e05c77a899fa8bb90036e08e825ce5",
       "packages": {
         "flatbuffers": "25.12.19",
+        "ml_dtypes": "0.7.0",
         "numpy": "2.5.5",
+        "onnx": "1.23.2",
         "onnxruntime": "1.32.0",
         "packaging": "26.4",
-        "protobuf": "7.36.2"
+        "protobuf": "7.36.2",
+        "typing_extensions": "4.16.0"
       },
       "providers": [
         "AzureExecutionProvider",
@@ -118,11 +157,31 @@
       "status": "passed"
     },
     "onnxruntime-dev": {
-      "status": "probe failed",
-      "exit_code": 1,
-      "reason": [
-        "ModuleNotFoundError: No module named 'onnxruntime'"
-      ]
+      "python": "3.12.13",
+      "runtime_version": "1.33.0.dev20261116006",
+      "distribution": "onnxruntime",
+      "version": "1.33.0.dev20261116006",
+      "record_sha256": "a4bc53d27265941180fa14aa352ba91948c4c371c65b57747f515b0baa61d482",
+      "packages": {
+        "coloredlogs": "15.0.1",
+        "flatbuffers": "25.12.19",
+        "humanfriendly": "10.0",
+        "ml_dtypes": "0.7.0",
+        "mpmath": "1.3.0",
+        "numpy": "2.5.5",
+        "onnx": "1.23.2",
+        "onnxruntime": "1.33.0.dev20261116006",
+        "packaging": "26.4",
+        "protobuf": "7.36.2",
+        "pyreadline3": "3.5.6",
+        "sympy": "1.14.0",
+        "typing_extensions": "4.16.0"
+      },
+      "providers": [
+        "AzureExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "status": "passed"
     },
     "gymnasium-release": {
       "python": "3.12.13",
@@ -132,9 +191,12 @@
       "record_sha256": "c5f618a651ec7952ced8267dc1e74162284996242871453c712cf84878ade51f",
       "packages": {
         "Farama-Notifications": "0.0.6",
+        "attrs": "26.1.0",
         "cloudpickle": "3.1.3",
         "gymnasium": "1.4.0",
+        "hypothesis": "6.135.0",
         "numpy": "2.5.5",
+        "sortedcontainers": "2.4.0",
         "typing_extensions": "4.16.0"
       },
       "status": "passed"
@@ -148,14 +210,17 @@
       "packages": {
         "Farama-Notifications": "0.0.6",
         "Pygments": "2.21.0",
+        "attrs": "26.1.0",
         "cloudpickle": "3.1.3",
         "colorama": "0.4.6",
         "gymnasium": "1.4.0",
+        "hypothesis": "6.135.0",
         "iniconfig": "2.3.1",
         "numpy": "2.5.5",
         "packaging": "26.4",
         "pluggy": "1.7.0",
         "pytest": "9.2.0",
+        "sortedcontainers": "2.4.0",
         "typing_extensions": "4.16.0"
       },
       "checkout": "Gymnasium",
@@ -172,14 +237,17 @@
         "Farama-Notifications": "0.0.6",
         "Jinja2": "3.1.6",
         "MarkupSafe": "3.0.3",
+        "attrs": "26.1.0",
         "cloudpickle": "3.1.3",
         "filelock": "4.2.4",
         "fsspec": "2026.9.0",
         "gymnasium": "1.4.0",
+        "hypothesis": "6.135.0",
         "mpmath": "1.3.0",
         "networkx": "3.7",
         "numpy": "2.5.4",
         "setuptools": "78.1.0",
+        "sortedcontainers": "2.4.0",
         "stable_baselines3": "2.9.2",
         "sympy": "1.14.0",
         "torch": "2.15.0+cpu",
@@ -197,14 +265,17 @@
         "Farama-Notifications": "0.0.6",
         "Jinja2": "3.1.6",
         "MarkupSafe": "3.0.3",
+        "attrs": "26.1.0",
         "cloudpickle": "3.1.3",
         "filelock": "4.2.4",
         "fsspec": "2026.9.0",
         "gymnasium": "1.4.0",
+        "hypothesis": "6.135.0",
         "mpmath": "1.3.0",
         "networkx": "3.7",
         "numpy": "2.5.4",
         "setuptools": "78.1.0",
+        "sortedcontainers": "2.4.0",
         "stable_baselines3": "2.9.2",
         "sympy": "1.14.0",
         "torch": "2.15.0+cpu",
@@ -221,8 +292,11 @@
       "version": "3.4.1",
       "record_sha256": "653935f0f69200df930dfe2b0f4dc72b8490dd6d19f9295362dc76985c8f38bf",
       "packages": {
+        "attrs": "26.1.0",
+        "hypothesis": "6.135.0",
         "numpy": "2.5.5",
         "scipy": "1.18.1",
+        "sortedcontainers": "2.4.0",
         "xgboost": "3.4.1"
       },
       "status": "passed"
@@ -234,8 +308,11 @@
       "version": "3.5.0.dev0",
       "record_sha256": "2133424b00466acb8dd50ac5b0429dd6047914faef5f8529b61b06d8a381d42e",
       "packages": {
+        "attrs": "26.1.0",
+        "hypothesis": "6.135.0",
         "numpy": "2.5.5",
         "scipy": "1.18.1",
+        "sortedcontainers": "2.4.0",
         "xgboost": "3.5.0.dev0"
       },
       "source": {
@@ -251,7 +328,10 @@
       "version": "2.5.5",
       "record_sha256": "edb87d1347d13a87543b51c8db8a628f5861d0102c79882bc4216955391164d1",
       "packages": {
-        "numpy": "2.5.5"
+        "attrs": "26.1.0",
+        "hypothesis": "6.135.0",
+        "numpy": "2.5.5",
+        "sortedcontainers": "2.4.0"
       },
       "git_revision": "afcbc6d21a88a7b59c5bfe115198e24ed51b3dae",
       "status": "passed"
@@ -263,7 +343,10 @@
       "version": "2.6.0.dev0",
       "record_sha256": "5d980dcfb78ddf9ef3bae17424fe663b2796677c9caba7e66e23fbaf57ce78f5",
       "packages": {
-        "numpy": "2.6.0.dev0"
+        "attrs": "26.1.0",
+        "hypothesis": "6.135.0",
+        "numpy": "2.6.0.dev0",
+        "sortedcontainers": "2.4.0"
       },
       "git_revision": "dbc9d8fb64dfd288cb59c7cdb225d5c693130759",
       "status": "passed"
@@ -275,7 +358,11 @@
       "version": "4.5.1",
       "record_sha256": "2a228d63cad7a1f342510a38a100416030f3b365c1cca0aa153f23493626b23a",
       "packages": {
-        "h3": "4.5.1"
+        "attrs": "26.1.0",
+        "h3": "4.5.1",
+        "hypothesis": "6.135.0",
+        "numpy": "2.5.5",
+        "sortedcontainers": "2.4.0"
       },
       "versions": {
         "c": "4.5.0",
@@ -284,11 +371,25 @@
       "status": "passed"
     },
     "h3-dev": {
-      "status": "probe failed",
-      "exit_code": 1,
-      "reason": [
-        "SyntaxError: invalid syntax"
-      ]
+      "python": "3.12.13",
+      "runtime_version": "4.5.1",
+      "distribution": "h3",
+      "version": "4.5.1",
+      "record_sha256": "5cb6c3d30a8196c14326ebbbd21bd4fadd11869322ac4fcec842dca7e51a120e",
+      "packages": {
+        "attrs": "26.1.0",
+        "h3": "4.5.1",
+        "hypothesis": "6.135.0",
+        "numpy": "2.5.5",
+        "sortedcontainers": "2.4.0"
+      },
+      "checkout": "h3-py",
+      "checkout_head": "004fb3b5c047589540b8bde8d72c862921283373",
+      "versions": {
+        "c": "4.5.0",
+        "python": "4.5.1"
+      },
+      "status": "passed"
     },
     "scipy-release": {
       "python": "3.12.13",

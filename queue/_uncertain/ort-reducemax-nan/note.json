@@ -1,0 +1,9 @@
+{
+  "id": "ort-reducemax-nan",
+  "missing": [
+    "Upstream search: the GitHub API returns 404 for microsoft/onnxruntime (and microsoft/onnxscript) from this account, so the ORT tracker could not be searched. A global search found a fork commit 'fix: reduction function for NAN values' (vinay-852/onnxruntime), which suggests upstream may already know.",
+    "Specification: the ONNX ReduceMax/ReduceMin text does not state NaN semantics explicitly; it says behaviour is 'similar to numpy', and onnx.reference uses np.maximum.reduce (NaN propagates)."
+  ],
+  "verified": "repro.py fails the same way on onnxruntime 1.32.0 and 1.33.0.dev20261116006 (versions.json): ReduceMax/ReduceMin over [0, nan] return 0 while [nan, 0] return nan, so the result depends on element order.",
+  "next": "Search the ORT tracker by hand in a browser for 'ReduceMax NaN'. If nothing is found, it can be queued; the order dependence is the strongest argument."
+}

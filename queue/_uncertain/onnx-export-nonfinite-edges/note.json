@@ -1,0 +1,6 @@
+{
+  "id": "onnx-export-nonfinite-edges",
+  "missing": ["per-case triage against PyTorch and ONNX documentation", "upstream dedup (onnxscript tracker unreachable, 404)", "release build (torch-release blocked by the bandwidth rule)"],
+  "evidence": "results/runs/torch-export-p1-dev.out and torch-export-p2-dev.out (CASE lines with eager, onnxruntime and onnx.reference outputs)",
+  "most_promising": "signbit(-0.0) exported as x < 0 (eager True, export False) and the clamp in logit dropping NaN; both look like exporter decompositions that ignore IEEE special values, like the atan2 duplicate #206626."
+}
