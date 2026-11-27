@@ -1,0 +1,1 @@
+Duplicate. Already reported upstream as microsoft/onnxruntime issue 34001 (CPU ReduceMax, ReduceMin, ArgMax and ArgMin ignore NaN unless it is the first element), with a fix proposed in pull request 34016. Found by web search on 2026-11-27 because the tracker cannot be searched from this PC.
