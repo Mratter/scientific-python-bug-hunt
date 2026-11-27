@@ -1,0 +1,131 @@
+{
+  "target": "stable-baselines3",
+  "track": "dev",
+  "suite": "stable-baselines3",
+  "only": null,
+  "at": "2026-11-27T20:23:10.265324+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "Farama-Notifications": "0.0.6",
+      "filelock": "4.2.4",
+      "fsspec": "2026.9.0",
+      "gymnasium": "1.4.0",
+      "hypothesis": "6.135.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.5.4",
+      "setuptools": "78.1.0",
+      "sortedcontainers": "2.4.0",
+      "stable_baselines3": "2.9.2",
+      "sympy": "1.14.0",
+      "torch": "2.15.0+cpu",
+      "typing_extensions": "4.16.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "gae_matches_direct_sum",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "rollout_get_is_a_permutation",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "replay_samples_are_genuine",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "_bounded_integers.pyx:2885",
+          "error": [
+            "ValueError",
+            "low >= high"
+          ],
+          "minimal": [
+            "Falsifying example: replay_samples_are_genuine(\n    size=2,\n    n_envs=2,\n    optimize=True,\n    dict_obs=False,  # or any other generated value\n    steps=1,\n    data=data(...),\n)",
+            "Draw 1: [False, False]",
+            "Draw 2: 0",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py:92"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "preprocess_matches_declared_dims",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "multicategorical_matches_independent_categoricals",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "squashed_gaussian_log_prob_matches_change_of_variables",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "_comparison.py:1689",
+          "error": [
+            "AssertionError",
+            "Tensor-likes are not close!"
+          ],
+          "minimal": [
+            "Falsifying example: squashed_gaussian_log_prob_matches_change_of_variables(\n    # The test sometimes passed when commented parts were varied together.\n    dim=1,  # or any other generated value\n    batch=1,  # or any other generated value\n    seed=0,\n)",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\torch\\testing\\_comparison.py:1132",
+            "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\torch\\testing\\_comparison.py:1689"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "bernoulli_and_diag_gaussian_match_torch",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "running_mean_std_matches_numpy",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "vecnormalize_matches_reference",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "vecframestack_matches_manual_stack",
+      "kind": "hypothesis",
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "vecmonitor_episode_statistics",
+      "kind": "hypothesis",
+      "failures": []
+    }
+  ]
+}

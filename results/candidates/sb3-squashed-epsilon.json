@@ -1,0 +1,7 @@
+{
+  "id": "sb3-squashed-epsilon",
+  "library": "stable-baselines3",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "SquashedDiagGaussianDistribution.log_prob differs from the exact change of variables by SB3's documented epsilon=1e-6 inside log(1 - tanh(u)^2 + eps). Reference corrected."
+}

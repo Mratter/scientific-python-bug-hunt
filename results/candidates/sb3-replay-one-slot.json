@@ -1,0 +1,7 @@
+{
+  "id": "sb3-replay-one-slot",
+  "library": "stable-baselines3",
+  "status": "rejected",
+  "reason": "invalid input",
+  "detail": "ReplayBuffer(buffer_size=2, n_envs=2, optimize_memory_usage=True).sample raises 'low >= high'. buffer_size is split per env, leaving one slot, which cannot hold obs and next_obs in the memory-optimised layout. Degenerate configuration, not a wrong result."
+}

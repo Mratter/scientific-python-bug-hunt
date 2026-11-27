@@ -86,6 +86,8 @@ def rollout_get_is_a_permutation(T, n_envs, batch):
 def replay_samples_are_genuine(size, n_envs, optimize, dict_obs, steps, data):
     """Every sampled transition is one that was added, with its own next_obs, reward and done."""
     assume(not (optimize and dict_obs))  # DictReplayBuffer documents optimize_memory_usage as unsupported
+    per_env = max(size // n_envs, 1)  # SB3 splits buffer_size across envs
+    assume(not (optimize and per_env < 2))  # one slot cannot hold obs and next_obs
     box = spaces.Box(-1e6, 1e6, (2,), np.float32)
     obs_space = spaces.Dict(a=box, b=spaces.Box(-1e6, 1e6, (1,), np.float32)) if dict_obs else box
     cls = DictReplayBuffer if dict_obs else ReplayBuffer
@@ -111,7 +113,7 @@ def replay_samples_are_genuine(size, n_envs, optimize, dict_obs, steps, data):
     for i in range(len(o)):
         key = (int(o[i, 0]), int(o[i, 1]))
         assert key in truth, f"sampled obs {o[i]} was never added"
-        assert key[0] > newest - size, f"sampled {key} that should have been overwritten (size {size}, step {steps})"
+        assert key[0] > newest - per_env, f"sampled {key} that should have been overwritten (per-env size {per_env})"
         nxt, act, rew, done = truth[key]
         assert s.actions.numpy()[i, 0] == act[0], f"{key}: action {s.actions[i]} != {act}"
         assert s.rewards.numpy()[i, 0] == np.float32(rew), f"{key}: reward {s.rewards[i]} != {rew}"
@@ -191,7 +193,8 @@ def squashed_gaussian_log_prob_matches_change_of_variables(dim, batch, seed):
     u = mean + th.exp(log_std) * th.randn(batch, dim, dtype=th.float64)
     a = th.tanh(u)
     assume(bool((a.abs() < 0.99).all()))  # stay away from the documented clipping near +-1
-    ref = (th.distributions.Normal(mean, th.exp(log_std)).log_prob(u) - th.log1p(-a ** 2)).sum(-1)
+    # SB3 documents epsilon=1e-6 inside log(1 - tanh(u)^2 + epsilon) for numerical stability.
+    ref = (th.distributions.Normal(mean, th.exp(log_std)).log_prob(u) - th.log(1 - a ** 2 + 1e-6)).sum(-1)
     th.testing.assert_close(dist.log_prob(a), ref, rtol=1e-5, atol=1e-5)
     th.testing.assert_close(dist.log_prob(a, u), ref, rtol=1e-6, atol=1e-6)
 

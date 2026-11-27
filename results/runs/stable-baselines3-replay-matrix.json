@@ -1,0 +1,18 @@
+{
+  "target": "stable-baselines3",
+  "suite": "stable-baselines3",
+  "only": "replay",
+  "at": "2026-11-27T20:24:25.222345+00:00",
+  "versions": {
+    "release": "2.9.2",
+    "dev": "2.9.2"
+  },
+  "properties": [
+    "replay_samples_are_genuine"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": []
+}

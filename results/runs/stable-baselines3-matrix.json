@@ -1,0 +1,81 @@
+{
+  "target": "stable-baselines3",
+  "suite": "stable-baselines3",
+  "only": null,
+  "at": "2026-11-27T20:23:11.012907+00:00",
+  "versions": {
+    "release": "2.9.2",
+    "dev": "2.9.2"
+  },
+  "properties": [
+    "bernoulli_and_diag_gaussian_match_torch",
+    "gae_matches_direct_sum",
+    "multicategorical_matches_independent_categoricals",
+    "preprocess_matches_declared_dims",
+    "replay_samples_are_genuine",
+    "rollout_get_is_a_permutation",
+    "running_mean_std_matches_numpy",
+    "squashed_gaussian_log_prob_matches_change_of_variables",
+    "vecframestack_matches_manual_stack",
+    "vecmonitor_episode_statistics",
+    "vecnormalize_matches_reference"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "replay_samples_are_genuine | ValueError | _bounded_integers.pyx:2885",
+      "both": true,
+      "property": "replay_samples_are_genuine",
+      "error": [
+        "ValueError",
+        "low >= high"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: replay_samples_are_genuine(\n    size=2,\n    n_envs=2,\n    optimize=True,\n    dict_obs=False,  # or any other generated value\n    steps=1,\n    data=data(...),\n)",
+          "Draw 1: [False, False]",
+          "Draw 2: 0",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-release\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py:92"
+        ],
+        "dev": [
+          "Falsifying example: replay_samples_are_genuine(\n    size=2,\n    n_envs=2,\n    optimize=True,\n    dict_obs=False,  # or any other generated value\n    steps=1,\n    data=data(...),\n)",
+          "Draw 1: [False, False]",
+          "Draw 2: 0",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py:92"
+        ]
+      }
+    },
+    {
+      "signature": "squashed_gaussian_log_prob_matches_change_of_variables | AssertionError | _comparison.py:1689",
+      "both": true,
+      "property": "squashed_gaussian_log_prob_matches_change_of_variables",
+      "error": [
+        "AssertionError",
+        "Tensor-likes are not close!"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: squashed_gaussian_log_prob_matches_change_of_variables(\n    # The test sometimes passed when commented parts were varied together.\n    dim=1,  # or any other generated value\n    batch=1,  # or any other generated value\n    seed=0,\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-release\\Lib\\site-packages\\torch\\testing\\_comparison.py:1132",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-release\\Lib\\site-packages\\torch\\testing\\_comparison.py:1689"
+        ],
+        "dev": [
+          "Falsifying example: squashed_gaussian_log_prob_matches_change_of_variables(\n    # The test sometimes passed when commented parts were varied together.\n    dim=1,  # or any other generated value\n    batch=1,  # or any other generated value\n    seed=0,\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\torch\\testing\\_comparison.py:1132",
+          "        E:\\Flagships\\bughunt\\.envs\\stable-baselines3-dev\\Lib\\site-packages\\torch\\testing\\_comparison.py:1689"
+        ]
+      }
+    }
+  ]
+}
