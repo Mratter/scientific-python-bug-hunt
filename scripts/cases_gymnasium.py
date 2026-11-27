@@ -1,3 +1,5 @@
+from contextlib import closing
+
 import gymnasium as gym
 from gymnasium import spaces as s
 import numpy as np
@@ -47,7 +49,7 @@ def wrapper(name, seed):
 
 def vector(seed, action):
     make = lambda: gym.make("CartPole-v1")
-    with make() as env, gym.vector.SyncVectorEnv([make]) as vec:
+    with make() as env, closing(gym.vector.SyncVectorEnv([make])) as vec:
         obs, _ = env.reset(seed=seed)
         batch, _ = vec.reset(seed=seed)
         np.testing.assert_array_equal(batch[0], obs)

@@ -1,7 +1,7 @@
 {
   "target": "gymnasium",
   "track": "release",
-  "at": "2026-11-27T19:47:55.404791+00:00",
+  "at": "2026-11-27T19:48:44.928284+00:00",
   "exit_code": 0,
   "environment": {
     "event": "environment",
@@ -75,22 +75,7 @@
       "event": "result",
       "name": "vector-single",
       "examples": 6,
-      "failures": [
-        {
-          "first": [
-            2,
-            1
-          ],
-          "minimum": [
-            0,
-            0
-          ],
-          "error": [
-            "TypeError",
-            "'SyncVectorEnv' object does not support the context manager protocol"
-          ]
-        }
-      ]
+      "failures": []
     }
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "id": "vector-context",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "SyncVectorEnv exposes close(), not __enter__. The exception occurred before reset. Original matrix in commit 2936dc1."
+}
