@@ -1,0 +1,8 @@
+{
+  "id": "multidiscrete",
+  "library": "gymnasium",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "Gymnasium #1738 and PR #1739 describe the same uint64 one-hot indexing error.",
+  "searches": "results/searches/multidiscrete.json"
+}

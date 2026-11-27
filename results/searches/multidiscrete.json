@@ -1,0 +1,59 @@
+{
+  "at": "2026-11-27T19:48:48.187102+00:00",
+  "searches": [
+    {
+      "query": "repo:Farama-Foundation/Gymnasium MultiDiscrete uint64 flatten",
+      "kind": "issues",
+      "url": "https://api.github.com/search/issues?q=repo%3AFarama-Foundation%2FGymnasium+MultiDiscrete+uint64+flatten&per_page=100&page=1",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MultiDiscrete flatten fails for valid uint64 samples",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1738"
+        },
+        {
+          "title": "Keep MultiDiscrete flatten indices integral for uint64 values",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1739"
+        },
+        {
+          "title": "[Bug Report] MultiDiscrete accepts ranges outside its integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1791"
+        },
+        {
+          "title": "Reject MultiDiscrete ranges that exceed the integer dtype",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/pull/1790"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium MultiDiscrete \"arrays used as indices\"",
+      "kind": "issues",
+      "url": "https://api.github.com/search/issues?q=repo%3AFarama-Foundation%2FGymnasium+MultiDiscrete+%22arrays+used+as+indices%22&per_page=100&page=1",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MultiDiscrete flatten fails for valid uint64 samples",
+          "url": "https://github.com/Farama-Foundation/Gymnasium/issues/1738"
+        }
+      ]
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium MultiDiscrete flatten committer-date:>=2025-11-27",
+      "kind": "commits",
+      "url": "https://api.github.com/search/commits?q=repo%3AFarama-Foundation%2FGymnasium+MultiDiscrete+flatten+committer-date%3A%3E%3D2025-11-27&per_page=100&page=1",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:Farama-Foundation/Gymnasium uint64 flatten committer-date:>=2025-11-27",
+      "kind": "commits",
+      "url": "https://api.github.com/search/commits?q=repo%3AFarama-Foundation%2FGymnasium+uint64+flatten+committer-date%3A%3E%3D2025-11-27&per_page=100&page=1",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}
