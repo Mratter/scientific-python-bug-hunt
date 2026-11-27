@@ -1,48 +1,69 @@
-"""Capture issue/PR and recent commit searches from GitHub's read-only REST API."""
+"""Read-only duplicate search: upstream issues/PRs and recent commits through `gh api` GET.
+
+    python scripts/dedup.py OWNER/REPO results/searches/<id>.json --issues "terms" ... --commits "terms" ...
+
+Only GET requests are made (search/issues and search/commits). Nothing is written upstream.
+Every query, its total and its matches are saved, so the search record can be audited.
+Pass --also OWNER/REPO to repeat the issue searches in a related repository (for example
+the exporter and the runtime for an ONNX finding).
+"""
 import argparse
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import subprocess
-from urllib.parse import urlencode
+import time
+
+
+def gh_get(endpoint, params):
+    cmd = ["gh", "api", "-X", "GET", endpoint]
+    for k, v in params.items():
+        cmd += ["-f", f"{k}={v}"]
+    for attempt in range(3):
+        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if res.returncode == 0:
+            return json.loads(res.stdout), None
+        time.sleep(20 * (attempt + 1))  # search API: 30 requests per minute when signed in
+    return None, res.stderr.strip()[-300:]
 
 
 def search(repo, kind, terms):
     query = f"repo:{repo} {terms}"
-    suffix = "issues" if kind == "issues" else "commits"
     if kind == "commits":
         since = (datetime.now(timezone.utc) - timedelta(days=365)).date()
         query += f" committer-date:>={since}"
-    rows = []
-    page = 1
+    rows, page = [], 1
     while True:
-        url = "https://api.github.com/search/" + suffix + "?" + urlencode(
-            dict(q=query, per_page=100, page=page))
-        cmd = ["curl.exe", "-fsSL", "--retry", "2", "--max-time", "30", url]
-        res = subprocess.run(cmd, capture_output=True)
-        if res.returncode:
-            return dict(query=query, kind=kind, url=url, error=res.stderr.decode(errors="replace").strip())
-        data = json.loads(res.stdout)
+        data, err = gh_get(f"search/{kind}", dict(q=query, per_page=100, page=page))
+        if err:
+            return dict(query=query, kind=kind, error=err)
         for item in data["items"]:
-            title = item["title"] if kind == "issues" else item["commit"]["message"].splitlines()[0]
-            rows.append(dict(title=title, url=item["html_url"]))
-        if data["incomplete_results"] or len(rows) >= data["total_count"] or page == 10:
-            return dict(query=query, kind=kind, url=url, total=data["total_count"],
-                        complete=not data["incomplete_results"] and len(rows) == data["total_count"], matches=rows)
+            if kind == "issues":
+                rows.append(dict(title=item["title"], url=item["html_url"], state=item["state"]))
+            else:
+                rows.append(dict(title=item["commit"]["message"].splitlines()[0], url=item["html_url"]))
+        if data["incomplete_results"] or len(rows) >= data["total_count"] or page == 3:
+            return dict(query=query, kind=kind, total=data["total_count"],
+                        complete=not data["incomplete_results"] and len(rows) == data["total_count"],
+                        matches=rows)
         page += 1
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("repo")
     parser.add_argument("output", type=Path)
     parser.add_argument("--issues", nargs="+", required=True)
-    parser.add_argument("--commits", nargs="+", required=True)
+    parser.add_argument("--commits", nargs="*", default=[])
+    parser.add_argument("--also", nargs="*", default=[], help="related repositories for the issue searches")
     args = parser.parse_args()
-    searches = [search(args.repo, kind, q) for kind in ("issues", "commits") for q in getattr(args, kind)]
+    searches = [search(r, "issues", q) for r in [args.repo, *args.also] for q in args.issues]
+    searches += [search(args.repo, "commits", q) for q in args.commits]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(), searches=searches),
                                       indent=2) + "\n", encoding="utf-8")
     for s in searches:
         print(s["query"], s.get("total", s.get("error")))
-    raise SystemExit(int(any(not s.get("complete") for s in searches)))
+        for m in s.get("matches", [])[:8]:
+            print("    ", m.get("state", "commit"), m["title"][:110], m["url"])
+    raise SystemExit(int(any("error" in s for s in searches)))

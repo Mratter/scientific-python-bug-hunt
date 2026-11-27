@@ -1,0 +1,63 @@
+{
+  "target": "gymnasium",
+  "suite": "gymnasium",
+  "only": null,
+  "at": "2026-11-27T20:02:00.058874+00:00",
+  "versions": {
+    "release": "1.4.0",
+    "dev": "1.4.0"
+  },
+  "properties": [
+    "discrete-membership",
+    "multidiscrete-roundtrip",
+    "sequence-roundtrip",
+    "vector-single",
+    "wrapper-membership"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "multidiscrete-roundtrip | IndexError | utils.py:247",
+      "both": true,
+      "property": "multidiscrete-roundtrip",
+      "error": [
+        "IndexError",
+        "arrays used as indices must be of integer (or boolean) type"
+      ],
+      "tracks": {
+        "release": [
+          "uint64",
+          1,
+          0
+        ],
+        "dev": [
+          "uint64",
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "signature": "sequence-roundtrip | ValueError | shape_base.py:454",
+      "both": true,
+      "property": "sequence-roundtrip",
+      "error": [
+        "ValueError",
+        "need at least one array to stack"
+      ],
+      "tracks": {
+        "release": [
+          0,
+          true
+        ],
+        "dev": [
+          0,
+          true
+        ]
+      }
+    }
+  ]
+}
