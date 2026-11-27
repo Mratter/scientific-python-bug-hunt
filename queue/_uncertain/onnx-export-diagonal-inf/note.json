@@ -1,9 +1,10 @@
 {
   "id": "onnx-export-diagonal-inf",
   "missing": [
-    "Release build: torch-release is empty and torch 2.15.0 cannot be downloaded under the bandwidth rule (see PROGRESS.md, Waiting for the owner). Verified on 2.16.0.dev20261127 with onnxscript 0.7.2 only (dev-run.txt).",
-    "Exporter tracker: the graph comes from onnxscript's torchlib (EyeLike, Mul, ReduceSum), and the GitHub API returns 404 for microsoft/onnxscript, so only pytorch/pytorch was searched (dedup.json: 6 queries, no match)."
+    "Exporter tracker: the decomposition is onnxscript torchlib aten_diagonal (EyeLike mask, Mul, ReduceSum; trace exports through it). The onnxscript repository returns 404 over the API and the web from this machine, so its issues and commits could not be searched. Check it by hand before queueing."
   ],
-  "why_correct": "trace and diagonal select elements; values off the diagonal cannot affect them. Eager returns 5.0 and [1, 4] for [[1, 2], [inf, 4]]; the exported model returns NaN and [nan, 4] because it multiplies the whole matrix by an identity mask (inf * 0 = NaN) before summing.",
-  "next": "Install the torch 2.15.0 CPU wheel (~200-250 MB) if the owner approves, rerun repro.py with scripts/verify.py torch, and search the onnxscript tracker by hand."
+  "verified": "versions.json: reproduces on torch 2.15.0+cpu with onnxscript 0.7.2 and on torch 2.16.0.dev20261127 with onnxscript 0.7.3.dev20261007 (newest on PyPI). onnx.reference gives the same NaN, so the graph, not ORT, is at fault. 12 pytorch/pytorch searches in dedup.json found no report (the '[ONNX] trace' query is too broad: 2091 hits, 300 read).",
+  "why_correct": "trace and diagonal only select elements; off-diagonal values cannot change them. Eager: trace([[1,2],[inf,4]]) = 5, diagonal = [1, 4]. Exported: nan and [nan, 4], because inf * 0 = NaN in the identity-mask multiply.",
+  "candidate_fix": "In aten_diagonal, replace op.Mul(self_t, mask) with op.Where(op.Cast(mask, to=BOOL), self_t, zero) before ReduceSum. Not written as fix.patch: the onnxscript repository cannot be cloned here to run its tests.",
+  "rank": "Strongest open item: clear wrong result, both builds, a simple root cause. Queue it once the onnxscript tracker check is done."
 }

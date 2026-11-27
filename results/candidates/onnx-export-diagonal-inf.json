@@ -2,6 +2,6 @@
   "id": "onnx-export-diagonal-inf",
   "library": "torch",
   "status": "uncertain",
-  "detail": "torch.onnx.export (dynamo) of torch.trace/torch.diagonal returns NaN when an element off the diagonal is +-inf or NaN (identity-mask multiply). Verified on the nightly only; the release env is blocked by the bandwidth rule.",
+  "detail": "torch.onnx.export (dynamo) of torch.trace/torch.diagonal returns NaN when an off-diagonal element is +-inf or NaN (onnxscript aten_diagonal multiplies by an identity mask). Reproduces on 2.15.0+cpu/onnxscript 0.7.2 and nightly/onnxscript 0.7.3.dev; only the onnxscript tracker check is missing.",
   "found_by": "scripts/cases_torch.py export_float:diagonal and export_float:trace (dev)"
 }

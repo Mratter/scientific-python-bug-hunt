@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-27T21:35:06.801121+00:00",
+  "checked_at": "2026-11-27T22:04:16.806025+00:00",
   "release_snapshot": "2026-11-27T19:08:12.229216+00:00",
   "environments_passed": 19,
   "environments_expected": 20,
@@ -52,7 +52,7 @@
       "status": "probe failed",
       "exit_code": 1,
       "reason": [
-        "ModuleNotFoundError: No module named 'torch'"
+        "AssertionError: Torch not compiled with CUDA enabled"
       ]
     },
     "torch-dev": {
@@ -90,7 +90,7 @@
         "onnx": "1.23.2",
         "onnx-ir": "1.1.0",
         "onnxruntime": "1.32.0",
-        "onnxscript": "0.7.2",
+        "onnxscript": "0.7.3.dev20261007",
         "packaging": "25.0",
         "protobuf": "6.32.1",
         "setuptools": "78.1.0",

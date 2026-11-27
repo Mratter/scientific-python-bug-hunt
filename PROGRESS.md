@@ -62,6 +62,20 @@ Download log (items over 20 MB):
   candidates can be checked only on the nightly, so none can meet the "release and dev" bar. No PyTorch
   candidate is waiting on it now: all three were duplicates.
 
+## Session 4 (resumed after a crash)
+
+Owner limits now: 300 MB of downloads in total, nothing over 100 MB. The torch 2.15.0 CPU wheel (~200-250 MB) is
+therefore out of reach, so no PyTorch or export finding can meet the two-builds bar on this machine. The `.md`
+deliverables are still refused by the Write tool in sub-agent sessions; drafts are in the session report. The ORT
+tracker is unreachable over the web too (404).
+
+Then the owner relaxed the rule (AGENTS.md, Bandwidth): download what the campaign truly needs, think twice above
+500 MB, and list anything over 2 GB under "Waiting for the owner". Downloads: `torch==2.15.0+cpu` and its
+dependencies into `torch-release` (CPU wheel roughly 200-250 MB, through the shared cache; this unblocks the release
+track), and `onnxscript==0.7.3.dev20261007` (0.76 MB) into `torch-dev` as the exporter's dev build. torch-release is
+no longer waiting on the owner. The diagonal/trace export finding now reproduces on both builds; only a manual
+onnxscript tracker check remains (repository unreachable here).
+
 ## Next
 
 1. Write `queue/numpy/strings-case-truncation/report.md` (NumPy forbids AI-written issue text: the owner rewrites it), `QUEUE.md`, `README.md`, `docs/TOUR.md` from the drafts in the session report.

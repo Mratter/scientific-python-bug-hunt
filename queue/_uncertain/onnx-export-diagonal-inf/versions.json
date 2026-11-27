@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-27T22:01:12.743936+00:00",
+  "repro": "queue\\_uncertain\\onnx-export-diagonal-inf\\repro.py",
+  "runs": [
+    {
+      "env": "torch-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 torch 2.15.0+cpu onnxscript 0.7.2 onnx 1.23.2 onnxruntime 1.32.0",
+        "Trace eager 5.0 onnx nan nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice', 'ReduceSum']",
+        "Diagonal eager [1.0, 4.0] onnx [nan, 4.0] nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice']"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"{bad}: an off-diagonal inf turns the exported result into NaN\"",
+        "           ^^^^^^^",
+        "AssertionError: ['Trace', 'Diagonal']: an off-diagonal inf turns the exported result into NaN"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "torch-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 torch 2.16.0.dev20261127+cu132 onnxscript 0.7.3.dev20261007 onnx 1.23.2 onnxruntime 1.32.0",
+        "Trace eager 5.0 onnx nan nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice', 'ReduceSum']",
+        "Diagonal eager [1.0, 4.0] onnx [nan, 4.0] nodes ['ConstantOfShape', 'EyeLike', 'Mul', 'ReduceSum', 'Slice']"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"{bad}: an off-diagonal inf turns the exported result into NaN\"",
+        "           ^^^^^^^",
+        "AssertionError: ['Trace', 'Diagonal']: an off-diagonal inf turns the exported result into NaN"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}
