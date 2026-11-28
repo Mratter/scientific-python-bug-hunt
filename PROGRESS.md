@@ -46,7 +46,7 @@ notes.md).
 **Not done:** item 5 of the brief (pandas, polars, more StringDType) was not reached.
 
 **Next:**
-1. Owner: rename the round-three `report.txt`/`notes.txt` files, read them, decide on filing.
+1. Owner: read the round-three `report.md` and `notes.md` files (the orchestrator renamed them) and decide on filing.
 2. scikit-learn sweeps with more input kinds (object/string features for encoders,
    multioutput targets) and the weights sweep on sparse data.
 3. pandas and polars (needs `policies/pandas.md` and `policies/polars.md` first and about
