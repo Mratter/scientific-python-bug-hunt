@@ -1,0 +1,26 @@
+diff --git a/sklearn/preprocessing/_encoders.py b/sklearn/preprocessing/_encoders.py
+index 1228559..0958721 100644
+--- a/sklearn/preprocessing/_encoders.py
++++ b/sklearn/preprocessing/_encoders.py
+@@ -1640,7 +1640,7 @@ class OrdinalEncoder(OneToOneFeatureMixin, _BaseEncoder):
+             # replace values of X[:, i] that were nan with actual indices
+             if i in self._missing_indices:
+                 X_i_mask = _get_mask(labels, self.encoded_missing_value)
+-                labels[X_i_mask] = self._missing_indices[i]
++                labels = np.where(X_i_mask, self._missing_indices[i], labels)
+ 
+             rows_to_update = slice(None)
+             categories = self.categories_[i]
+diff --git a/sklearn/preprocessing/tests/test_encoders.py b/sklearn/preprocessing/tests/test_encoders.py
+index 14a2fe4..81aae1d 100644
+--- a/sklearn/preprocessing/tests/test_encoders.py
++++ b/sklearn/preprocessing/tests/test_encoders.py
+@@ -1670,6 +1670,8 @@ def test_ordinal_encoder_passthrough_missing_values_float(encoded_missing_value)
+ 
+     X_inverse = oe.inverse_transform(X_trans)
+     assert_allclose(X_inverse, X)
++    # inverse_transform does not modify its input
++    assert_allclose(X_trans, [[encoded_missing_value], [1.0], [0.0], [1.0]])
+ 
+ 
+ @pytest.mark.parametrize("pd_nan_type", ["pd.NA", "np.nan"])

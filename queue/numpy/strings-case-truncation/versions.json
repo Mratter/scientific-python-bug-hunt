@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-27T20:44:46.533168+00:00",
+  "at": "2026-11-28T04:27:13.039204+00:00",
   "repro": "queue\\numpy\\strings-case-truncation\\repro.py",
   "runs": [
     {
@@ -13,13 +13,14 @@
         "np.strings.title('\\xdf') -> ['S'] dtype=<U1; str.title -> 'Ss'",
         "np.strings.upper('\\ufb01') -> ['F'] dtype=<U1; str.upper -> 'FI'",
         "np.strings.lower('\\u0130') -> ['i'] dtype=<U1; str.lower -> 'i\\u0307'",
+        "np.strings.translate('a', {97: 'SS'}) -> ['S'] dtype=<U1; str.translate -> 'SS'",
         "StringDType: ['SS']",
         "U5 input:    ['SS']"
       ],
       "stderr_tail": [
         "    assert not failures, f\"truncated results from: {failures}\"",
         "           ^^^^^^^^^^^^",
-        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower']"
+        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower', 'translate']"
       ],
       "assertion": true
     },
@@ -34,13 +35,14 @@
         "np.strings.title('\\xdf') -> ['S'] dtype=<U1; str.title -> 'Ss'",
         "np.strings.upper('\\ufb01') -> ['F'] dtype=<U1; str.upper -> 'FI'",
         "np.strings.lower('\\u0130') -> ['i'] dtype=<U1; str.lower -> 'i\\u0307'",
+        "np.strings.translate('a', {97: 'SS'}) -> ['S'] dtype=<U1; str.translate -> 'SS'",
         "StringDType: ['SS']",
         "U5 input:    ['SS']"
       ],
       "stderr_tail": [
         "    assert not failures, f\"truncated results from: {failures}\"",
         "           ^^^^^^^^^^^^",
-        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower']"
+        "AssertionError: truncated results from: ['upper', 'swapcase', 'capitalize', 'title', 'upper', 'lower', 'translate']"
       ],
       "assertion": true
     }

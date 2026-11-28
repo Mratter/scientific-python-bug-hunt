@@ -16,6 +16,13 @@ for name, s in cases:
     if got.tolist() != [expected]:
         failures.append(name)
 
+# translate has the same output-width problem when the table maps one character to several.
+table = {ord("a"): "SS"}
+got = np.strings.translate(np.array(["a"]), table)
+print(f"np.strings.translate('a', {{97: 'SS'}}) -> {ascii(got.tolist())} dtype={got.dtype}; str.translate -> 'SS'")
+if got.tolist() != ["a".translate(table)]:
+    failures.append("translate")
+
 # StringDType and a wider fixed-width input give the right answer, so only the output width is wrong.
 print("StringDType:", ascii(np.strings.upper(np.array(["ß"], dtype=np.dtypes.StringDType())).tolist()))
 print("U5 input:   ", ascii(np.strings.upper(np.array(["ß"], dtype="U5")).tolist()))

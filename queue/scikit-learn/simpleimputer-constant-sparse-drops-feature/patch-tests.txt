@@ -1,0 +1,38 @@
+== unpatched
+=========================== short test summary info ===========================
+FAILED sklearn/impute/tests/test_impute.py::test_imputation_constant_keeps_features_with_implicit_zeros[csr_matrix]
+FAILED sklearn/impute/tests/test_impute.py::test_imputation_constant_keeps_features_with_implicit_zeros[csr_array]
+2 failed, 1 passed, 311 deselected, 21 warnings in 1.11s
+== patched: sklearn/impute/tests
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+381 passed, 26 skipped, 1718 warnings in 11.78s
+== patched: repro.py
+E:\Flagships\bughunt\queue\scikit-learn\simpleimputer-constant-sparse-drops-feature\repro.py:22: DeprecationWarning: csr_matrix is being replaced by csr_array.
+
+        All sparse matrix classes (*_matrix) are being deprecated in favor of
+        sparse arrays (*_array), which have a NumPy-compatible API, e.g. `*`
+        is elementwise multiplication. See the spmatrix to sparray migration guide
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+
+        The spmatrix classes will be removed no earlier than v2.2.
+        
+  Xs = getattr(sparse, fmt)(X)
+E:\Flagships\bughunt\queue\scikit-learn\simpleimputer-constant-sparse-drops-feature\repro.py:22: DeprecationWarning: coo_matrix is being replaced by coo_array.
+
+        All sparse matrix classes (*_matrix) are being deprecated in favor of
+        sparse arrays (*_array), which have a NumPy-compatible API, e.g. `*`
+        is elementwise multiplication. See the spmatrix to sparray migration guide
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+
+        The spmatrix classes will be removed no earlier than v2.2.
+        
+  Xs = getattr(sparse, fmt)(X)
+python 3.12.13 sklearn 1.10.dev0 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f
+dense  statistics_: [-1 -1] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]
+csr_array  statistics_: [-1. -1.] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]
+csc_array  statistics_: [-1. -1.] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]
+csr_matrix statistics_: [-1. -1.] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]
+exit 0
+== patched: sklearn/tests/test_common.py -k SimpleImputer
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+49 passed, 8 skipped, 13801 deselected, 62 warnings in 4.31s

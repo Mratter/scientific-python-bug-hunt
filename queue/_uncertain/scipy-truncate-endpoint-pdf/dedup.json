@@ -1,0 +1,284 @@
+{
+  "at": "2026-11-28T04:24:15.432846+00:00",
+  "searches": [
+    {
+      "query": "repo:scipy/scipy truncate pdf endpoint",
+      "kind": "issues",
+      "total": 10,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: improve accuracy of truncnorm around the for parameters around zero in scipy.stats",
+          "url": "https://github.com/scipy/scipy/pull/26793",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats.Mixture: support discrete components",
+          "url": "https://github.com/scipy/scipy/pull/24587",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Allow scipy.stats.powerlaw to be defined over arbitrary domains",
+          "url": "https://github.com/scipy/scipy/issues/23648",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.Binomial: add binomial distribution with new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/22312",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.make_distribution: allow definition of custom distributions",
+          "url": "https://github.com/scipy/scipy/pull/22371",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.make_distribution`: generate a `ContinuousDistribution` from existing `rv_continuous`",
+          "url": "https://github.com/scipy/scipy/pull/21707",
+          "state": "closed"
+        },
+        {
+          "title": "scipy.stats.truncnorm.cdf slow",
+          "url": "https://github.com/scipy/scipy/issues/12733",
+          "state": "closed"
+        },
+        {
+          "title": "truncnorm.rvs is painfully slow on version 1.5.0rc2",
+          "url": "https://github.com/scipy/scipy/issues/12370",
+          "state": "closed"
+        },
+        {
+          "title": "scipy.stats._argcheck sets (not just checks) values",
+          "url": "https://github.com/scipy/scipy/issues/9896",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add a unit impulse waveform function",
+          "url": "https://github.com/scipy/scipy/pull/4606",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy truncate pdf boundary zero",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Make distribution infrastructure support non-real parameters",
+          "url": "https://github.com/scipy/scipy/issues/7311",
+          "state": "open"
+        },
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "ENH: add stats.qmc module with quasi Monte Carlo functionality",
+          "url": "https://github.com/scipy/scipy/pull/10844",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: add Cantor distribution under new infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/21708",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add stirling2 function to `scipy.special`",
+          "url": "https://github.com/scipy/scipy/pull/18103",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Constraint minimization with the truncated normal distribution",
+          "url": "https://github.com/scipy/scipy/issues/17871",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Finite difference approximation of Jacobian matrix",
+          "url": "https://github.com/scipy/scipy/pull/4884",
+          "state": "closed"
+        },
+        {
+          "title": "truncnorm.pdf fails with arrays out of the limits",
+          "url": "https://github.com/scipy/scipy/issues/9333",
+          "state": "closed"
+        },
+        {
+          "title": "WIP : Remove smirnov entries from special/_legacy.pxd",
+          "url": "https://github.com/scipy/scipy/pull/9089",
+          "state": "closed"
+        },
+        {
+          "title": "Change parametrization of truncexpon ",
+          "url": "https://github.com/scipy/scipy/issues/8842",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: scipy.signal - Add stft and istft",
+          "url": "https://github.com/scipy/scipy/pull/6058",
+          "state": "closed"
+        },
+        {
+          "title": "truncnorm rvs() produces junk for ranges in the tail (Trac #962)",
+          "url": "https://github.com/scipy/scipy/issues/1489",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy TruncatedDistribution pdf",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats: exponential, logarithm, and reciprocal of a random variable",
+          "url": "https://github.com/scipy/scipy/pull/21746",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy stats.truncate pdf lb ub",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats: add double-sided crystal ball distribution",
+          "url": "https://github.com/scipy/scipy/issues/22334",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy new distribution infrastructure pdf support endpoint inclusive",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats: add Grenander estimator for monotone decreasing densities",
+          "url": "https://github.com/scipy/scipy/pull/24244",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats.VonMises: von Mises distribution in new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/24105",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.make_distribution: support custom discrete distributions",
+          "url": "https://github.com/scipy/scipy/pull/24586",
+          "state": "closed"
+        },
+        {
+          "title": "ENH:  Allow endpoints of custom distributions created with `stats.make_distribution` to be defined with callables",
+          "url": "https://github.com/scipy/scipy/pull/22560",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.make_distribution`: generate a `ContinuousDistribution` from existing `rv_continuous`",
+          "url": "https://github.com/scipy/scipy/pull/21707",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy truncate mode pdf zero",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats.Mixture: support discrete components",
+          "url": "https://github.com/scipy/scipy/pull/24587",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.Binomial: add binomial distribution with new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/22312",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add stats.qmc module with quasi Monte Carlo functionality",
+          "url": "https://github.com/scipy/scipy/pull/10844",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.make_distribution`: generate a `ContinuousDistribution` from existing `rv_continuous`",
+          "url": "https://github.com/scipy/scipy/pull/21707",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add relativistic Breit-Wigner Distribution",
+          "url": "https://github.com/scipy/scipy/pull/17505",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add stirling2 function to `scipy.special`",
+          "url": "https://github.com/scipy/scipy/pull/18103",
+          "state": "closed"
+        },
+        {
+          "title": "deprecate non-integer n in nbdtr, nbdtrc, nbdtri",
+          "url": "https://github.com/scipy/scipy/pull/15845",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: stats: distribution methods emit unnecessary warnings from Boost",
+          "url": "https://github.com/scipy/scipy/issues/14901",
+          "state": "closed"
+        },
+        {
+          "title": "do CDF inversion methods have to be public?",
+          "url": "https://github.com/scipy/scipy/issues/14830",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: improvements to the Stable distribution",
+          "url": "https://github.com/scipy/scipy/pull/9523",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: scipy.signal - Add stft and istft",
+          "url": "https://github.com/scipy/scipy/pull/6058",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy _variable domain inclusive truncate",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy TruncatedDistribution committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy truncate support inclusive committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

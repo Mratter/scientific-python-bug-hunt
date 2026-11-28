@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-28T04:42:58.332029+00:00",
+  "repro": "queue\\scipy\\uniform-central-moments-cancellation\\repro.py",
+  "runs": [
+    {
+      "env": "scipy-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 1.18.1 numpy 2.5.5",
+        "m3        new Uniform: 864   exact: 0",
+        "m4        new Uniform: -4.78233e+08   exact: 0.0125",
+        "skewness  new Uniform: 35915.8   exact: 0",
+        "kurtosis  new Uniform: -6.88655e+10   exact: 1.8",
+        "Uniform(0, 1) + 1e5: skewness 0.0 kurtosis 1.8000000000000016",
+        "stats.uniform(loc=1e5): skewness, excess kurtosis (np.float64(0.0), np.float64(-1.2))"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"wrong central moments from stats.Uniform: {bad}\"",
+        "           ^^^^^^^",
+        "AssertionError: wrong central moments from stats.Uniform: ['m3', 'm4', 'skewness', 'kurtosis']"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scipy-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "m3        new Uniform: 864   exact: 0",
+        "m4        new Uniform: -4.78233e+08   exact: 0.0125",
+        "skewness  new Uniform: 35915.8   exact: 0",
+        "kurtosis  new Uniform: -6.88655e+10   exact: 1.8",
+        "Uniform(0, 1) + 1e5: skewness 0.0 kurtosis 1.8000000000000016",
+        "stats.uniform(loc=1e5): skewness, excess kurtosis (np.float64(0.0), np.float64(-1.2))"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"wrong central moments from stats.Uniform: {bad}\"",
+        "           ^^^^^^^",
+        "AssertionError: wrong central moments from stats.Uniform: ['m3', 'm4', 'skewness', 'kurtosis']"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

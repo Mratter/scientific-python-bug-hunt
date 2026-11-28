@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-28T04:34:19.451207+00:00",
+  "repro": "queue\\scikit-learn\\ordinalencoder-inverse-transform-mutates-input\\repro.py",
+  "runs": [
+    {
+      "env": "scikit-learn-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.9.1 numpy 2.5.5",
+        "encoded_missing_value=nan: transform -> [0.0, 1.0, nan], after inverse_transform the same array holds [0.0, 1.0, 2.0]; inverse -> ['a', 'b', nan]",
+        "encoded_missing_value=-1: transform -> [0.0, 1.0, -1.0], after inverse_transform the same array holds [0.0, 1.0, 2.0]; inverse -> ['a', 'b', nan]"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"inverse_transform modified its input for encoded_missing_value in {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: inverse_transform modified its input for encoded_missing_value in [nan, -1]"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scikit-learn-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "encoded_missing_value=nan: transform -> [0.0, 1.0, nan], after inverse_transform the same array holds [0.0, 1.0, 2.0]; inverse -> ['a', 'b', nan]",
+        "encoded_missing_value=-1: transform -> [0.0, 1.0, -1.0], after inverse_transform the same array holds [0.0, 1.0, 2.0]; inverse -> ['a', 'b', nan]"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"inverse_transform modified its input for encoded_missing_value in {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: inverse_transform modified its input for encoded_missing_value in [nan, -1]"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

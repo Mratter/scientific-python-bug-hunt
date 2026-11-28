@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-28T04:46:19.249824+00:00",
+  "repro": "queue\\_uncertain\\scipy-truncate-endpoint-pdf\\repro.py",
+  "runs": [
+    {
+      "env": "scipy-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 1.18.1 numpy 2.5.5",
+        "support: (np.float64(1.0), np.float64(2.0)) mode: 1.0",
+        "pdf at 1 and 2: 0.0 0.0 logpdf at 1: -inf",
+        "old truncnorm(1, 2).pdf at 1 and 2: [1.7804386  0.39726955]",
+        "Uniform(0, 1).pdf at 0 and 1: [1. 1.] truncate(Uniform(0, 2), 0.5, 1.5).pdf at 0.5: 1.0"
+      ],
+      "stderr_tail": [
+        "    assert X.pdf(X.mode()) > 0, \"pdf is zero at the distribution's own mode\"",
+        "           ^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: pdf is zero at the distribution's own mode"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scipy-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "support: (np.float64(1.0), np.float64(2.0)) mode: 1.0",
+        "pdf at 1 and 2: 0.0 0.0 logpdf at 1: -inf",
+        "old truncnorm(1, 2).pdf at 1 and 2: [1.7804386  0.39726955]",
+        "Uniform(0, 1).pdf at 0 and 1: [1. 1.] truncate(Uniform(0, 2), 0.5, 1.5).pdf at 0.5: 1.0"
+      ],
+      "stderr_tail": [
+        "    assert X.pdf(X.mode()) > 0, \"pdf is zero at the distribution's own mode\"",
+        "           ^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: pdf is zero at the distribution's own mode"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

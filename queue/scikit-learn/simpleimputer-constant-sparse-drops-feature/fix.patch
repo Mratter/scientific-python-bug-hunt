@@ -1,0 +1,42 @@
+diff --git a/sklearn/impute/_base.py b/sklearn/impute/_base.py
+index de68d13..cdf4c1a 100644
+--- a/sklearn/impute/_base.py
++++ b/sklearn/impute/_base.py
+@@ -476,11 +476,11 @@ class SimpleImputer(_BaseImputer):
+             if not self.keep_empty_features:
+                 if SCIPY_VERSION_BELOW_1_12:
+                     for i in range(missing_mask.shape[1]):
+-                        if all(missing_mask[:, [i]].data):
++                        if not n_implicit_zeros[i] and all(missing_mask[:, [i]].data):
+                             statistics[i] = np.nan
+                 else:
+                     for i in range(missing_mask.shape[1]):
+-                        if all(missing_mask[:, i].data):
++                        if not n_implicit_zeros[i] and all(missing_mask[:, i].data):
+                             statistics[i] = np.nan
+ 
+         else:
+diff --git a/sklearn/impute/tests/test_impute.py b/sklearn/impute/tests/test_impute.py
+index b06eb7d..a01cc5e 100644
+--- a/sklearn/impute/tests/test_impute.py
++++ b/sklearn/impute/tests/test_impute.py
+@@ -458,6 +458,19 @@ def test_imputation_constant_float(array_constructor, keep_empty_features):
+     assert_allclose_dense_sparse(X_trans, X_true)
+ 
+ 
++@pytest.mark.parametrize("array_constructor", CSR_CONTAINERS + [np.asarray])
++def test_imputation_constant_keeps_features_with_implicit_zeros(array_constructor):
++    # Features whose non-missing values are all zero are not empty and must be
++    # kept with sparse input, as with dense input.
++    X = np.array([[0, np.nan, np.nan], [0, 0, np.nan], [0, 0, np.nan]])
++    X_true = np.array([[0, -1], [0, 0], [0, 0]])
++
++    imputer = SimpleImputer(strategy="constant", fill_value=-1)
++    X_trans = imputer.fit_transform(array_constructor(X))
++
++    assert_allclose_dense_sparse(X_trans, array_constructor(X_true))
++
++
+ @pytest.mark.parametrize("marker", [None, np.nan, "NAN", "", 0])
+ @pytest.mark.parametrize("keep_empty_features", [True, False])
+ def test_imputation_constant_object(marker, keep_empty_features):

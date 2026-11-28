@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-28T04:44:20.817752+00:00",
+  "repro": "queue\\scikit-learn\\hinge-loss-binary-ignores-labels\\repro.py",
+  "runs": [
+    {
+      "env": "scikit-learn-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.9.1 numpy 2.5.5",
+        "y_true=[1, 1], labels=[-1, 1]: hinge_loss = 1.5, expected 1.0",
+        "y_true=[1, 1], labels=None   : hinge_loss = 1.5, expected 1.0",
+        "y_true=[-1, -1], labels=[-1, 1]: hinge_loss = 1.5, expected 1.5",
+        "y_true=[1, 1, -1] weights [1, 1, 0]: hinge_loss = 1.0, expected 1.0"
+      ],
+      "stderr_tail": [
+        "    assert not wrong, f\"wrong hinge loss for: {wrong}\"",
+        "           ^^^^^^^^^",
+        "AssertionError: wrong hinge loss for: ['y_true=[1, 1], labels=[-1, 1]', 'y_true=[1, 1], labels=None']"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scikit-learn-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "y_true=[1, 1], labels=[-1, 1]: hinge_loss = 1.5, expected 1.0",
+        "y_true=[1, 1], labels=None   : hinge_loss = 1.5, expected 1.0",
+        "y_true=[-1, -1], labels=[-1, 1]: hinge_loss = 1.5, expected 1.5",
+        "y_true=[1, 1, -1] weights [1, 1, 0]: hinge_loss = 1.0, expected 1.0"
+      ],
+      "stderr_tail": [
+        "    assert not wrong, f\"wrong hinge loss for: {wrong}\"",
+        "           ^^^^^^^^^",
+        "AssertionError: wrong hinge loss for: ['y_true=[1, 1], labels=[-1, 1]', 'y_true=[1, 1], labels=None']"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

@@ -1,0 +1,32 @@
+diff --git a/sklearn/metrics/_classification.py b/sklearn/metrics/_classification.py
+index e7c2fd5..4af6ec1 100644
+--- a/sklearn/metrics/_classification.py
++++ b/sklearn/metrics/_classification.py
+@@ -3597,7 +3597,8 @@ def hinge_loss(y_true, pred_decision, *, labels=None, sample_weight=None):
+         pred_decision = np.ravel(pred_decision)
+ 
+         lbin = LabelBinarizer(neg_label=-1)
+-        y_true = lbin.fit_transform(y_true)[:, 0]
++        lbin.fit(labels if labels is not None else y_true)
++        y_true = lbin.transform(y_true)[:, 0]
+ 
+         try:
+             margin = y_true * pred_decision
+diff --git a/sklearn/metrics/tests/test_classification.py b/sklearn/metrics/tests/test_classification.py
+index 76726c0..e6a9cde 100644
+--- a/sklearn/metrics/tests/test_classification.py
++++ b/sklearn/metrics/tests/test_classification.py
+@@ -2652,6 +2652,13 @@ def test_hinge_loss_binary():
+     assert hinge_loss(y_true, pred_decision) == 1.2 / 4
+ 
+ 
++def test_hinge_loss_binary_labels_with_one_class_in_y_true():
++    # `labels` decides the positive class when y_true holds a single class.
++    pred_decision = np.array([-1.0, 2.0])
++    assert hinge_loss([1, 1], pred_decision, labels=[-1, 1]) == 1.0
++    assert hinge_loss([-1, -1], pred_decision, labels=[-1, 1]) == 1.5
++
++
+ def test_hinge_loss_multiclass():
+     pred_decision = np.array(
+         [

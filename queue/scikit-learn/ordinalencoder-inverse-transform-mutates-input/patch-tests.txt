@@ -1,0 +1,14 @@
+== unpatched code, patched test
+=========================== short test summary info ===========================
+FAILED sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_passthrough_missing_values_float[nan]
+FAILED sklearn/preprocessing/tests/test_encoders.py::test_ordinal_encoder_passthrough_missing_values_float[-2]
+2 failed, 1 passed, 264 deselected in 1.40s
+== patched: sklearn/preprocessing/tests/test_encoders.py
+235 passed, 32 skipped, 190 warnings in 1.60s
+== patched: test_common -k Encoder
+97 passed, 22 skipped, 13739 deselected, 87 warnings in 6.64s
+== patched: repro.py
+python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f
+encoded_missing_value=nan: transform -> [0.0, 1.0, nan], after inverse_transform the same array holds [0.0, 1.0, nan]; inverse -> ['a', 'b', nan]
+encoded_missing_value=-1: transform -> [0.0, 1.0, -1.0], after inverse_transform the same array holds [0.0, 1.0, -1.0]; inverse -> ['a', 'b', nan]
+exit 0

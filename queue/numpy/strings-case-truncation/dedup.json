@@ -1,5 +1,5 @@
 {
-  "note": "Copied from results/searches; produced by scripts/dedup.py (read-only gh api GET).",
+  "note": "Copied from results/searches; produced by scripts/dedup.py (read-only gh api GET). Round two added the translate searches (results/searches/numpy-strings-translate-truncation.json).",
   "searches": [
     {
       "query": "repo:numpy/numpy strings.upper truncate",
@@ -1826,6 +1826,105 @@
           "title": "DOC: Fix for building with sphinx 3",
           "url": "https://github.com/numpy/numpy/pull/16370",
           "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy strings.translate truncate",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy np.char.translate longer",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy translate output length str_",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy translate truncated",
+      "kind": "issues",
+      "total": 9,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT: Bump the python-deps group in /requirements with 2 updates",
+          "url": "https://github.com/numpy/numpy/pull/32692",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Complex printing tests fail on Windows ARM64",
+          "url": "https://github.com/numpy/numpy/issues/25626",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump conda-incubator/setup-miniconda from 3.2.0 to 3.3.0",
+          "url": "https://github.com/numpy/numpy/pull/30682",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump the python-deps group in /requirements with 7 updates",
+          "url": "https://github.com/numpy/numpy/pull/31306",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: don't use logarithm in random exponential and normal distributions",
+          "url": "https://github.com/numpy/numpy/pull/20830",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump sphinx from 4.1.2 to 4.2.0",
+          "url": "https://github.com/numpy/numpy/pull/19868",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump sphinx from 4.0.3 to 4.1.0",
+          "url": "https://github.com/numpy/numpy/pull/19460",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: Bump pydata-sphinx-theme from 0.5.2 to 0.6.3",
+          "url": "https://github.com/numpy/numpy/pull/18873",
+          "state": "closed"
+        },
+        {
+          "title": "Decide on what the resolution rules for __op__/__rop__/__numpy_ufunc__ actually are",
+          "url": "https://github.com/numpy/numpy/issues/5844",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy _vec_string output dtype truncation",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "API: Introduce stringdtype [NEP 55]",
+          "url": "https://github.com/numpy/numpy/pull/25347",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy strings translate committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "TYP: ``strings.translate``: fix types of ``table`` and ``deletechars`` (#32887)",
+          "url": "https://github.com/numpy/numpy/commit/a47d2ca69c204816309b6244216e90fc3c0a8808"
         }
       ]
     }

@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-28T04:23:32.346071+00:00",
+  "repro": "queue\\scikit-learn\\simpleimputer-constant-sparse-drops-feature\\repro.py",
+  "runs": [
+    {
+      "env": "scikit-learn-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.9.1 scipy 1.18.1 numpy 2.5.5",
+        "dense  statistics_: [-1 -1] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]",
+        "csr_array  statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]",
+        "csc_array  statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]",
+        "csr_matrix statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"sparse input drops features that have no missing values: {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: sparse input drops features that have no missing values: ['csr_array', 'csc_array', 'csr_matrix']"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scikit-learn-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.10.dev0 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "dense  statistics_: [-1 -1] transform: [[0.0, -1.0], [0.0, 0.0], [0.0, 5.0]]",
+        "csr_array  statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]",
+        "csc_array  statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]",
+        "csr_matrix statistics_: [nan -1.] transform: [[-1.0], [0.0], [5.0]]"
+      ],
+      "stderr_tail": [
+        "    assert not failures, f\"sparse input drops features that have no missing values: {failures}\"",
+        "           ^^^^^^^^^^^^",
+        "AssertionError: sparse input drops features that have no missing values: ['csr_array', 'csc_array', 'csr_matrix']"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

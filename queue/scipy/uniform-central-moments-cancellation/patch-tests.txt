@@ -1,0 +1,23 @@
+== unpatched code, new test
+=========================== short test summary info ===========================
+FAILED scipy/stats/tests/test_new_distributions.py::TestUniform::test_central_moments_far_from_origin[numpy]
+1 failed, 3383 deselected in 2.37s
+== patched: scipy/stats/tests/test_new_distributions.py
+FAILED scipy/stats/tests/test_new_distributions.py::TestUniform::test_moment[19-numpy]
+6 failed, 3238 passed, 140 skipped in 32.34s
+== patched: test_continuous.py -k Uniform
+..........................................................               [100%]
+562 passed, 892 deselected in 21.57s
+== patched (code + test harness skip): scipy/stats/tests/test_new_distributions.py
+3244 passed, 140 skipped in 29.61s
+== patched: scipy/stats/tests/test_continuous.py (full)
+1295 passed, 159 skipped in 59.57s
+== patched: repro.py
+python 3.12.13 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f
+m3        new Uniform: 0   exact: 0
+m4        new Uniform: 0.0125   exact: 0.0125
+skewness  new Uniform: 0   exact: 0
+kurtosis  new Uniform: 1.8   exact: 1.8
+Uniform(0, 1) + 1e5: skewness 0.0 kurtosis 1.8000000000000003
+stats.uniform(loc=1e5): skewness, excess kurtosis (np.float64(0.0), np.float64(-1.2))
+exit 0

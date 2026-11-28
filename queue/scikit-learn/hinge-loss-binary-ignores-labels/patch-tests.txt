@@ -1,0 +1,27 @@
+== unpatched code, patched test
+=========================== short test summary info ===========================
+FAILED sklearn/metrics/tests/test_classification.py::test_hinge_loss_binary_labels_with_one_class_in_y_true
+1 failed, 7 passed, 277 deselected, 8 warnings in 1.46s
+== patched: sklearn/metrics/tests/test_classification.py
+10 failed, 242 passed, 33 skipped, 1998 warnings in 6.76s
+== patched: sklearn/metrics/tests/test_common.py -k hinge
+14 passed, 2 skipped, 6118 deselected, 4 warnings in 1.12s
+== patched: repro.py
+python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f
+y_true=[1, 1], labels=[-1, 1]: hinge_loss = 1.0, expected 1.0
+y_true=[1, 1], labels=None   : hinge_loss = 1.5, expected 1.0
+y_true=[-1, -1], labels=[-1, 1]: hinge_loss = 1.5, expected 1.5
+y_true=[1, 1, -1] weights [1, 1, 0]: hinge_loss = 1.0, expected 1.0
+Traceback (most recent call last):
+  File "E:\Flagships\bughunt\queue\scikit-learn\hinge-loss-binary-ignores-labels\repro.py", line 24, in <module>
+    assert not wrong, f"wrong hinge loss for: {wrong}"
+           ^^^^^^^^^
+AssertionError: wrong hinge loss for: ['y_true=[1, 1], labels=None']
+exit 1
+== note
+The 10 failures in the full test_classification.py run (test_recall_warnings,
+test_precision_warnings, test_fscore_warnings) also fail without the patch in this
+environment (baseline run, same copy of the nightly), so they are not caused by it.
+The repro still fails after the patch only on "labels=None" with a single class in
+y_true: the patch fixes the case where `labels` is given and leaves the labels=None,
+single-class case to the maintainers (see report.txt).
