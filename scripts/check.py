@@ -45,8 +45,10 @@ def tally():
             directory = ROOT / "queue" / folder / row["id"]
             assert directory.is_dir(), directory
             if row["status"] == "queued":
+                # report.txt stands in for report.md where the agent's file tool refused .md files
                 missing = [f for f in ("report.md", "repro.py", "versions.json", "dedup.json")
-                           if not (directory / f).is_file()]
+                           if not (directory / f).is_file()
+                           and not (f == "report.md" and (directory / "report.txt").is_file())]
                 if missing:
                     incomplete.append(dict(id=row["id"], missing=missing))
     assert len({row["id"] for row in rows}) == len(rows)
@@ -54,6 +56,12 @@ def tally():
             "rejected_by_reason": dict(Counter(r["reason"] for r in rows if r["status"] == "rejected")),
             "by_library": {lib: dict(Counter(r["status"] for r in rows if r["library"] == lib))
                            for lib in sorted({r["library"] for r in rows})},
+            "by_round": {n: {"generated": sum(r.get("round", 1) == n for r in rows),
+                             **dict(Counter(r["status"] for r in rows if r.get("round", 1) == n)),
+                             "rejected_by_reason": dict(Counter(r["reason"] for r in rows
+                                                                if r.get("round", 1) == n
+                                                                and r["status"] == "rejected"))}
+                         for n in sorted({r.get("round", 1) for r in rows})},
             "queue_incomplete": incomplete}
 
 

@@ -1,0 +1,12 @@
+{
+  "id": "simpleimputer-constant-sparse-drops-feature",
+  "library": "scikit-learn",
+  "status": "queued",
+  "detail": "SimpleImputer(strategy='constant') drops sparse features whose stored entries are all missing, including features with no stored entries (all implicit zeros); dense keeps them. _sparse_fit uses all(mask.data), and all([]) is True.",
+  "found_by": "scripts/cases_scikit_learn.py imputer_weights_and_sparse (release and dev)",
+  "searches": [
+    "results/searches/sklearn-imputer-constant-sparse-drops.json",
+    "results/searches/sklearn-imputer-constant-sparse-drops-2.json"
+  ],
+  "round": 2
+}

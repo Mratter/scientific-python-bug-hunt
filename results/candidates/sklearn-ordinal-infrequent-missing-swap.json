@@ -1,0 +1,13 @@
+{
+  "id": "sklearn-ordinal-infrequent-missing-swap",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "OrdinalEncoder.inverse_transform with infrequent categories and missing values swaps the two groups or raises IndexError. Reported as scikit-learn#35155 (closed 18 October 2026; fix PR #35158 closed unmerged; still present on main).",
+  "found_by": "scripts/cases_scikit_learn2.py ordinal_roundtrip (release and dev)",
+  "searches": [
+    "results/searches/sklearn-ordinal-infrequent-missing.json",
+    "results/searches/sklearn-ordinal-infrequent-missing-2.json"
+  ],
+  "round": 2
+}

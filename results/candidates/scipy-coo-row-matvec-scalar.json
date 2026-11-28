@@ -1,0 +1,10 @@
+{
+  "id": "scipy-coo-row-matvec-scalar",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "coo_array of shape (1, n) @ 1-D vector returns a 0-d scalar instead of shape (1,) (every other format returns (1,)); cause: _matmul_vector tests result_shape == 1 instead of ndim == 1. Reported as scipy/scipy#26856, opened 27 November 2026, the same day.",
+  "found_by": "scripts/cases_scipy.py nd_coo_matches_numpy (release and dev)",
+  "searches": "results/searches/scipy-coo-row-matvec-scalar.json",
+  "round": 2
+}

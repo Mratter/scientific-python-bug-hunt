@@ -1,0 +1,9 @@
+{
+  "id": "scipy-sparse-ne-shape-mismatch",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "by design (source comment)",
+  "detail": "csr (1, 2) != csr (1, 1) returns the bare bool True instead of a broadcast array; scipy/sparse/_base.py says eq and ne return True or False when shapes do not match, notes NumPy differs, and has a TODO for sparse broadcasting. Known and deliberate for now.",
+  "found_by": "scripts/cases_scipy.py sparse_binary_match_dense",
+  "round": 2
+}

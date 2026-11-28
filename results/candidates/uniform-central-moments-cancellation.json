@@ -1,0 +1,9 @@
+{
+  "id": "uniform-central-moments-cancellation",
+  "library": "scipy",
+  "status": "queued",
+  "detail": "stats.Uniform(a=1e5, b=1e5+1): 3rd central moment 864, 4th central moment -4.8e8, skewness 35916, kurtosis -6.9e10 (exact 0, 1/80, 0, 1.8). Only order 2 has a central formula; other orders come from raw moments and cancel. Patch adds the closed form.",
+  "found_by": "scripts/cases_scipy.py new_distributions_match_old, then a location sweep",
+  "searches": "results/searches/scipy-uniform-central-moments.json",
+  "round": 2
+}

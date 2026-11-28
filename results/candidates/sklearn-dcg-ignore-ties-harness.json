@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-dcg-ignore-ties-harness",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "dcg_score(ignore_ties=True) with tied scores: the docs say ignore_ties assumes there are no ties, so any tie order is acceptable.",
+  "found_by": "scripts/cases_scikit_learn2.py dcg_ndcg_match_definition",
+  "round": 2
+}

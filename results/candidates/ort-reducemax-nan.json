@@ -1,7 +1,8 @@
 {
   "id": "ort-reducemax-nan",
   "library": "onnxruntime",
-  "status": "uncertain",
-  "detail": "ORT CPU ReduceMax/ReduceMin drop NaN unless it is the first element on the reduced axis (order-dependent). onnx.reference and NumPy propagate NaN. Upstream tracker not searchable from here; see queue/_uncertain/ort-reducemax-nan/note.json.",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "ORT CPU ReduceMax/ReduceMin drop NaN unless it is the first element on the reduced axis (order-dependent). onnx.reference and NumPy propagate NaN. Already reported as microsoft/onnxruntime issue 34001 with a fix proposed in PR 34016 (found by web search; the GitHub API cannot reach Microsoft repositories from this account). Status corrected in round two to match QUEUE.md, which recorded the duplicate at the end of round one; the folder queue/_uncertain/ort-reducemax-nan/ is kept as evidence.",
   "found_by": "scripts/cases_torch.py export_float:amax (dev), then a hand-built one-node ONNX model"
 }

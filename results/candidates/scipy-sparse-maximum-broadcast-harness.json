@@ -1,0 +1,9 @@
+{
+  "id": "scipy-sparse-maximum-broadcast-harness",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Harness passed a (1, 1) sparse operand to sparse maximum(), which does not broadcast and raises ValueError; documented limitation.",
+  "found_by": "scripts/cases_scipy.py sparse_binary_match_dense",
+  "round": 2
+}

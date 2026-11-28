@@ -1,0 +1,9 @@
+{
+  "id": "numpy-strings-multiply-reversed-harness",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Harness called np.strings.multiply(n, a); the documented signature is multiply(a, i).",
+  "found_by": "scripts/cases_numpy_strings2.py multiply_matches_str",
+  "round": 2
+}

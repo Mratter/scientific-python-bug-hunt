@@ -1,0 +1,9 @@
+{
+  "id": "numpy-cumulative-uint8-harness",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Generator put negative Python ints into a uint8 array (OverflowError in the harness). Fixed by taking abs() for uint8.",
+  "found_by": "scripts/cases_numpy2x.py cumulative_matches_cumsum",
+  "round": 2
+}

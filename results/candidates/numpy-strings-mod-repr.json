@@ -1,0 +1,9 @@
+{
+  "id": "numpy-strings-mod-repr",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "documented behaviour",
+  "detail": "np.strings.mod(['%r'], 0) gives 'np.int64(0)': the value is a NumPy scalar and its repr follows NEP 51.",
+  "found_by": "scripts/cases_numpy_strings2.py mod_matches_percent",
+  "round": 2
+}

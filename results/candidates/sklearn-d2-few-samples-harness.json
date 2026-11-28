@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-d2-few-samples-harness",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "d2_absolute_error_score, d2_brier_score and d2_log_loss_score are documented to return NaN for fewer than two samples; repetition with weights 0 or 2 changes the sample count across that threshold. Harness now requires two samples on both sides.",
+  "found_by": "scripts/cases_scikit_learn.py regression/score_metric_weights_equal_repetition",
+  "round": 2
+}

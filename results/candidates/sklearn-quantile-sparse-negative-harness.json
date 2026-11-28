@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-quantile-sparse-negative-harness",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "QuantileTransformer rejects negative sparse input by design ('only accepts non-negative sparse matrices').",
+  "found_by": "scripts/cases_scikit_learn.py transformer_sparse_equals_dense",
+  "round": 2
+}

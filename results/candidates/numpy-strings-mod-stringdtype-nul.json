@@ -1,0 +1,10 @@
+{
+  "id": "numpy-strings-mod-stringdtype-nul",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "fixed on main",
+  "detail": "np.strings.mod(StringDType ['%s'], 'x\\x00') drops the trailing NUL ('x') on 2.5.5 and on the 24 November nightly, because the result goes through a fixed-width str_ array. Main changed mod to produce StringDType directly in PR #33364 (merged 26 November 2026), after the nightly. Fixed on main by source reading.",
+  "found_by": "scripts/cases_numpy_strings2.py mod_matches_percent (release and dev)",
+  "searches": "results/searches/numpy-strings-mod-stringdtype-nul.json",
+  "round": 2
+}

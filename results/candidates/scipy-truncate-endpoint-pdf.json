@@ -1,0 +1,9 @@
+{
+  "id": "scipy-truncate-endpoint-pdf",
+  "library": "scipy",
+  "status": "uncertain",
+  "detail": "stats.truncate(Normal(), 1, 2).pdf(1.0) is 0 although mode() is 1.0 and support() is [1, 2]; endpoint inclusion is inherited from the untruncated variable. Convention question, and main checked by source only.",
+  "found_by": "scripts/cases_scipy.py transformed_distributions_match_reference (release and dev)",
+  "searches": "results/searches/scipy-truncate-endpoint-pdf.json",
+  "round": 2
+}

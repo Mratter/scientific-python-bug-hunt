@@ -1,0 +1,9 @@
+{
+  "id": "numpy-isin-table-int8-range",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "by design (explicit error, not a wrong result)",
+  "detail": "np.isin(int8 [], int8 [-1, 127], kind='table') raises RuntimeError: the range ar2_max - ar2_min overflows the input dtype, and the code raises deliberately (range_safe_from_overflow). Not a wrong result.",
+  "found_by": "scripts/cases_numpy2x.py isin_kinds_match_membership (release and dev)",
+  "round": 2
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ordinalencoder-inverse-transform-mutates-input",
+  "library": "scikit-learn",
+  "status": "queued",
+  "detail": "OrdinalEncoder.inverse_transform overwrites the encoded missing value in the caller's array with the missing category's index (NaN or -1 becomes 2) because it assigns through a view.",
+  "found_by": "scripts/cases_scikit_learn2.py ordinal_roundtrip, then manual reduction",
+  "searches": [
+    "results/searches/sklearn-ordinal-inverse-mutates-input.json",
+    "results/searches/sklearn-ordinal-inverse-mutates-input-2.json"
+  ],
+  "round": 2
+}

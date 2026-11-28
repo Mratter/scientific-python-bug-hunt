@@ -1,0 +1,10 @@
+{
+  "id": "sklearn-single-sample-raw-values",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "already under upstream discussion",
+  "detail": "r2_score and d2_*_score with one sample and multioutput='raw_values' return a scalar NaN instead of an array of NaN. The single-sample behaviour of these metrics is the subject of open issue #11435 and open PRs #34754 and #34623.",
+  "found_by": "scripts/cases_scikit_learn.py regression_multioutput_matches_columns",
+  "searches": "results/searches/sklearn-single-sample-raw-values.json",
+  "round": 2
+}

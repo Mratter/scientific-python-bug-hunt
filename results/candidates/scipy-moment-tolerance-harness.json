@@ -1,0 +1,9 @@
+{
+  "id": "scipy-moment-tolerance-harness",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Normal kurtosis -8.9e-16 and Uniform skewness 1e-12 to 1e-9 against exact 0 failed an absolute tolerance of 1e-300 (then 1e-12). Floating-point noise at small locations; tolerance raised to 1e-9. The large-location version of the same computation is the queued uniform-central-moments-cancellation.",
+  "found_by": "scripts/cases_scipy.py new_distributions_match_old",
+  "round": 2
+}

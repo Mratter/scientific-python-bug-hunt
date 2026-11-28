@@ -1,0 +1,9 @@
+{
+  "id": "scipy-binomial-n0-pmf",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "fixed on dev",
+  "detail": "stats.Binomial(n=0, p=0.5).pmf(0) is nan on 1.18.1 and 1.0 on the 2.0.0.dev0 nightly.",
+  "found_by": "scripts/cases_scipy.py binomial_matches_old (release only)",
+  "round": 2
+}

@@ -1,0 +1,9 @@
+{
+  "id": "hinge-loss-binary-ignores-labels",
+  "library": "scikit-learn",
+  "status": "queued",
+  "detail": "hinge_loss binary branch fits LabelBinarizer on y_true only and ignores labels; a single-class y_true of +1 is scored as -1: hinge_loss([1, 1], [-1, 2], labels=[-1, 1]) = 1.5, should be 1.0.",
+  "found_by": "scripts/cases_scikit_learn.py score_metric_weights_equal_repetition (release and dev)",
+  "searches": "results/searches/sklearn-hinge-loss-single-class.json",
+  "round": 2
+}

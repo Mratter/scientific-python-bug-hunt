@@ -1,0 +1,10 @@
+{
+  "id": "sklearn-standardscaler-partial-fit-allnan",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "upstream duplicate",
+  "detail": "StandardScaler.partial_fit with a batch whose column is all NaN turns var_ (or mean_) into NaN; fit on the concatenation ignores the NaNs. Reported as scikit-learn#35070 (and #35143 for MinMaxScaler and MaxAbsScaler).",
+  "found_by": "scripts/cases_scikit_learn2.py partial_fit_equals_fit (release and dev)",
+  "searches": "results/searches/sklearn-standardscaler-partial-fit-allnan.json",
+  "round": 2
+}

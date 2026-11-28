@@ -1,0 +1,10 @@
+{
+  "id": "numpy-strings-translate-truncation",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "same root cause as a queued finding (merged into it)",
+  "detail": "np.strings.translate(np.array(['a']), {97: 'SS'}) returns ['S']: fixed-width output keeps the input itemsize, exactly as in strings-case-truncation. Added to that finding's repro and notes instead of counting it twice.",
+  "found_by": "scripts/cases_numpy_strings2.py translate_matches_str (release and dev)",
+  "searches": "results/searches/numpy-strings-translate-truncation.json",
+  "round": 2
+}

@@ -1,0 +1,10 @@
+{
+  "id": "sklearn-kbins-zero-weight-quantile",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "fixed on dev",
+  "detail": "KBinsDiscretizer(strategy='quantile') with weights [0, 0, 2] on [-2, -2, 0] gives bin_edges_ [0.] and n_bins_ 0 on 1.9.1 (an unusable fitted state). On the nightly it gives [0., 0.] and 1 bin, whose transform matches repetition; changed by #35368 ('Keep the top bin ... when quantiles tie at the max').",
+  "found_by": "scripts/cases_scikit_learn2.py kbins_weights_equal_repetition (release only)",
+  "searches": "results/searches/sklearn-kbins-zero-weight.json",
+  "round": 2
+}

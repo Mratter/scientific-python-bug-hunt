@@ -1,0 +1,9 @@
+{
+  "id": "numpy-strings-cast-nan-harness",
+  "library": "numpy",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Harness compared lists containing NaN with ==. Fixed with array_equal(equal_nan=True).",
+  "found_by": "scripts/cases_numpy_strings2.py cast_to_number_matches_python",
+  "round": 2
+}
