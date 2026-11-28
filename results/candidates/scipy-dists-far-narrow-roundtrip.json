@@ -1,0 +1,9 @@
+{
+  "id": "scipy-dists-far-narrow-roundtrip",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "floating-point noise (conditioning)",
+  "detail": "cdf(icdf(p)) and cdf at the support edge differ at loc=1e5, scale=0.01 by up to 1e-5 relative: x near 1e5 cannot be represented finer than 1.5e-11, which is 1.5e-9 in standardised units.",
+  "found_by": "scripts/cases_scipy_dists.py",
+  "round": 3
+}

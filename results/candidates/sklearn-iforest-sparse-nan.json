@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-iforest-sparse-nan",
+  "library": "scikit-learn",
+  "status": "uncertain",
+  "detail": "IsolationForest accepts NaN in sparse input (ensure_all_finite=False) and scores differently from dense; its trees refuse sparse NaN. No IsolationForest sentence promises NaN handling.",
+  "found_by": "scripts/cases_sklearn_sparse.py sparse:IsolationForest#0 (release and dev)",
+  "searches": "results/searches/sklearn-iforest-sparse-nan.json",
+  "round": 3
+}

@@ -1,0 +1,35 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "sklearn_mutation",
+  "at": "2026-11-28T05:17:07.467667+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "property": {
+    "event": "result",
+    "name": "mutation:OrdinalEncoder#0",
+    "kind": "grid",
+    "examples": 16,
+    "failures": [
+      {
+        "site": "cases_sklearn_mutation.py:66",
+        "first": [
+          "object",
+          "none"
+        ],
+        "minimal": [
+          "float_nan",
+          "bin"
+        ],
+        "error": [
+          "AssertionError",
+          "OrdinalEncoder#0.inverse_transform modified its input (float_nan, y=bin)"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "sklearn-sgd-family-sparse-intercept",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "documented behaviour",
+  "detail": "SGDClassifier/Regressor/OneClassSVM, Perceptron, PassiveAggressive* (and search CVs wrapping them) differ dense vs sparse because sparse intercept updates are scaled: sklearn/linear_model/_base.py SPARSE_INTERCEPT_DECAY = 0.01, 'For sparse data intercept updates are scaled by this decay factor'.",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "evidence": "results/runs/failures/sklearn_sparse-sparse_SGDClassifier#0-*.json",
+  "round": 3
+}

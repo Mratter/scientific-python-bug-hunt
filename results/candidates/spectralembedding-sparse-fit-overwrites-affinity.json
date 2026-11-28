@@ -1,0 +1,9 @@
+{
+  "id": "spectralembedding-sparse-fit-overwrites-affinity",
+  "library": "scikit-learn",
+  "status": "queued",
+  "detail": "SpectralEmbedding.fit on sparse input sets self.affinity = 'rbf', so get_params, clone and later dense fits change. Contradicts check_estimators_overwrite_params: 'Estimator %s should not change or mutate the parameter %s from %s to %s during fit.'",
+  "found_by": "scripts/cases_sklearn_sparse.py sparse:SpectralEmbedding#0, then reduced by hand",
+  "searches": "results/searches/sklearn-spectralembedding-affinity-overwrite.json",
+  "round": 3
+}

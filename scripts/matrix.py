@@ -14,6 +14,7 @@ import importlib
 import itertools
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -91,6 +92,20 @@ def run(target, track, suite, only, timeout):
         else:
             summary["error"] = stderr.strip().splitlines()[-10:]
     tag = suite + (f"-{only}" if only else "")
+    # Keep every failing property's output in its own timestamped file, so later reruns
+    # after harness fixes cannot overwrite the evidence behind a candidate.
+    stamp = summary["at"].replace(":", "").replace("-", "")[:15]
+    for prop in summary["properties"]:
+        if prop["failures"]:
+            safe = re.sub(r"[^A-Za-z0-9_.#()+-]", "_", prop["name"])[:120]  # ':' would make an NTFS stream
+            keep = ROOT / f"results/runs/failures/{suite}-{safe}-{track}-{stamp}.json"
+            keep.parent.mkdir(parents=True, exist_ok=True)
+            keep.write_text(json.dumps(dict(target=target, track=track, suite=suite, at=summary["at"],
+                                            environment_python=summary["environment"].get("python"),
+                                            versions={k: v for k, v in summary["environment"].get(
+                                                "packages", {}).items()
+                                                if k.lower() in ("numpy", "scipy", "scikit-learn")},
+                                            property=prop), indent=2) + "\n", encoding="utf-8")
     path = ROOT / f"results/runs/{tag}-{track}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.with_suffix(".tmp").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

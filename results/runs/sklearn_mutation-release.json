@@ -1,0 +1,2164 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "sklearn_mutation",
+  "only": null,
+  "at": "2026-11-28T05:17:07.467667+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "hypothesis": "6.135.0",
+      "joblib": "1.6.0",
+      "mpmath": "1.4.1",
+      "narwhals": "2.29.0",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "sortedcontainers": "2.4.0",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "mutation:ARDRegression#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:AdaBoostClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:AdaBoostRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:AdditiveChi2Sampler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:AffinityPropagation#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:AgglomerativeClustering#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BaggingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BaggingRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BayesianGaussianMixture#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BayesianRidge#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BernoulliNB#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BernoulliRBM#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Binarizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Birch#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:BisectingKMeans#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:CCA#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:CalibratedClassifierCV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:CategoricalNB#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ClassicalMDS#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ClassifierChain#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ColumnTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ComplementNB#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:CountVectorizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DBSCAN#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DecisionTreeClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DecisionTreeRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DictVectorizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DictionaryLearning#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DummyClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DummyClassifier#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:DummyRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ElasticNet#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ElasticNetCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:EllipticEnvelope#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:EmpiricalCovariance#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ExtraTreeClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ExtraTreeRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ExtraTreesClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ExtraTreesRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FactorAnalysis#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FastICA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FeatureAgglomeration#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FeatureHasher#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FeatureUnion#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FixedThresholdClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:FunctionTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GammaRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GaussianMixture#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GaussianNB#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GaussianProcessClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GaussianProcessRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GaussianRandomProjection#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GenericUnivariateSelect#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GradientBoostingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GradientBoostingRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GraphicalLasso#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GraphicalLassoCV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GridSearchCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GridSearchCV#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GridSearchCV#2",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:GridSearchCV#3",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HDBSCAN#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingGridSearchCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingGridSearchCV#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingGridSearchCV#2",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingGridSearchCV#3",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingRandomSearchCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingRandomSearchCV#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingRandomSearchCV#2",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HalvingRandomSearchCV#3",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HashingVectorizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HistGradientBoostingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HistGradientBoostingRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:HuberRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:IncrementalPCA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:IsolationForest#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Isomap#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:IsotonicRegression#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KBinsDiscretizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KMeans#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNNImputer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNeighborsClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNeighborsClassifier#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNeighborsRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNeighborsRegressor#1",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KNeighborsTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KernelCenterer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KernelDensity#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KernelPCA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:KernelRidge#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LabelBinarizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LabelEncoder#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LabelPropagation#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LabelSpreading#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Lars#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LarsCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Lasso#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LassoCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LassoLars#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LassoLarsCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LassoLarsIC#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LatentDirichletAllocation#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LedoitWolf#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LinearDiscriminantAnalysis#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LinearRegression#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LinearSVC#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LinearSVR#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LocalOutlierFactor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LocallyLinearEmbedding#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LogisticRegression#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:LogisticRegressionCV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MDS#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MLPClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MLPRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MaxAbsScaler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MeanShift#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MinCovDet#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MinMaxScaler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MiniBatchDictionaryLearning#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MiniBatchKMeans#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MiniBatchNMF#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MiniBatchSparsePCA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MissingIndicator#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiLabelBinarizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiOutputClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiOutputRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiTaskElasticNet#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiTaskElasticNetCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiTaskLasso#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultiTaskLassoCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:MultinomialNB#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NMF#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NearestCentroid#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NearestNeighbors#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NeighborhoodComponentsAnalysis#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Normalizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NuSVC#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:NuSVR#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Nystroem#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OAS#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OPTICS#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OneClassSVM#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OneHotEncoder#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OneVsOneClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OneVsRestClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OrdinalEncoder#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": [
+        {
+          "site": "cases_sklearn_mutation.py:66",
+          "first": [
+            "object",
+            "none"
+          ],
+          "minimal": [
+            "float_nan",
+            "bin"
+          ],
+          "error": [
+            "AssertionError",
+            "OrdinalEncoder#0.inverse_transform modified its input (float_nan, y=bin)"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "mutation:OrthogonalMatchingPursuit#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OrthogonalMatchingPursuitCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:OutputCodeClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PCA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PLSCanonical#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PLSRegression#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PLSSVD#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PassiveAggressiveClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PassiveAggressiveRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PatchExtractor#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Perceptron#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Pipeline#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Pipeline#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PoissonRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PolynomialCountSketch#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PolynomialFeatures#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:PowerTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:QuadraticDiscriminantAnalysis#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:QuantileRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:QuantileTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RANSACRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RBFSampler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RFE#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RFECV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RadiusNeighborsClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RadiusNeighborsRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RadiusNeighborsTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomForestClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomForestRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomTreesEmbedding#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomizedSearchCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomizedSearchCV#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomizedSearchCV#2",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RandomizedSearchCV#3",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RegressorChain#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:Ridge#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RidgeCV#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RidgeClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RidgeClassifierCV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:RobustScaler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SGDClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SGDOneClassSVM#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SGDRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SVC#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SVC#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SVR#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SVR#1",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectFdr#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectFpr#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectFromModel#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectFwe#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectKBest#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelectPercentile#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SelfTrainingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SequentialFeatureSelector#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:ShrunkCovariance#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SimpleImputer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SkewedChi2Sampler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SparseCoder#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SparsePCA#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SparseRandomProjection#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SpectralBiclustering#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SpectralClustering#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SpectralCoclustering#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SpectralEmbedding#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SplineTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:SplineTransformer#1",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:StackingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:StackingRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:StandardScaler#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TSNE#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TargetEncoder#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TfidfTransformer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TfidfVectorizer#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TheilSenRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TransformedTargetRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TruncatedSVD#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TunedThresholdClassifierCV#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:TweedieRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:VarianceThreshold#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:VotingClassifier#0",
+      "kind": "grid",
+      "examples": 16,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "mutation:VotingRegressor#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:accuracy_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:adjusted_mutual_info_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:adjusted_rand_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:auc",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:average_precision_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:balanced_accuracy_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:brier_score_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:calinski_harabasz_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:class_likelihood_ratios",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:classification_report",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:cohen_kappa_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:completeness_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:confusion_matrix",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:confusion_matrix_at_thresholds",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:consensus_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:coverage_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:d2_absolute_error_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:d2_brier_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:d2_log_loss_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:d2_pinball_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:d2_tweedie_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:davies_bouldin_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:dcg_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:det_curve",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:euclidean_distances",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:explained_variance_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:f1_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:fbeta_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:fowlkes_mallows_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:hamming_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:hinge_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:homogeneity_completeness_v_measure",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:homogeneity_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:jaccard_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:label_ranking_average_precision_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:label_ranking_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:log_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:matthews_corrcoef",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:max_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_absolute_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_absolute_percentage_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_gamma_deviance",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_pinball_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_poisson_deviance",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_squared_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_squared_log_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mean_tweedie_deviance",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:median_absolute_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:metric_at_thresholds",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:multilabel_confusion_matrix",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:mutual_info_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:nan_euclidean_distances",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:ndcg_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:normalized_mutual_info_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pair_confusion_matrix",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pairwise_distances",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pairwise_distances_argmin",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pairwise_distances_argmin_min",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pairwise_distances_chunked",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:pairwise_kernels",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:precision_recall_curve",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:precision_recall_fscore_support",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:precision_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:r2_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:rand_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:recall_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:roc_auc_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:roc_curve",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:root_mean_squared_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:root_mean_squared_log_error",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:silhouette_samples",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:silhouette_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:top_k_accuracy_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:v_measure_score",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_mutation:zero_one_loss",
+      "kind": "grid",
+      "examples": 26,
+      "failures": []
+    }
+  ]
+}

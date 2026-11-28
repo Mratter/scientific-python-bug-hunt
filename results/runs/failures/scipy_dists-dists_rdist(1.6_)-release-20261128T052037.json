@@ -1,0 +1,32 @@
+{
+  "target": "scipy",
+  "track": "release",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:20:37.795625+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:rdist(1.6,)",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:67",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "far_and_narrow"
+        ],
+        "error": [
+          "AssertionError",
+          "rdist(1.6,) far_and_narrow: cdf(icdf(p)) [1.00000916e-04 9.99999999e-02 5.00000000e-01 9.00000000e-01"
+        ]
+      }
+    ]
+  }
+}

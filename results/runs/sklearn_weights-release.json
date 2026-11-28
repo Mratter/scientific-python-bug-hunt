@@ -1,0 +1,675 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "sklearn_weights",
+  "only": null,
+  "at": "2026-11-28T05:18:06.338626+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "hypothesis": "6.135.0",
+      "joblib": "1.6.0",
+      "mpmath": "1.4.1",
+      "narwhals": "2.29.0",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "sortedcontainers": "2.4.0",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "weights:BayesianRidge#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:BernoulliNB#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:CategoricalNB#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ComplementNB#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DBSCAN#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DecisionTreeClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DecisionTreeRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DummyClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DummyClassifier#1",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:DummyRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ElasticNet#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ExtraTreeClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ExtraTreeRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ExtraTreesClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:ExtraTreesRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:GammaRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:GaussianNB#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:HuberRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:IsotonicRegression#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:KBinsDiscretizer#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:KernelRidge#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:Lasso#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:LinearRegression#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MLPClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MLPRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MultiOutputClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MultiOutputRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MultiTaskElasticNet#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MultiTaskLasso#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:MultinomialNB#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:PoissonRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:QuantileRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:Ridge#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:RidgeClassifier#0",
+      "kind": "grid",
+      "examples": 8,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:SplineTransformer#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:SplineTransformer#1",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:StandardScaler#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "weights:TweedieRegressor#0",
+      "kind": "grid",
+      "examples": 4,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:accuracy_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:average_precision_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:balanced_accuracy_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:brier_score_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:class_likelihood_ratios",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:classification_report",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:cohen_kappa_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:confusion_matrix",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:confusion_matrix_at_thresholds",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:coverage_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:d2_absolute_error_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:d2_brier_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:d2_log_loss_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:d2_pinball_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:d2_tweedie_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:dcg_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:det_curve",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:explained_variance_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:f1_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:fbeta_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:hamming_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:hinge_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": [
+        {
+          "site": "cases_sklearn_weights.py:156",
+          "first": [
+            "bin_scores",
+            "one_class_left"
+          ],
+          "minimal": [
+            "bin_labels",
+            "one_class_left"
+          ],
+          "error": [
+            "AssertionError",
+            "metrics.hinge_loss: weights array(0.66666667) != repetition array(1.33333333) (bin_labels, one_class_left)"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:jaccard_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:label_ranking_average_precision_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:label_ranking_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:log_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:matthews_corrcoef",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_absolute_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_absolute_percentage_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_gamma_deviance",
+      "kind": "grid",
+      "examples": 14,
+      "failures": [
+        {
+          "site": "cases_sklearn_weights.py:148",
+          "first": [
+            "bin_scores",
+            "one_class_left"
+          ],
+          "minimal": [
+            "bin_scores",
+            "one_class_left"
+          ],
+          "error": [
+            "AssertionError",
+            "metrics.mean_gamma_deviance raised ValueError with weights but not on repeated rows (bin_scores, one_class_left): Mean Tweedie deviance error with power=2 can only be used on strictly positive y and y_pred."
+          ]
+        }
+      ]
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_pinball_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_poisson_deviance",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_squared_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_squared_log_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:mean_tweedie_deviance",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:median_absolute_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:metric_at_thresholds",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:multilabel_confusion_matrix",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:ndcg_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:precision_recall_curve",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:precision_recall_fscore_support",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:precision_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:r2_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:recall_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:roc_auc_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:roc_curve",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:root_mean_squared_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:root_mean_squared_log_error",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:top_k_accuracy_score",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    },
+    {
+      "event": "result",
+      "name": "metric_weights:zero_one_loss",
+      "kind": "grid",
+      "examples": 14,
+      "failures": []
+    }
+  ]
+}

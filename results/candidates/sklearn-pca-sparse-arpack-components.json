@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-pca-sparse-arpack-components",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "documented behaviour",
+  "detail": "PCA on sparse input keeps min(n_samples, n_features) - 1 components (arpack); documented: 'n_components == min(n_samples, n_features) - 1'.",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "round": 3
+}

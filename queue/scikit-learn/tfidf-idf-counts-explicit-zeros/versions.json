@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-28T05:04:06.791682+00:00",
+  "repro": "queue\\scikit-learn\\tfidf-idf-counts-explicit-zeros\\repro.py",
+  "runs": [
+    {
+      "env": "scikit-learn-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.9.1 scipy 1.18.1 numpy 2.5.5",
+        "idf_ dense:                     [1.28768207 1.28768207]",
+        "idf_ CSR:                       [1.28768207 1.28768207]",
+        "idf_ CSR with stored zeros:     [1. 1.]",
+        "idf_ CSC with stored zeros:     [1. 1.]",
+        "expected (each term in 2 of 3 documents): 1.2876820724517808"
+      ],
+      "stderr_tail": [
+        "    assert np.allclose(idf_stored, idf_dense) and np.allclose(idf_stored_csc, idf_dense), \\",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: explicitly stored zeros are counted as term occurrences"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scikit-learn-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.10.dev0 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "idf_ dense:                     [1.28768207 1.28768207]",
+        "idf_ CSR:                       [1.28768207 1.28768207]",
+        "idf_ CSR with stored zeros:     [1. 1.]",
+        "idf_ CSC with stored zeros:     [1. 1.]",
+        "expected (each term in 2 of 3 documents): 1.2876820724517808"
+      ],
+      "stderr_tail": [
+        "    assert np.allclose(idf_stored, idf_dense) and np.allclose(idf_stored_csc, idf_dense), \\",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: explicitly stored zeros are counted as term occurrences"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

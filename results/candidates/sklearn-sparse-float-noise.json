@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-sparse-float-noise",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Birch transform (6e-8, float32 path), Nystroem normalization_ and RidgeClassifier decision_function (3e-16) differ dense vs sparse by rounding only; harness tolerance too tight for those code paths.",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "round": 3
+}

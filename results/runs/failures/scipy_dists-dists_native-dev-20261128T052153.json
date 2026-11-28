@@ -1,0 +1,58 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:21:53.161535+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:native",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:53",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "far_and_narrow"
+        ],
+        "error": [
+          "AssertionError",
+          "Uniform far_and_narrow: kurtosis 1.158968772988591e+20 < skewness**2 + 1 = 4.505418411133493e+24"
+        ]
+      },
+      {
+        "site": "cases_scipy_dists.py:81",
+        "first": [
+          "tiny_scale"
+        ],
+        "minimal": [
+          "tiny_scale"
+        ],
+        "error": [
+          "AssertionError",
+          "Uniform tiny_scale: logcdf array([-2.30258509e+01, -9.21034037e+00, -2.30258509e+00, -6.93147181e-01,"
+        ]
+      },
+      {
+        "site": "cases_scipy_dists.py:50",
+        "first": [
+          "far"
+        ],
+        "minimal": [
+          "far"
+        ],
+        "error": [
+          "AssertionError",
+          "Uniform far: 4th central moment -9044.0 < 0"
+        ]
+      }
+    ]
+  }
+}

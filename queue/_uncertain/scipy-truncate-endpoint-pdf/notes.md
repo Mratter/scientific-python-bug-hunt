@@ -25,3 +25,13 @@ What is missing before it can be queued:
 Suggested direction if filed: make TruncatedDistribution's finite bounds inclusive.
 
 Found by scripts/cases_scipy.py::transformed_distributions_match_reference.
+
+## Round three
+
+No documentation or source comment settles the convention, so this stays uncertain. The
+round-three suite found the opposite choice elsewhere in the same infrastructure:
+`make_distribution(stats.powerlaw)` returns `inf` at its lower bound and
+`make_distribution(stats.truncpareto)` a positive density at its upper bound, where the old
+objects return 0. Endpoint inclusion is therefore inherited per distribution, not chosen
+consistently, which strengthens the consistency argument but does not prove which value
+is intended.

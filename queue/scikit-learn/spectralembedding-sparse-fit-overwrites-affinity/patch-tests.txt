@@ -1,0 +1,16 @@
+== unpatched code, patched test
+=========================== short test summary info ===========================
+FAILED sklearn/manifold/tests/test_spectral_embedding.py::test_spectral_embedding_sparse_fallback_keeps_affinity[csr_matrix]
+FAILED sklearn/manifold/tests/test_spectral_embedding.py::test_spectral_embedding_sparse_fallback_keeps_affinity[csr_array]
+2 failed, 58 deselected, 4 warnings in 1.16s
+== patched: sklearn/manifold/tests/test_spectral_embedding.py
+78 passed, 19 skipped, 1807 warnings in 2.38s
+== patched: test_common -k SpectralEmbedding
+41 passed, 4 skipped, 13813 deselected, 383 warnings in 3.76s
+== patched: repro.py
+python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f
+affinity before fit:           nearest_neighbors
+affinity after a sparse fit:   nearest_neighbors
+dense refit equals a fresh dense fit: True
+clone() of it now has affinity: nearest_neighbors
+exit 0

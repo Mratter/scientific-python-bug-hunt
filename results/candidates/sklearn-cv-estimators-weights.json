@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-cv-estimators-weights",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "CalibratedClassifierCV, ElasticNetCV, LassoCV, LogisticRegressionCV, RidgeClassifierCV: repeating rows changes the cross-validation folds (or leave-one-out), so weights cannot equal repetition. Excluded from the suite.",
+  "found_by": "scripts/cases_sklearn_weights.py (first run)",
+  "round": 3
+}

@@ -1,0 +1,45 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:21:53.161535+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:powerlaw(0.6591133289905851,)",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:67",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "far_and_narrow"
+        ],
+        "error": [
+          "AssertionError",
+          "powerlaw(0.6591133289905851,) far_and_narrow: cdf(icdf(p)) [1.00048173e-04 1.00000001e-01 5.00000000e-01 9.00000000e-01"
+        ]
+      },
+      {
+        "site": "cases_scipy_dists.py:81",
+        "first": [
+          "far"
+        ],
+        "minimal": [
+          "far"
+        ],
+        "error": [
+          "AssertionError",
+          "powerlaw(0.6591133289905851,) far: pdf array([        inf, 77.21811064,  2.16845225,  0.94329977,  0.6960259 ,"
+        ]
+      }
+    ]
+  }
+}

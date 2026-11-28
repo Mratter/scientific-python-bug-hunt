@@ -1,0 +1,728 @@
+{
+  "target": "scikit-learn",
+  "suite": "sklearn_sparse",
+  "only": null,
+  "at": "2026-11-28T05:18:02.766546+00:00",
+  "versions": {
+    "release": "1.9.1",
+    "dev": "1.10.dev0"
+  },
+  "properties": [
+    "sparse:AdaBoostClassifier#0",
+    "sparse:AdaBoostRegressor#0",
+    "sparse:AdditiveChi2Sampler#0",
+    "sparse:AffinityPropagation#0",
+    "sparse:BaggingClassifier#0",
+    "sparse:BaggingRegressor#0",
+    "sparse:BernoulliNB#0",
+    "sparse:BernoulliRBM#0",
+    "sparse:Binarizer#0",
+    "sparse:Birch#0",
+    "sparse:BisectingKMeans#0",
+    "sparse:CalibratedClassifierCV#0",
+    "sparse:CalibratedClassifierCV#1",
+    "sparse:ClassifierChain#0",
+    "sparse:ComplementNB#0",
+    "sparse:DBSCAN#0",
+    "sparse:DecisionTreeClassifier#0",
+    "sparse:DecisionTreeRegressor#0",
+    "sparse:DummyClassifier#0",
+    "sparse:DummyClassifier#1",
+    "sparse:DummyRegressor#0",
+    "sparse:ElasticNet#0",
+    "sparse:ElasticNetCV#0",
+    "sparse:ExtraTreeClassifier#0",
+    "sparse:ExtraTreeRegressor#0",
+    "sparse:ExtraTreesClassifier#0",
+    "sparse:ExtraTreesRegressor#0",
+    "sparse:FixedThresholdClassifier#0",
+    "sparse:FunctionTransformer#0",
+    "sparse:GammaRegressor#0",
+    "sparse:GaussianRandomProjection#0",
+    "sparse:GenericUnivariateSelect#0",
+    "sparse:GradientBoostingClassifier#0",
+    "sparse:GradientBoostingRegressor#0",
+    "sparse:GridSearchCV#0",
+    "sparse:GridSearchCV#1",
+    "sparse:GridSearchCV#2",
+    "sparse:GridSearchCV#3",
+    "sparse:HDBSCAN#0",
+    "sparse:HalvingGridSearchCV#0",
+    "sparse:HalvingGridSearchCV#1",
+    "sparse:HalvingGridSearchCV#2",
+    "sparse:HalvingGridSearchCV#3",
+    "sparse:HalvingRandomSearchCV#0",
+    "sparse:HalvingRandomSearchCV#1",
+    "sparse:HalvingRandomSearchCV#2",
+    "sparse:HalvingRandomSearchCV#3",
+    "sparse:HuberRegressor#0",
+    "sparse:IncrementalPCA#0",
+    "sparse:IsolationForest#0",
+    "sparse:Isomap#0",
+    "sparse:KMeans#0",
+    "sparse:KNeighborsClassifier#0",
+    "sparse:KNeighborsClassifier#1",
+    "sparse:KNeighborsRegressor#0",
+    "sparse:KNeighborsRegressor#1",
+    "sparse:KNeighborsTransformer#0",
+    "sparse:KernelPCA#0",
+    "sparse:KernelRidge#0",
+    "sparse:LabelPropagation#0",
+    "sparse:LabelSpreading#0",
+    "sparse:Lasso#0",
+    "sparse:LassoCV#0",
+    "sparse:LatentDirichletAllocation#0",
+    "sparse:LinearRegression#0",
+    "sparse:LinearSVC#0",
+    "sparse:LinearSVR#0",
+    "sparse:LocalOutlierFactor#0",
+    "sparse:LogisticRegression#0",
+    "sparse:LogisticRegressionCV#0",
+    "sparse:MLPClassifier#0",
+    "sparse:MLPRegressor#0",
+    "sparse:MaxAbsScaler#0",
+    "sparse:MiniBatchKMeans#0",
+    "sparse:MiniBatchNMF#0",
+    "sparse:MissingIndicator#0",
+    "sparse:MultiOutputClassifier#0",
+    "sparse:MultiOutputRegressor#0",
+    "sparse:MultiTaskElasticNet#0",
+    "sparse:MultiTaskElasticNetCV#0",
+    "sparse:MultiTaskLasso#0",
+    "sparse:MultiTaskLassoCV#0",
+    "sparse:MultinomialNB#0",
+    "sparse:NMF#0",
+    "sparse:NearestCentroid#0",
+    "sparse:NearestNeighbors#0",
+    "sparse:Normalizer#0",
+    "sparse:NuSVC#0",
+    "sparse:NuSVR#0",
+    "sparse:Nystroem#0",
+    "sparse:OneClassSVM#0",
+    "sparse:OneVsOneClassifier#0",
+    "sparse:OneVsRestClassifier#0",
+    "sparse:OutputCodeClassifier#0",
+    "sparse:PCA#0",
+    "sparse:PassiveAggressiveClassifier#0",
+    "sparse:PassiveAggressiveRegressor#0",
+    "sparse:Perceptron#0",
+    "sparse:PoissonRegressor#0",
+    "sparse:PolynomialCountSketch#0",
+    "sparse:PolynomialFeatures#0",
+    "sparse:QuantileRegressor#0",
+    "sparse:QuantileTransformer#0",
+    "sparse:RANSACRegressor#0",
+    "sparse:RBFSampler#0",
+    "sparse:RFE#0",
+    "sparse:RFECV#0",
+    "sparse:RadiusNeighborsClassifier#0",
+    "sparse:RadiusNeighborsRegressor#0",
+    "sparse:RadiusNeighborsTransformer#0",
+    "sparse:RandomForestClassifier#0",
+    "sparse:RandomForestRegressor#0",
+    "sparse:RandomTreesEmbedding#0",
+    "sparse:RandomizedSearchCV#0",
+    "sparse:RandomizedSearchCV#1",
+    "sparse:RandomizedSearchCV#2",
+    "sparse:RandomizedSearchCV#3",
+    "sparse:RegressorChain#0",
+    "sparse:Ridge#0",
+    "sparse:RidgeCV#0",
+    "sparse:RidgeClassifier#0",
+    "sparse:RidgeClassifierCV#0",
+    "sparse:SGDClassifier#0",
+    "sparse:SGDOneClassSVM#0",
+    "sparse:SGDRegressor#0",
+    "sparse:SVC#0",
+    "sparse:SVR#0",
+    "sparse:SelectFdr#0",
+    "sparse:SelectFpr#0",
+    "sparse:SelectFromModel#0",
+    "sparse:SelectFwe#0",
+    "sparse:SelectKBest#0",
+    "sparse:SelectPercentile#0",
+    "sparse:SelfTrainingClassifier#0",
+    "sparse:SequentialFeatureSelector#0",
+    "sparse:SimpleImputer#0",
+    "sparse:SparseRandomProjection#0",
+    "sparse:SpectralBiclustering#0",
+    "sparse:SpectralClustering#0",
+    "sparse:SpectralCoclustering#0",
+    "sparse:SpectralEmbedding#0",
+    "sparse:StackingClassifier#0",
+    "sparse:StackingRegressor#0",
+    "sparse:TSNE#0",
+    "sparse:TfidfTransformer#0",
+    "sparse:TransformedTargetRegressor#0",
+    "sparse:TruncatedSVD#0",
+    "sparse:TunedThresholdClassifierCV#0",
+    "sparse:TweedieRegressor#0",
+    "sparse:VarianceThreshold#0",
+    "sparse:VotingClassifier#0",
+    "sparse:VotingRegressor#0"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "sparse:BaggingRegressor#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:BaggingRegressor#0",
+      "error": [
+        "AssertionError",
+        "BaggingRegressor#0 predict (zero_col, csc, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csc",
+          "reg"
+        ],
+        "dev": [
+          "zero_col",
+          "csc",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:Birch#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:Birch#0",
+      "error": [
+        "AssertionError",
+        "Birch#0 transform (positive, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:GradientBoostingClassifier#0 | AssertionError | cases_sklearn_sparse.py:60",
+      "both": true,
+      "property": "sparse:GradientBoostingClassifier#0",
+      "error": [
+        "AssertionError",
+        "GradientBoostingClassifier#0 attr estimators_ (zero_col, csr, y=bin)"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:GradientBoostingClassifier#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:GradientBoostingClassifier#0",
+      "error": [
+        "AssertionError",
+        "GradientBoostingClassifier#0 predict_proba (positive, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "dev": [
+          "positive",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:GradientBoostingRegressor#0 | AssertionError | cases_sklearn_sparse.py:60",
+      "both": true,
+      "property": "sparse:GradientBoostingRegressor#0",
+      "error": [
+        "AssertionError",
+        "GradientBoostingRegressor#0 attr estimators_ (zero_col, csr, y=reg)"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:GridSearchCV#2 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:GridSearchCV#2",
+      "error": [
+        "AssertionError",
+        "GridSearchCV#2 predict (positive, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:GridSearchCV#3 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:GridSearchCV#3",
+      "error": [
+        "AssertionError",
+        "GridSearchCV#3 predict_proba (positive, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:HalvingGridSearchCV#2 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:HalvingGridSearchCV#2",
+      "error": [
+        "AssertionError",
+        "HalvingGridSearchCV#2 predict (positive, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:HalvingGridSearchCV#3 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:HalvingGridSearchCV#3",
+      "error": [
+        "AssertionError",
+        "HalvingGridSearchCV#3 predict_proba (positive, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:HalvingRandomSearchCV#2 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:HalvingRandomSearchCV#2",
+      "error": [
+        "AssertionError",
+        "HalvingRandomSearchCV#2 predict (positive, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:HalvingRandomSearchCV#3 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:HalvingRandomSearchCV#3",
+      "error": [
+        "AssertionError",
+        "HalvingRandomSearchCV#3 predict (positive, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:IsolationForest#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:IsolationForest#0",
+      "error": [
+        "AssertionError",
+        "IsolationForest#0 predict (nan_only_col, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "nan_only_col",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "nan_only_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:KNeighborsTransformer#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:KNeighborsTransformer#0",
+      "error": [
+        "AssertionError",
+        "KNeighborsTransformer#0 transform (single_col, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "single_col",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:LinearRegression#0 | AssertionError | cases_sklearn_sparse.py:110",
+      "both": true,
+      "property": "sparse:LinearRegression#0",
+      "error": [
+        "AssertionError",
+        "LinearRegression#0: fitted attributes only on dense: ['attr singular_'] (zero_col, csr)"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:Nystroem#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:Nystroem#0",
+      "error": [
+        "AssertionError",
+        "Nystroem#0 attr normalization_ (zero_col, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "dev": [
+          "zero_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:PCA#0 | AssertionError | cases_sklearn_sparse.py:63",
+      "both": true,
+      "property": "sparse:PCA#0",
+      "error": [
+        "AssertionError",
+        "PCA#0 transform (zero_col, csr, y=none): shape (14, 4) dense vs (14, 3) sparse"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:PassiveAggressiveClassifier#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:PassiveAggressiveClassifier#0",
+      "error": [
+        "AssertionError",
+        "PassiveAggressiveClassifier#0 predict (zero_col, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:PassiveAggressiveRegressor#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:PassiveAggressiveRegressor#0",
+      "error": [
+        "AssertionError",
+        "PassiveAggressiveRegressor#0 predict (zero_col, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:Perceptron#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:Perceptron#0",
+      "error": [
+        "AssertionError",
+        "Perceptron#0 decision_function (zero_col, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:RandomForestRegressor#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:RandomForestRegressor#0",
+      "error": [
+        "AssertionError",
+        "RandomForestRegressor#0 predict (positive, csc, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csc",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:RandomizedSearchCV#2 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:RandomizedSearchCV#2",
+      "error": [
+        "AssertionError",
+        "RandomizedSearchCV#2 predict (positive, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:RandomizedSearchCV#3 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:RandomizedSearchCV#3",
+      "error": [
+        "AssertionError",
+        "RandomizedSearchCV#3 predict_proba (positive, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "positive",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:SGDClassifier#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:SGDClassifier#0",
+      "error": [
+        "AssertionError",
+        "SGDClassifier#0 predict (zero_col, csr, y=bin): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "bin"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "bin"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:SGDOneClassSVM#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:SGDOneClassSVM#0",
+      "error": [
+        "AssertionError",
+        "SGDOneClassSVM#0 predict (zero_col, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:SGDRegressor#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:SGDRegressor#0",
+      "error": [
+        "AssertionError",
+        "SGDRegressor#0 predict (zero_col, csr, y=reg): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "reg"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "reg"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:SpectralBiclustering#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": false,
+      "property": "sparse:SpectralBiclustering#0",
+      "error": [
+        "AssertionError",
+        "SpectralBiclustering#0 attr row_labels_ (positive, csc, y=none): values differ"
+      ],
+      "tracks": {
+        "dev": [
+          "positive",
+          "csc",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:SpectralEmbedding#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:SpectralEmbedding#0",
+      "error": [
+        "AssertionError",
+        "SpectralEmbedding#0 attr affinity_matrix_ (zero_col, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "zero_col",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "zero_col",
+          "csr",
+          "none"
+        ]
+      }
+    },
+    {
+      "signature": "sparse:TfidfTransformer#0 | AssertionError | cases_sklearn_sparse.py:65",
+      "both": true,
+      "property": "sparse:TfidfTransformer#0",
+      "error": [
+        "AssertionError",
+        "TfidfTransformer#0 transform (explicit_zeros, csr, y=none): values differ"
+      ],
+      "tracks": {
+        "release": [
+          "explicit_zeros",
+          "csr",
+          "none"
+        ],
+        "dev": [
+          "explicit_zeros",
+          "csr",
+          "none"
+        ]
+      }
+    }
+  ]
+}

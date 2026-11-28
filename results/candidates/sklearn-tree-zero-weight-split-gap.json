@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-tree-zero-weight-split-gap",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "DecisionTreeRegressor predictions differ only on zero-weight rows, which lie inside a split gap whose threshold (a midpoint) depends on which rows exist. Suite now predicts on weighted rows only.",
+  "found_by": "scripts/cases_sklearn_weights.py (first run)",
+  "round": 3
+}

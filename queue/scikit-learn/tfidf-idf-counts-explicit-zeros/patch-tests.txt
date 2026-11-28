@@ -1,0 +1,19 @@
+== unpatched code, patched test
+=========================== short test summary info ===========================
+FAILED sklearn/feature_extraction/tests/test_text.py::test_tfidf_transformer_idf_ignores_explicit_zeros[csc_matrix]
+FAILED sklearn/feature_extraction/tests/test_text.py::test_tfidf_transformer_idf_ignores_explicit_zeros[csc_array]
+FAILED sklearn/feature_extraction/tests/test_text.py::test_tfidf_transformer_idf_ignores_explicit_zeros[csr_matrix]
+FAILED sklearn/feature_extraction/tests/test_text.py::test_tfidf_transformer_idf_ignores_explicit_zeros[csr_array]
+4 failed, 131 deselected, 5 warnings in 1.10s
+== patched: sklearn/feature_extraction/tests/
+195 passed, 17 skipped, 1122 warnings in 3.12s
+== patched: test_common -k Tfidf or CountVectorizer
+54 passed, 16 skipped, 13788 deselected, 79 warnings in 3.65s
+== patched: repro.py
+python 3.12.13 sklearn 1.10.dev0 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f
+idf_ dense:                     [1.28768207 1.28768207]
+idf_ CSR:                       [1.28768207 1.28768207]
+idf_ CSR with stored zeros:     [1.28768207 1.28768207]
+idf_ CSC with stored zeros:     [1.28768207 1.28768207]
+expected (each term in 2 of 3 documents): 1.2876820724517808
+exit 0

@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-extratrees-weights-random",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "ExtraTreesRegressor draws random thresholds whose sequence depends on the number of rows; weights and repetition are not expected to match.",
+  "found_by": "scripts/cases_sklearn_weights.py (first run)",
+  "round": 3
+}

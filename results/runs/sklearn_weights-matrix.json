@@ -1,0 +1,145 @@
+{
+  "target": "scikit-learn",
+  "suite": "sklearn_weights",
+  "only": null,
+  "at": "2026-11-28T05:18:09.967879+00:00",
+  "versions": {
+    "release": "1.9.1",
+    "dev": "1.10.dev0"
+  },
+  "properties": [
+    "metric_weights:accuracy_score",
+    "metric_weights:average_precision_score",
+    "metric_weights:balanced_accuracy_score",
+    "metric_weights:brier_score_loss",
+    "metric_weights:class_likelihood_ratios",
+    "metric_weights:classification_report",
+    "metric_weights:cohen_kappa_score",
+    "metric_weights:confusion_matrix",
+    "metric_weights:confusion_matrix_at_thresholds",
+    "metric_weights:coverage_error",
+    "metric_weights:d2_absolute_error_score",
+    "metric_weights:d2_brier_score",
+    "metric_weights:d2_log_loss_score",
+    "metric_weights:d2_pinball_score",
+    "metric_weights:d2_tweedie_score",
+    "metric_weights:dcg_score",
+    "metric_weights:det_curve",
+    "metric_weights:explained_variance_score",
+    "metric_weights:f1_score",
+    "metric_weights:fbeta_score",
+    "metric_weights:hamming_loss",
+    "metric_weights:hinge_loss",
+    "metric_weights:jaccard_score",
+    "metric_weights:label_ranking_average_precision_score",
+    "metric_weights:label_ranking_loss",
+    "metric_weights:log_loss",
+    "metric_weights:matthews_corrcoef",
+    "metric_weights:mean_absolute_error",
+    "metric_weights:mean_absolute_percentage_error",
+    "metric_weights:mean_gamma_deviance",
+    "metric_weights:mean_pinball_loss",
+    "metric_weights:mean_poisson_deviance",
+    "metric_weights:mean_squared_error",
+    "metric_weights:mean_squared_log_error",
+    "metric_weights:mean_tweedie_deviance",
+    "metric_weights:median_absolute_error",
+    "metric_weights:metric_at_thresholds",
+    "metric_weights:multilabel_confusion_matrix",
+    "metric_weights:ndcg_score",
+    "metric_weights:precision_recall_curve",
+    "metric_weights:precision_recall_fscore_support",
+    "metric_weights:precision_score",
+    "metric_weights:r2_score",
+    "metric_weights:recall_score",
+    "metric_weights:roc_auc_score",
+    "metric_weights:roc_curve",
+    "metric_weights:root_mean_squared_error",
+    "metric_weights:root_mean_squared_log_error",
+    "metric_weights:top_k_accuracy_score",
+    "metric_weights:zero_one_loss",
+    "weights:BayesianRidge#0",
+    "weights:BernoulliNB#0",
+    "weights:CategoricalNB#0",
+    "weights:ComplementNB#0",
+    "weights:DBSCAN#0",
+    "weights:DecisionTreeClassifier#0",
+    "weights:DecisionTreeRegressor#0",
+    "weights:DummyClassifier#0",
+    "weights:DummyClassifier#1",
+    "weights:DummyRegressor#0",
+    "weights:ElasticNet#0",
+    "weights:ExtraTreeClassifier#0",
+    "weights:ExtraTreeRegressor#0",
+    "weights:ExtraTreesClassifier#0",
+    "weights:ExtraTreesRegressor#0",
+    "weights:GammaRegressor#0",
+    "weights:GaussianNB#0",
+    "weights:HuberRegressor#0",
+    "weights:IsotonicRegression#0",
+    "weights:KBinsDiscretizer#0",
+    "weights:KernelRidge#0",
+    "weights:Lasso#0",
+    "weights:LinearRegression#0",
+    "weights:MLPClassifier#0",
+    "weights:MLPRegressor#0",
+    "weights:MultiOutputClassifier#0",
+    "weights:MultiOutputRegressor#0",
+    "weights:MultiTaskElasticNet#0",
+    "weights:MultiTaskLasso#0",
+    "weights:MultinomialNB#0",
+    "weights:PoissonRegressor#0",
+    "weights:QuantileRegressor#0",
+    "weights:QuantileTransformer#0",
+    "weights:Ridge#0",
+    "weights:RidgeClassifier#0",
+    "weights:SplineTransformer#0",
+    "weights:SplineTransformer#1",
+    "weights:StandardScaler#0",
+    "weights:TweedieRegressor#0"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "metric_weights:hinge_loss | AssertionError | cases_sklearn_weights.py:156",
+      "both": true,
+      "property": "metric_weights:hinge_loss",
+      "error": [
+        "AssertionError",
+        "metrics.hinge_loss: weights array(0.66666667) != repetition array(1.33333333) (bin_labels, one_class_left)"
+      ],
+      "tracks": {
+        "release": [
+          "bin_labels",
+          "one_class_left"
+        ],
+        "dev": [
+          "bin_labels",
+          "one_class_left"
+        ]
+      }
+    },
+    {
+      "signature": "metric_weights:mean_gamma_deviance | AssertionError | cases_sklearn_weights.py:148",
+      "both": true,
+      "property": "metric_weights:mean_gamma_deviance",
+      "error": [
+        "AssertionError",
+        "metrics.mean_gamma_deviance raised ValueError with weights but not on repeated rows (bin_scores, one_class_left): Mean Tweedie deviance error with power=2 can only be used on strictly positive y and y_pred."
+      ],
+      "tracks": {
+        "release": [
+          "bin_scores",
+          "one_class_left"
+        ],
+        "dev": [
+          "bin_scores",
+          "one_class_left"
+        ]
+      }
+    }
+  ]
+}

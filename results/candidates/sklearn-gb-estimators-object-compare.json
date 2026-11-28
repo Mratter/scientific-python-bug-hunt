@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-gb-estimators-object-compare",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "Harness compared GradientBoosting estimators_ (object arrays of tree objects) with ==, which compares identity.",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "round": 3
+}

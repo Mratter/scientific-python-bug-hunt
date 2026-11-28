@@ -1,0 +1,9 @@
+{
+  "id": "scipy-ksone-moment-quadrature",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "within tolerance",
+  "detail": "ksone(1000) mean differs between new (0.0196516088) and old (0.0196516003) by 4e-7; an independent quad of the sf gives 0.0196516065, so the new value is the closer one.",
+  "found_by": "scripts/cases_scipy_dists.py",
+  "round": 3
+}

@@ -1,0 +1,835 @@
+{
+  "target": "scipy",
+  "suite": "scipy_dists",
+  "only": null,
+  "at": "2026-11-28T05:21:53.208675+00:00",
+  "versions": {
+    "release": "1.18.1",
+    "dev": "2.0.0.dev0"
+  },
+  "properties": [
+    "dists:alpha(3.570477051665046,)",
+    "dists:anglit()",
+    "dists:arcsine()",
+    "dists:argus(1.0,)",
+    "dists:beta(2.3098496451481823, 0.6268795430096368)",
+    "dists:betaprime(5, 6)",
+    "dists:bradford(0.29891359763170633,)",
+    "dists:burr(10.5, 4.3)",
+    "dists:burr12(10, 4)",
+    "dists:cauchy()",
+    "dists:chi(78,)",
+    "dists:chi2(55,)",
+    "dists:cosine()",
+    "dists:crystalball(2.0, 3.0)",
+    "dists:dgamma(1.1023326088288166,)",
+    "dists:dpareto_lognorm(3, 1.2, 1.5, 2)",
+    "dists:dweibull(2.0685080649914673,)",
+    "dists:erlang(10,)",
+    "dists:expon()",
+    "dists:exponnorm(1.5,)",
+    "dists:exponpow(2.697119160358469,)",
+    "dists:exponweib(2.8923945291034436, 1.9505288745913174)",
+    "dists:f(29, 18)",
+    "dists:fatiguelife(29,)",
+    "dists:fisk(3.085754862225318,)",
+    "dists:foldcauchy(4.716467345583189,)",
+    "dists:foldnorm(1.952125337355587,)",
+    "dists:gamma(1.9932305483800778,)",
+    "dists:gausshyper(13.7637716041307, 3.118963664868143, 2.514598035018302, 5.1811649903971615)",
+    "dists:genexpon(9.13259764654189, 16.23195660059063, 3.2819552690843983)",
+    "dists:genextreme(-0.1,)",
+    "dists:gengamma(4.4162385429431925, -3.119309167924276)",
+    "dists:gengamma(4.4162385429431925, 3.119309167924276)",
+    "dists:genhalflogistic(0.7727472780992932,)",
+    "dists:genlogistic(0.41192440799679475,)",
+    "dists:gennorm(1.2988442399460265,)",
+    "dists:genpareto(0.1,)",
+    "dists:gibrat()",
+    "dists:gompertz(0.9474371307510525,)",
+    "dists:gumbel_l()",
+    "dists:gumbel_r()",
+    "dists:halfcauchy()",
+    "dists:halfgennorm(0.6748054997000371,)",
+    "dists:halflogistic()",
+    "dists:halfnorm()",
+    "dists:hypsecant()",
+    "dists:invgamma(4.066899613699307,)",
+    "dists:invgauss(0.14546264555347513,)",
+    "dists:invweibull(10.58,)",
+    "dists:johnsonsb(4.317267509914106, 3.1837781130785063)",
+    "dists:johnsonsu(2.554395574161155, 2.2482281679651965)",
+    "dists:kappa3(1.0,)",
+    "dists:ksone(1000,)",
+    "dists:kstwobign()",
+    "dists:landau()",
+    "dists:laplace()",
+    "dists:laplace_asymmetric(2,)",
+    "dists:levy()",
+    "dists:levy_l()",
+    "dists:loggamma(0.4141193182605212,)",
+    "dists:logistic()",
+    "dists:loglaplace(3.2505926592051435,)",
+    "dists:lognorm(0.9536822696057533,)",
+    "dists:loguniform(0.01, 1.25)",
+    "dists:lomax(1.8771398388773268,)",
+    "dists:maxwell()",
+    "dists:mielke(10.4, 4.6)",
+    "dists:moyal()",
+    "dists:nakagami(4.967379486666624,)",
+    "dists:native",
+    "dists:ncf(27, 27, 0.41578441799226107)",
+    "dists:nct(14, 0.24045031331198066)",
+    "dists:ncx2(21, 1.0560465975116415)",
+    "dists:norm()",
+    "dists:pareto(2.621716532144454,)",
+    "dists:pearson3(-2,)",
+    "dists:pearson3(0.1,)",
+    "dists:powerlaw(0.6591133289905851,)",
+    "dists:powerlaw(1.659113328990585,)",
+    "dists:powerlognorm(2.1413923530064087, 0.44639540782048337)",
+    "dists:powernorm(4.445365225459078,)",
+    "dists:rayleigh()",
+    "dists:rdist(1.6,)",
+    "dists:recipinvgauss(0.6300426780936912,)",
+    "dists:reciprocal(0.01, 1.25)",
+    "dists:rel_breitwigner(36.545206797050334,)",
+    "dists:rice(0.7749725210111873,)",
+    "dists:semicircular()",
+    "dists:skewcauchy(0.5,)",
+    "dists:skewnorm(4.0,)",
+    "dists:t(2.7433514990818093,)",
+    "dists:trapezoid(0.2, 0.8)",
+    "dists:triang(0.15785029824528218,)",
+    "dists:truncexpon(4.690772545681048,)",
+    "dists:truncnorm(-1.0978730080013919, 2.730675410903198)",
+    "dists:truncnorm(0.1, 2.0)",
+    "dists:truncpareto(-2, 5)",
+    "dists:truncpareto(1.8, 5.3)",
+    "dists:truncpareto(2, 5)",
+    "dists:truncweibull_min(2.5, 0.25, 1.75)",
+    "dists:tukeylambda(3.1321477856738267,)",
+    "dists:uniform()",
+    "dists:wald()",
+    "dists:weibull_max(2.8687961709100187,)",
+    "dists:weibull_min(1.7866166930421596,)",
+    "dists:wrapcauchy(0.031071279018614728,)"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "dists:anglit() | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:anglit()",
+      "error": [
+        "AssertionError",
+        "anglit() far_and_narrow: logcdf array([-2.30257831e+01, -9.21034038e+00, -2.30258509e+00, -6.93147181e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:arcsine() | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:arcsine()",
+      "error": [
+        "AssertionError",
+        "arcsine() far: cdf(icdf(p)) [1.00001176e-04 1.00000000e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far"
+        ],
+        "dev": [
+          "far"
+        ]
+      }
+    },
+    {
+      "signature": "dists:beta(2.3098496451481823, 0.6268795430096368) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:beta(2.3098496451481823, 0.6268795430096368)",
+      "error": [
+        "AssertionError",
+        "beta(2.3098496451481823, 0.6268795430096368) far_and_narrow: cdf array([1.00000083e-10, 9.99999943e-05, 9.99999998e-02, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:bradford(0.29891359763170633,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:bradford(0.29891359763170633,)",
+      "error": [
+        "AssertionError",
+        "bradford(0.29891359763170633,) far_and_narrow: cdf(icdf(p)) [9.99992352e-05 1.00000001e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:bradford(0.29891359763170633,) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:bradford(0.29891359763170633,)",
+      "error": [
+        "AssertionError",
+        "bradford(0.29891359763170633,) tiny_scale: ccdf array([1.0000000e+00, 9.9990000e-01, 9.0000000e-01, 5.0000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "tiny_scale"
+        ],
+        "dev": [
+          "tiny_scale"
+        ]
+      }
+    },
+    {
+      "signature": "dists:fatiguelife(29,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:fatiguelife(29,)",
+      "error": [
+        "AssertionError",
+        "fatiguelife(29,) far_and_narrow: cdf(icdf(p)) [9.99987933e-05 9.99999547e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:foldcauchy(4.716467345583189,) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:foldcauchy(4.716467345583189,)",
+      "error": [
+        "AssertionError",
+        "foldcauchy(4.716467345583189,) identity: logcdf array([-2.30258499e+01, -9.21034037e+00, -2.30258509e+00, -6.93147181e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:gausshyper(13.7637716041307, 3.118963664868143, 2.514598035018302, 5.1811649903971615) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:gausshyper(13.7637716041307, 3.118963664868143, 2.514598035018302, 5.1811649903971615)",
+      "error": [
+        "AssertionError",
+        "gausshyper(13.7637716041307, 3.118963664868143, 2.514598035018302, 5.1811649903971615) identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:genexpon(9.13259764654189, 16.23195660059063, 3.2819552690843983) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:genexpon(9.13259764654189, 16.23195660059063, 3.2819552690843983)",
+      "error": [
+        "AssertionError",
+        "genexpon(9.13259764654189, 16.23195660059063, 3.2819552690843983) far_and_narrow: cdf(icdf(p)) [1.00003025e-04 1.00000004e-01 4.99999997e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:genhalflogistic(0.7727472780992932,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:genhalflogistic(0.7727472780992932,)",
+      "error": [
+        "AssertionError",
+        "genhalflogistic(0.7727472780992932,) far_and_narrow: cdf(icdf(p)) [9.9999757e-05 1.0000000e-01 5.0000000e-01 9.0000000e-01 9.9990000e-01] != p [1.000e-04 1.000e-01 5.000e-01 9.000e-01 9.999e-01]"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:genpareto(0.1,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:genpareto(0.1,)",
+      "error": [
+        "AssertionError",
+        "genpareto(0.1,) far_and_narrow: cdf(icdf(p)) [9.99996267e-05 9.99999999e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:gompertz(0.9474371307510525,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:gompertz(0.9474371307510525,)",
+      "error": [
+        "AssertionError",
+        "gompertz(0.9474371307510525,) far_and_narrow: cdf(icdf(p)) [1.00000326e-04 1.00000000e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:halfcauchy() | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:halfcauchy()",
+      "error": [
+        "AssertionError",
+        "halfcauchy() far_and_narrow: cdf(icdf(p)) [9.99997197e-05 1.00000000e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:halfgennorm(0.6748054997000371,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:halfgennorm(0.6748054997000371,)",
+      "error": [
+        "AssertionError",
+        "halfgennorm(0.6748054997000371,) far_and_narrow: cdf(icdf(p)) [1.00000390e-04 9.99999998e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:kappa3(1.0,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:kappa3(1.0,)",
+      "error": [
+        "AssertionError",
+        "kappa3(1.0,) far_and_narrow: cdf(icdf(p)) [9.99994917e-05 9.99999998e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:ksone(1000,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:ksone(1000,)",
+      "error": [
+        "AssertionError",
+        "ksone(1000,) far_and_narrow: cdf(icdf(p)) [9.99995857e-05 1.00000008e-01 4.99999993e-01 8.99999995e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:ksone(1000,) | AssertionError | cases_scipy_dists.py:75",
+      "both": true,
+      "property": "dists:ksone(1000,)",
+      "error": [
+        "AssertionError",
+        "ksone(1000,) identity: mean 0.019651608762366907 vs old 0.019651600275908548"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:loguniform(0.01, 1.25) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:loguniform(0.01, 1.25)",
+      "error": [
+        "AssertionError",
+        "loguniform(0.01, 1.25) far_and_narrow: cdf(icdf(p)) [9.99859417e-05 9.99999939e-02 5.00000001e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:lomax(1.8771398388773268,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:lomax(1.8771398388773268,)",
+      "error": [
+        "AssertionError",
+        "lomax(1.8771398388773268,) far_and_narrow: cdf(icdf(p)) [9.99988696e-05 9.99999996e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:mielke(10.4, 4.6) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:mielke(10.4, 4.6)",
+      "error": [
+        "AssertionError",
+        "mielke(10.4, 4.6) identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:native | AssertionError | cases_scipy_dists.py:50",
+      "both": true,
+      "property": "dists:native",
+      "error": [
+        "AssertionError",
+        "Uniform far: 4th central moment -9044.0 < 0"
+      ],
+      "tracks": {
+        "release": [
+          "far"
+        ],
+        "dev": [
+          "far"
+        ]
+      }
+    },
+    {
+      "signature": "dists:native | AssertionError | cases_scipy_dists.py:53",
+      "both": true,
+      "property": "dists:native",
+      "error": [
+        "AssertionError",
+        "Uniform far_and_narrow: kurtosis 1.158968772988591e+20 < skewness**2 + 1 = 4.505418411133493e+24"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:native | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:native",
+      "error": [
+        "AssertionError",
+        "Uniform tiny_scale: logcdf array([-2.30258509e+01, -9.21034037e+00, -2.30258509e+00, -6.93147181e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "tiny_scale"
+        ],
+        "dev": [
+          "tiny_scale"
+        ]
+      }
+    },
+    {
+      "signature": "dists:ncx2(21, 1.0560465975116415) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:ncx2(21, 1.0560465975116415)",
+      "error": [
+        "AssertionError",
+        "ncx2(21, 1.0560465975116415) identity: logcdf array([-2.30258509e+01, -9.21034037e+00, -2.30258509e+00, -6.93147181e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:pareto(2.621716532144454,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:pareto(2.621716532144454,)",
+      "error": [
+        "AssertionError",
+        "pareto(2.621716532144454,) far_and_narrow: cdf(icdf(p)) [1.00000742e-04 1.00000000e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:powerlaw(0.6591133289905851,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:powerlaw(0.6591133289905851,)",
+      "error": [
+        "AssertionError",
+        "powerlaw(0.6591133289905851,) far_and_narrow: cdf(icdf(p)) [1.00048173e-04 1.00000001e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:powerlaw(0.6591133289905851,) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:powerlaw(0.6591133289905851,)",
+      "error": [
+        "AssertionError",
+        "powerlaw(0.6591133289905851,) far: pdf array([        inf, 77.21811064,  2.16845225,  0.94329977,  0.6960259 ,"
+      ],
+      "tracks": {
+        "release": [
+          "far"
+        ],
+        "dev": [
+          "far"
+        ]
+      }
+    },
+    {
+      "signature": "dists:powerlaw(1.659113328990585,) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:powerlaw(1.659113328990585,)",
+      "error": [
+        "AssertionError",
+        "powerlaw(1.659113328990585,) far_and_narrow: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:rdist(1.6,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:rdist(1.6,)",
+      "error": [
+        "AssertionError",
+        "rdist(1.6,) far_and_narrow: cdf(icdf(p)) [1.00000916e-04 9.99999999e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:reciprocal(0.01, 1.25) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:reciprocal(0.01, 1.25)",
+      "error": [
+        "AssertionError",
+        "reciprocal(0.01, 1.25) far_and_narrow: cdf(icdf(p)) [9.99859417e-05 9.99999939e-02 5.00000001e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:semicircular() | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:semicircular()",
+      "error": [
+        "AssertionError",
+        "semicircular() identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncnorm(-1.0978730080013919, 2.730675410903198) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:truncnorm(-1.0978730080013919, 2.730675410903198)",
+      "error": [
+        "AssertionError",
+        "truncnorm(-1.0978730080013919, 2.730675410903198) far_and_narrow: cdf array([0.00000000e+00, 9.99999095e-05, 9.99999998e-02, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncnorm(0.1, 2.0) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:truncnorm(0.1, 2.0)",
+      "error": [
+        "AssertionError",
+        "truncnorm(0.1, 2.0) far_and_narrow: cdf(icdf(p)) [1.00000514e-04 1.00000000e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncpareto(-2, 5) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:truncpareto(-2, 5)",
+      "error": [
+        "AssertionError",
+        "truncpareto(-2, 5) far_and_narrow: pdf array([ 8.33333334,  8.34332734, 15.36590743, 30.04626063, 39.61621442,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncpareto(1.8, 5.3) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:truncpareto(1.8, 5.3)",
+      "error": [
+        "AssertionError",
+        "truncpareto(1.8, 5.3) far_and_narrow: cdf(icdf(p)) [9.99990655e-05 9.99999999e-02 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncpareto(2, 5) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:truncpareto(2, 5)",
+      "error": [
+        "AssertionError",
+        "truncpareto(2, 5) far_and_narrow: cdf(icdf(p)) [9.99997455e-05 1.00000001e-01 5.00000000e-01 9.00000000e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:truncweibull_min(2.5, 0.25, 1.75) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:truncweibull_min(2.5, 0.25, 1.75)",
+      "error": [
+        "AssertionError",
+        "truncweibull_min(2.5, 0.25, 1.75) far_and_narrow: cdf array([0.00000000e+00, 1.00000083e-04, 9.99999998e-02, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:tukeylambda(3.1321477856738267,) | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:tukeylambda(3.1321477856738267,)",
+      "error": [
+        "AssertionError",
+        "tukeylambda(3.1321477856738267,) far_and_narrow: cdf(icdf(p)) [9.99993314e-05 9.99999993e-02 5.00000000e-01 9.00000001e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:tukeylambda(3.1321477856738267,) | AssertionError | cases_scipy_dists.py:81",
+      "both": false,
+      "property": "dists:tukeylambda(3.1321477856738267,)",
+      "error": [
+        "AssertionError",
+        "tukeylambda(3.1321477856738267,) identity: ccdf array([1.0000000e+00, 9.9990000e-01, 9.0000000e-01, 5.0000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:uniform() | AssertionError | cases_scipy_dists.py:67",
+      "both": true,
+      "property": "dists:uniform()",
+      "error": [
+        "AssertionError",
+        "uniform() far_and_narrow: cdf(icdf(p)) [9.99993063e-05 1.00000000e-01 5.00000000e-01 9.00000001e-01"
+      ],
+      "tracks": {
+        "release": [
+          "far_and_narrow"
+        ],
+        "dev": [
+          "far_and_narrow"
+        ]
+      }
+    },
+    {
+      "signature": "dists:uniform() | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:uniform()",
+      "error": [
+        "AssertionError",
+        "uniform() identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "signature": "dists:wrapcauchy(0.031071279018614728,) | AssertionError | cases_scipy_dists.py:81",
+      "both": true,
+      "property": "dists:wrapcauchy(0.031071279018614728,)",
+      "error": [
+        "AssertionError",
+        "wrapcauchy(0.031071279018614728,) identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+      ],
+      "tracks": {
+        "release": [
+          "identity"
+        ],
+        "dev": [
+          "identity"
+        ]
+      }
+    }
+  ]
+}

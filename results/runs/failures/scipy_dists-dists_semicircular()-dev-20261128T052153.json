@@ -1,0 +1,32 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:21:53.161535+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:semicircular()",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:81",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "identity"
+        ],
+        "error": [
+          "AssertionError",
+          "semicircular() identity: ccdf array([1.00000000e+00, 9.99900000e-01, 9.00000000e-01, 5.00000000e-01,"
+        ]
+      }
+    ]
+  }
+}

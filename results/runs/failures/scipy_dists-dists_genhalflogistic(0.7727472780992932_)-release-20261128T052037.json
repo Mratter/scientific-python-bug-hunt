@@ -1,0 +1,32 @@
+{
+  "target": "scipy",
+  "track": "release",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:20:37.795625+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:genhalflogistic(0.7727472780992932,)",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:67",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "far_and_narrow"
+        ],
+        "error": [
+          "AssertionError",
+          "genhalflogistic(0.7727472780992932,) far_and_narrow: cdf(icdf(p)) [9.9999757e-05 1.0000000e-01 5.0000000e-01 9.0000000e-01 9.9990000e-01] != p [1.000e-04 1.000e-01 5.000e-01 9.000e-01 9.999e-01]"
+        ]
+      }
+    ]
+  }
+}

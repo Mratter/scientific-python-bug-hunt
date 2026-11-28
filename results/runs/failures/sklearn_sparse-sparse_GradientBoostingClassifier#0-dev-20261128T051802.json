@@ -1,0 +1,54 @@
+{
+  "target": "scikit-learn",
+  "track": "dev",
+  "suite": "sklearn_sparse",
+  "at": "2026-11-28T05:18:02.749139+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scikit-learn": "1.10.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "sparse:GradientBoostingClassifier#0",
+    "kind": "grid",
+    "examples": 12,
+    "failures": [
+      {
+        "site": "cases_sklearn_sparse.py:60",
+        "first": [
+          "single_col",
+          "csc",
+          "bin"
+        ],
+        "minimal": [
+          "zero_col",
+          "csr",
+          "bin"
+        ],
+        "error": [
+          "AssertionError",
+          "GradientBoostingClassifier#0 attr estimators_ (zero_col, csr, y=bin)"
+        ]
+      },
+      {
+        "site": "cases_sklearn_sparse.py:65",
+        "first": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "minimal": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "error": [
+          "AssertionError",
+          "GradientBoostingClassifier#0 predict_proba (positive, csr, y=bin): values differ"
+        ]
+      }
+    ]
+  }
+}

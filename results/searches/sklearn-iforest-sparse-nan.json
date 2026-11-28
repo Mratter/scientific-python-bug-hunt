@@ -1,0 +1,189 @@
+{
+  "at": "2026-11-28T05:05:29.565511+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest sparse nan",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "List of estimators with known incorrect handling of `sample_weight`",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16298",
+          "state": "open"
+        },
+        {
+          "title": "ENH Add categorical support for the forests",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34832",
+          "state": "closed"
+        },
+        {
+          "title": "Release 1.2.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25777",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT fragmenting the changelog of 1.6",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/30081",
+          "state": "closed"
+        },
+        {
+          "title": "DOC Rework outlier detection estimators example",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25878",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Release 0.20.1",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12383",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest missing values sparse",
+      "kind": "issues",
+      "total": 14,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH Add categorical support for the forests",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34832",
+          "state": "closed"
+        },
+        {
+          "title": "Release 1.2.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25777",
+          "state": "closed"
+        },
+        {
+          "title": "Make all estimators use `_validate_params`",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/23462",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT fragmenting the changelog of 1.6",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/30081",
+          "state": "closed"
+        },
+        {
+          "title": "DOC Rework outlier detection estimators example",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25878",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Linear One-Class SVM using SGD implementation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10027",
+          "state": "closed"
+        },
+        {
+          "title": "Ensure all attributes are documented",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/14312",
+          "state": "closed"
+        },
+        {
+          "title": "Restore incremental quick build for docs",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11299",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.20.3",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13186",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Release 0.20.1",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12383",
+          "state": "closed"
+        },
+        {
+          "title": "update fork (#1)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8606",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] LOF algorithm (Anomaly Detection)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/5279",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG + 1] Isolation forest - new anomaly detection algo",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/4163",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest nan sparse matrix",
+      "kind": "issues",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT fragmenting the changelog of 1.6",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/30081",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Release 0.20.1",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12383",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn ExtraTreeRegressor sparse nan check_input",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FEA Add support for missing values in tree estimators with `criterion=\"absolute_error\"` by greatly simplifying the logic",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32119",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest allow_nan",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Release 1.2.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25777",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest missing committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn IsolationForest nan committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

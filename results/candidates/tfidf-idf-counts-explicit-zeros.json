@@ -1,0 +1,9 @@
+{
+  "id": "tfidf-idf-counts-explicit-zeros",
+  "library": "scikit-learn",
+  "status": "queued",
+  "detail": "TfidfTransformer counts explicitly stored zeros as term occurrences: idf_ [1, 1] instead of [1.2877, 1.2877] for the same matrix with stored zeros (CSR and CSC). Contradicts 'the document frequency is the number of documents in the document set that contain the term t'.",
+  "found_by": "scripts/cases_sklearn_sparse.py sparse:TfidfTransformer#0 (release and dev)",
+  "searches": "results/searches/sklearn-tfidf-explicit-zeros.json",
+  "round": 3
+}

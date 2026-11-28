@@ -1,0 +1,10 @@
+{
+  "id": "scipy-uniform-far-narrow-kurtosis",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "same root cause as a queued finding (merged into it)",
+  "detail": "Uniform(a=1e5, b=1e5+0.01): kurtosis 1.2e20 and kurtosis < skewness**2 + 1. Same raw-to-central cancellation as uniform-central-moments-cancellation.",
+  "found_by": "scripts/cases_scipy_dists.py dists:native (release and dev)",
+  "evidence": "results/runs/failures/scipy_dists-dists_native-*.json",
+  "round": 3
+}

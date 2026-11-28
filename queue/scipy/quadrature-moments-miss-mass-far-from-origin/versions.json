@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-28T05:15:50.608857+00:00",
+  "repro": "queue\\scipy\\quadrature-moments-miss-mass-far-from-origin\\repro.py",
+  "runs": [
+    {
+      "env": "scipy-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 1.18.1 numpy 2.5.5",
+        "abs(Normal(mu=1e4)).mean()                              = 1.34013e-119   expected 10000",
+        "abs(Normal(mu=1e4)).variance()                          = 1.34334e-115   expected 1",
+        "order_statistic(Normal(mu=1e4), r=2, n=3).mean()        = 6.00184e-138   expected 10000",
+        "order_statistic(Normal(mu=1e4), r=2, n=3).variance()    = 6.01269e-134   expected 0.448671",
+        "median of abs(Normal(mu=1e4)) (from the cdf, correct): 10000.0",
+        "tanhsinh over (-inf, inf) of x*pdf: integral 3.873794043365226e-66 success False status -2"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"moments computed by quadrature are wrong: {bad}\"",
+        "           ^^^^^^^",
+        "AssertionError: moments computed by quadrature are wrong: ['abs(Normal(mu=1e4)).mean()', 'abs(Normal(mu=1e4)).variance()', 'order_statistic(Normal(mu=1e4), r=2, n=3).mean()', 'order_statistic(Normal(mu=1e4), r=2, n=3).variance()']"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scipy-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 scipy 2.0.0.dev0+git20261116.287d3f4 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "abs(Normal(mu=1e4)).mean()                              = 1.34013e-119   expected 10000",
+        "abs(Normal(mu=1e4)).variance()                          = 1.34334e-115   expected 1",
+        "order_statistic(Normal(mu=1e4), r=2, n=3).mean()        = 6.00184e-138   expected 10000",
+        "order_statistic(Normal(mu=1e4), r=2, n=3).variance()    = 6.01269e-134   expected 0.448671",
+        "median of abs(Normal(mu=1e4)) (from the cdf, correct): 10000.0",
+        "tanhsinh over (-inf, inf) of x*pdf: integral 3.873794043365226e-66 success False status -2"
+      ],
+      "stderr_tail": [
+        "    assert not bad, f\"moments computed by quadrature are wrong: {bad}\"",
+        "           ^^^^^^^",
+        "AssertionError: moments computed by quadrature are wrong: ['abs(Normal(mu=1e4)).mean()', 'abs(Normal(mu=1e4)).variance()', 'order_statistic(Normal(mu=1e4), r=2, n=3).mean()', 'order_statistic(Normal(mu=1e4), r=2, n=3).variance()']"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

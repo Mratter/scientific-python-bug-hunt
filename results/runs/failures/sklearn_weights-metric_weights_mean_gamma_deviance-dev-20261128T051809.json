@@ -1,0 +1,35 @@
+{
+  "target": "scikit-learn",
+  "track": "dev",
+  "suite": "sklearn_weights",
+  "at": "2026-11-28T05:18:09.964313+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scikit-learn": "1.10.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "metric_weights:mean_gamma_deviance",
+    "kind": "grid",
+    "examples": 14,
+    "failures": [
+      {
+        "site": "cases_sklearn_weights.py:148",
+        "first": [
+          "bin_scores",
+          "one_class_left"
+        ],
+        "minimal": [
+          "bin_scores",
+          "one_class_left"
+        ],
+        "error": [
+          "AssertionError",
+          "metrics.mean_gamma_deviance raised ValueError with weights but not on repeated rows (bin_scores, one_class_left): Mean Tweedie deviance error with power=2 can only be used on strictly positive y and y_pred."
+        ]
+      }
+    ]
+  }
+}

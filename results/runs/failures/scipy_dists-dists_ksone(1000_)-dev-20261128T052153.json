@@ -1,0 +1,45 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:21:53.161535+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:ksone(1000,)",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:67",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "far_and_narrow"
+        ],
+        "error": [
+          "AssertionError",
+          "ksone(1000,) far_and_narrow: cdf(icdf(p)) [9.99995857e-05 1.00000008e-01 4.99999993e-01 8.99999995e-01"
+        ]
+      },
+      {
+        "site": "cases_scipy_dists.py:75",
+        "first": [
+          "huge_scale"
+        ],
+        "minimal": [
+          "identity"
+        ],
+        "error": [
+          "AssertionError",
+          "ksone(1000,) identity: mean 0.019651608762366907 vs old 0.019651600275908548"
+        ]
+      }
+    ]
+  }
+}

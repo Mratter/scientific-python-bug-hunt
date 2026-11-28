@@ -1,0 +1,35 @@
+{
+  "target": "scikit-learn",
+  "track": "dev",
+  "suite": "sklearn_weights",
+  "at": "2026-11-28T05:18:09.964313+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scikit-learn": "1.10.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "metric_weights:hinge_loss",
+    "kind": "grid",
+    "examples": 14,
+    "failures": [
+      {
+        "site": "cases_sklearn_weights.py:156",
+        "first": [
+          "bin_scores",
+          "one_class_left"
+        ],
+        "minimal": [
+          "bin_labels",
+          "one_class_left"
+        ],
+        "error": [
+          "AssertionError",
+          "metrics.hinge_loss: weights array(0.66666667) != repetition array(1.33333333) (bin_labels, one_class_left)"
+        ]
+      }
+    ]
+  }
+}

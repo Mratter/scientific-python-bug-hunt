@@ -1,0 +1,9 @@
+{
+  "id": "scipy-endpoint-pdf-powerlaw-truncpareto",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "same root cause as an uncertain item (merged into it)",
+  "detail": "make_distribution(powerlaw).pdf at its lower bound is inf and truncpareto's pdf at its upper bound is positive, while the old objects return 0: endpoint inclusion convention, recorded with scipy-truncate-endpoint-pdf.",
+  "found_by": "scripts/cases_scipy_dists.py",
+  "round": 3
+}

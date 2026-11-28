@@ -1,0 +1,207 @@
+{
+  "at": "2026-11-28T05:08:36.212051+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn SpectralEmbedding affinity sparse rbf",
+      "kind": "issues",
+      "total": 8,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH Fix the eigsh call in spectral embedding",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/33262",
+          "state": "closed"
+        },
+        {
+          "title": "ENH support float32 in SpectralEmbedding for LOBPCG and PyAMG solvers",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/21534",
+          "state": "closed"
+        },
+        {
+          "title": "Restore incremental quick build for docs",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11299",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Closes #4614 : Added pickle tests for all estimators ",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/4957",
+          "state": "closed"
+        },
+        {
+          "title": "RedHat 6 install: \"nosetests -v sklearn\" produced \"FAILED (SKIP=20, errors=6)\"",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/5166",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] t-SNE",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2822",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: spectral embedding estimator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1170",
+          "state": "closed"
+        },
+        {
+          "title": "Test errors in Master in SpectralEmbedding",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/1420",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SpectralEmbedding modifies affinity parameter",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FEA Generalize the use of precomputed sparse distance matr\u2026",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10482",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SpectralEmbedding sparse falling back to rbf",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH Fix the eigsh call in spectral embedding",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/33262",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Closes #4614 : Added pickle tests for all estimators ",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/4957",
+          "state": "closed"
+        },
+        {
+          "title": "RedHat 6 install: \"nosetests -v sklearn\" produced \"FAILED (SKIP=20, errors=6)\"",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/5166",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: spectral embedding estimator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1170",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn Nearest neighbors affinity currently does not support sparse input",
+      "kind": "issues",
+      "total": 16,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[WIP] Common test for equivalence between sparse and dense matrices.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13246",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT Parameters validation for sklearn.metrics.pairwise.check_paired_arrays",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27475",
+          "state": "closed"
+        },
+        {
+          "title": "Updated versions of pre-commit hooks and modified files accordingly.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27155",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Private Cython Submodule for Reduction over Pairwise Distances",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/20254",
+          "state": "closed"
+        },
+        {
+          "title": "RFC On the relative harm of cosmetic changes",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11336",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: Evidence Accumulation Clustering",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1830",
+          "state": "closed"
+        },
+        {
+          "title": "FEA Generalize the use of precomputed sparse distance matr\u2026",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10482",
+          "state": "closed"
+        },
+        {
+          "title": "Toward a consistent API for NearestNeighbors & co",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/10463",
+          "state": "closed"
+        },
+        {
+          "title": "Trying fresh installation for development purposes.",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/14905",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Make spectral embedding unconditionally deterministic and related fixes.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/4299",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Check estimator pairwise",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/9701",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Closes #4614 : Added pickle tests for all estimators ",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/4957",
+          "state": "closed"
+        },
+        {
+          "title": "RedHat 6 install: \"nosetests -v sklearn\" produced \"FAILED (SKIP=20, errors=6)\"",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/5166",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: spectral embedding estimator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1170",
+          "state": "closed"
+        },
+        {
+          "title": "MRG Fit pairwise",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/803",
+          "state": "closed"
+        },
+        {
+          "title": "sklearn/tests/test_common.py fails in Python 3.x",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/1829",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SpectralEmbedding self.affinity",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH support float32 in SpectralEmbedding for LOBPCG and PyAMG solvers",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/21534",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SpectralEmbedding committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX SpectralEmbedding to work with sparse array backend with large indices  (#34965)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/a97ae018a23ca4389356358142da40e5f2f83f2e"
+        }
+      ]
+    }
+  ]
+}

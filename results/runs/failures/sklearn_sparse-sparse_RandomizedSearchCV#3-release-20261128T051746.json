@@ -1,0 +1,37 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "sklearn_sparse",
+  "at": "2026-11-28T05:17:46.911811+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "property": {
+    "event": "result",
+    "name": "sparse:RandomizedSearchCV#3",
+    "kind": "grid",
+    "examples": 12,
+    "failures": [
+      {
+        "site": "cases_sklearn_sparse.py:65",
+        "first": [
+          "explicit_zeros",
+          "csc",
+          "bin"
+        ],
+        "minimal": [
+          "positive",
+          "csr",
+          "bin"
+        ],
+        "error": [
+          "AssertionError",
+          "RandomizedSearchCV#3 predict_proba (positive, csr, y=bin): values differ"
+        ]
+      }
+    ]
+  }
+}

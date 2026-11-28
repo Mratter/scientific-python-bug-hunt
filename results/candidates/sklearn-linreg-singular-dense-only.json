@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-linreg-singular-dense-only",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "documented behaviour",
+  "detail": "LinearRegression.singular_ is missing for sparse input; documented 'Only available when X is dense.'",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "round": 3
+}

@@ -1,0 +1,344 @@
+{
+  "at": "2026-11-28T05:15:01.838774+00:00",
+  "searches": [
+    {
+      "query": "repo:scipy/scipy order_statistic mean wrong",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC: SciPy 1.15.0 relnotes",
+          "url": "https://github.com/scipy/scipy/pull/21982",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: genextreme.fit not working with method='MM'",
+          "url": "https://github.com/scipy/scipy/issues/19460",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy order_statistic moment",
+      "kind": "issues",
+      "total": 6,
+      "complete": true,
+      "matches": [
+        {
+          "title": "WIP: stats.UnivariateDistribution: add PyTorch support",
+          "url": "https://github.com/scipy/scipy/pull/26550",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.ContinuousDistribution.lmoment: add population L-moments",
+          "url": "https://github.com/scipy/scipy/pull/23766",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: ``Logistic`` distribution",
+          "url": "https://github.com/scipy/scipy/pull/23259",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: distributions of order statistics",
+          "url": "https://github.com/scipy/scipy/pull/21790",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: SciPy 1.15.0 relnotes",
+          "url": "https://github.com/scipy/scipy/pull/21982",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: genextreme.fit not working with method='MM'",
+          "url": "https://github.com/scipy/scipy/issues/19460",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy abs Normal moment wrong",
+      "kind": "issues",
+      "total": 32,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats.gaussian_kde: support degenerate data; avoid `inv`",
+          "url": "https://github.com/scipy/scipy/issues/10205",
+          "state": "open"
+        },
+        {
+          "title": "ENH: add stats.qmc module with quasi Monte Carlo functionality",
+          "url": "https://github.com/scipy/scipy/pull/10844",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: SciPy 1.15.0 relnotes",
+          "url": "https://github.com/scipy/scipy/pull/21982",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.Normal`: add new continuous distribution infrastructure + normal distribution",
+          "url": "https://github.com/scipy/scipy/pull/21050",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: spatial.transform: cover proper rigid transformations with a RigidTransform class (rotations plus translations)",
+          "url": "https://github.com/scipy/scipy/issues/19254",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.multivariate_t: add cdf method",
+          "url": "https://github.com/scipy/scipy/pull/17410",
+          "state": "closed"
+        },
+        {
+          "title": "Permutation Ttest (new PR)",
+          "url": "https://github.com/scipy/scipy/pull/4824",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: implement at least one good robust scalar root-finding algorithm (Brent's? Chandrupatla's?) in a vectorized approach",
+          "url": "https://github.com/scipy/scipy/issues/7242",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: array types: add JAX support",
+          "url": "https://github.com/scipy/scipy/pull/20085",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Adding DIRECT algorithm to ``scipy.optimize``",
+          "url": "https://github.com/scipy/scipy/pull/14300",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add cumulative_simpson integration to scipy.integrate",
+          "url": "https://github.com/scipy/scipy/pull/18151",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add stirling2 function to `scipy.special`",
+          "url": "https://github.com/scipy/scipy/pull/18103",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Implementation of new method of conversion for Rotation.as_euler() method",
+          "url": "https://github.com/scipy/scipy/pull/17392",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: stats: handle infinite `df` in `t` distribution",
+          "url": "https://github.com/scipy/scipy/pull/14781",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add Chirp Z-transform, zoom FFT",
+          "url": "https://github.com/scipy/scipy/pull/4607",
+          "state": "closed"
+        },
+        {
+          "title": "[BUG] 1.8.0: pytest is failing in 5 units",
+          "url": "https://github.com/scipy/scipy/issues/16080",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: stats: Rewrite pearsonr.",
+          "url": "https://github.com/scipy/scipy/pull/9562",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: improvements to the Stable distribution",
+          "url": "https://github.com/scipy/scipy/pull/9523",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: stats: shift `NumericalInverseHermite` to UNU.RAN",
+          "url": "https://github.com/scipy/scipy/pull/14703",
+          "state": "closed"
+        },
+        {
+          "title": "Generalized Hyperbolic Distribution",
+          "url": "https://github.com/scipy/scipy/pull/13298",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: Studentized Range Distribution",
+          "url": "https://github.com/scipy/scipy/pull/13732",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: Integrate library UNU.RAN in `scipy.stats` [GSoC 2021]",
+          "url": "https://github.com/scipy/scipy/pull/14215",
+          "state": "closed"
+        },
+        {
+          "title": "optimize.differential_evolution irregular convergence",
+          "url": "https://github.com/scipy/scipy/issues/13784",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: LHS based OptimalDesign (scipy.stats.qmc)",
+          "url": "https://github.com/scipy/scipy/pull/13471",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: add method of moments to `rv_continuous.fit`",
+          "url": "https://github.com/scipy/scipy/pull/11695",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: add fast numerical inversion of distribution CDF",
+          "url": "https://github.com/scipy/scipy/pull/13319",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add single-sided p-values to t-tests",
+          "url": "https://github.com/scipy/scipy/pull/12597",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: vectorize scipy.fft for more CPU architectures",
+          "url": "https://github.com/scipy/scipy/issues/10463",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add geometric_slerp",
+          "url": "https://github.com/scipy/scipy/pull/10380",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: faster circumcenter calculation in spatial.SphericalVoronoi",
+          "url": "https://github.com/scipy/scipy/pull/10494",
+          "state": "closed"
+        },
+        {
+          "title": "Use pypocketfft as FFT backend?",
+          "url": "https://github.com/scipy/scipy/issues/10175",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: New ODE solvers",
+          "url": "https://github.com/scipy/scipy/pull/6326",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy FoldedDistribution moment",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "DOC: SciPy 1.15.0 relnotes",
+          "url": "https://github.com/scipy/scipy/pull/21982",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy distribution infrastructure quadrature far from origin",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats.VonMises: von Mises distribution in new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/24105",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy tanhsinh misses peak",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy make_distribution mean wrong location",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "MAINT: stats.DiscreteDistribution: fix inversion methods",
+          "url": "https://github.com/scipy/scipy/pull/22970",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy _quadrature ignore status",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats.Binomial: add binomial distribution with new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/22312",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy order_statistic committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC: stats.order_statistic: fix typos (#24545)",
+          "url": "https://github.com/scipy/scipy/commit/f9a444f0fbdee9303be1d3cba556fa63b4fc3a23"
+        },
+        {
+          "title": "MAINT: stats.order_statistic: clarify that parameters must be integral (#24620)",
+          "url": "https://github.com/scipy/scipy/commit/b71681d34c6d120c5e9772984973023ea0e2345f"
+        },
+        {
+          "title": "ENH: improve device handling more, add pytorch meta device testing (#25578)",
+          "url": "https://github.com/scipy/scipy/commit/0f7f9b2a3121102394c36e8d97bcd3ea7d5da1a1"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy FoldedDistribution committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy _quadrature committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Honor the lower bound in zero-frequency quadrature (#26809)",
+          "url": "https://github.com/scipy/scipy/commit/02a6f1bbbc3a7d69e00b5d617be2d3d898c844f7"
+        },
+        {
+          "title": "ENH: integrate.tanhsinh/nsum: add kwargs support (#24623)",
+          "url": "https://github.com/scipy/scipy/commit/ca1004055343526cfb290fdfd63b83873dc47abd"
+        },
+        {
+          "title": "MAINT: add linter for non-default device handling (#25567)",
+          "url": "https://github.com/scipy/scipy/commit/1a33e3c8192b8e01dc7a819d924fbab89aeff28b"
+        },
+        {
+          "title": "ENH: improve device handling more, add pytorch meta device testing (#25578)",
+          "url": "https://github.com/scipy/scipy/commit/0f7f9b2a3121102394c36e8d97bcd3ea7d5da1a1"
+        }
+      ]
+    }
+  ]
+}

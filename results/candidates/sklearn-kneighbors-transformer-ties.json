@@ -1,0 +1,9 @@
+{
+  "id": "sklearn-kneighbors-transformer-ties",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "harness error",
+  "detail": "KNeighborsTransformer on a single mostly-zero column: tied distances let dense and sparse pick different neighbours; any choice among ties is valid.",
+  "found_by": "scripts/cases_sklearn_sparse.py",
+  "round": 3
+}

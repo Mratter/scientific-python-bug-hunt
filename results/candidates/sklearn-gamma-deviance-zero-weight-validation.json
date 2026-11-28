@@ -1,0 +1,10 @@
+{
+  "id": "sklearn-gamma-deviance-zero-weight-validation",
+  "library": "scikit-learn",
+  "status": "rejected",
+  "reason": "by design (input validation covers all rows)",
+  "detail": "mean_gamma_deviance raises for y_true containing 0 even when those rows have weight 0, while the same data with those rows removed works. Input validation is applied to all rows by design; not a wrong result.",
+  "found_by": "scripts/cases_sklearn_weights.py metric_weights:mean_gamma_deviance (release and dev)",
+  "evidence": "results/runs/failures/sklearn_weights-metric_weights_mean_gamma_deviance-*.json",
+  "round": 3
+}

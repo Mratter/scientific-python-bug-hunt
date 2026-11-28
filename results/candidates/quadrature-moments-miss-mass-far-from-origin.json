@@ -1,0 +1,9 @@
+{
+  "id": "quadrature-moments-miss-mass-far-from-origin",
+  "library": "scipy",
+  "status": "queued",
+  "detail": "Quadrature-based moments and entropy in the new distribution infrastructure return the failed tanhsinh integral when the mass is far from zero: abs(Normal(mu=1e4)).mean() = 1.3e-119, order_statistic(Normal(mu=1e4), r=2, n=3).mean() = 6e-138. tanhsinh reports success=False; _quadrature ignores the status.",
+  "found_by": "round-three probe of moments far from the origin across transforms (.cache probe, then repro)",
+  "searches": "results/searches/scipy-quadrature-far-mass.json",
+  "round": 3
+}

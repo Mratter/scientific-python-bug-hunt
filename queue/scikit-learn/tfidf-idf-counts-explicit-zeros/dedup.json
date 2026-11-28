@@ -1,0 +1,195 @@
+{
+  "at": "2026-11-28T05:02:52.140055+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn TfidfTransformer explicit zeros",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[WIP] Feature names with pandas or xarray data structures",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16772",
+          "state": "closed"
+        },
+        {
+          "title": "HashingVectorizer + TfidfTransformer fails because of a stored zero",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/3637",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] FIX Hash collisions in the FeatureHasher",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/7565",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: Text feature extraction simplification",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/668",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn _document_frequency explicit zeros",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn tfidf idf explicit zero sparse",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG] FIX TFIDFVectorizer follow parameter dtype and TFIDFTransformer preserve dtype",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10443",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: Text feature extraction simplification",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/668",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn document frequency explicit zeros",
+      "kind": "issues",
+      "total": 18,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH Add Friedman's H-squared",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28375",
+          "state": "open"
+        },
+        {
+          "title": "OneHotEncoder unknown-category warning is incorrect for columns without an infrequent category",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/34822",
+          "state": "closed"
+        },
+        {
+          "title": "ENH add Naive Bayes Metaestimator `ColumnwiseNB` (aka \"GeneralNB\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/22574",
+          "state": "open"
+        },
+        {
+          "title": "FEAT Polynomial Chaos Expansions",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27842",
+          "state": "closed"
+        },
+        {
+          "title": "FIX Draw indices using sample_weight in Bagging",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/31414",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds infrequent categories to OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16018",
+          "state": "closed"
+        },
+        {
+          "title": "Minimal Generalized linear models implementation (L2 + lbfgs)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/14300",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] FEA Add Categorical Naive Bayes",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12569",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] average parameter for jaccard_similarity_score",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10083",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] GSoC 2014: Standard Extreme Learning Machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3306",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Implementation of OPTICS",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1984",
+          "state": "closed"
+        },
+        {
+          "title": "WIP CountFeaturizer for Categorical Data",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8144",
+          "state": "closed"
+        },
+        {
+          "title": "WIP: Covariance Updates",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/911",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Multi-layer perceptron (MLP)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2120",
+          "state": "closed"
+        },
+        {
+          "title": "Global normalization and sparse matrix support for MinMaxScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1799",
+          "state": "closed"
+        },
+        {
+          "title": "MRG feature hashing transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/909",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Missing values imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2148",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: Text feature extraction simplification",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/668",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn TfidfTransformer eliminate_zeros",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "TfidfTransformer: idea to avoid unnecessary copy of csr matrices",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/18812",
+          "state": "open"
+        },
+        {
+          "title": "[MRG] FIX HashingVectorizer + TfidfTransformer fails because of a stored zero",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/7502",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn idf_ stored zeros",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn _document_frequency committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn TfidfTransformer committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

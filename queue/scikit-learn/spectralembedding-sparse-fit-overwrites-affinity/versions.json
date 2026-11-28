@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-28T05:10:02.312939+00:00",
+  "repro": "queue\\scikit-learn\\spectralembedding-sparse-fit-overwrites-affinity\\repro.py",
+  "runs": [
+    {
+      "env": "scikit-learn-release",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.9.1 numpy 2.5.5",
+        "affinity before fit:           nearest_neighbors",
+        "affinity after a sparse fit:   rbf",
+        "dense refit equals a fresh dense fit: False",
+        "clone() of it now has affinity: rbf"
+      ],
+      "stderr_tail": [
+        "    assert se.get_params()[\"affinity\"] == \"nearest_neighbors\", \"fit on sparse input changed the affinity parameter\"",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: fit on sparse input changed the affinity parameter"
+      ],
+      "assertion": true
+    },
+    {
+      "env": "scikit-learn-dev",
+      "exit_code": 1,
+      "stdout": [
+        "python 3.12.13 sklearn 1.10.dev0 numpy 2.6.0.dev0+git20261124.dbc9d8f",
+        "affinity before fit:           nearest_neighbors",
+        "affinity after a sparse fit:   rbf",
+        "dense refit equals a fresh dense fit: False",
+        "clone() of it now has affinity: rbf"
+      ],
+      "stderr_tail": [
+        "    assert se.get_params()[\"affinity\"] == \"nearest_neighbors\", \"fit on sparse input changed the affinity parameter\"",
+        "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "AssertionError: fit on sparse input changed the affinity parameter"
+      ],
+      "assertion": true
+    }
+  ],
+  "reproduces_on_both": true
+}

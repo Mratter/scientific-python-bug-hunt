@@ -1,0 +1,9 @@
+{
+  "id": "scipy-dists-tail-accuracy",
+  "library": "scipy",
+  "status": "rejected",
+  "reason": "within tolerance (no documented accuracy promise; reference not always better)",
+  "detail": "At p = 1 - 1e-10, make_distribution wrappers' default ccdf (quadrature) and logcdf (log of cdf) have relative error about 1e-6 (uniform, wrapcauchy, mielke, gausshyper, semicircular, foldcauchy, anglit, tukeylambda on release). Accurate methods exist ('complement'); the old distribution is sometimes the less accurate side (semicircular). tol is unspecified by default, so this is an accuracy trade-off, not a documented-contract violation.",
+  "found_by": "scripts/cases_scipy_dists.py (release and dev)",
+  "round": 3
+}

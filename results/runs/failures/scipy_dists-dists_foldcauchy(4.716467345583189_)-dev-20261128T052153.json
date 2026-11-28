@@ -1,0 +1,32 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy_dists",
+  "at": "2026-11-28T05:21:53.161535+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.6.0.dev0",
+    "scipy": "2.0.0.dev0"
+  },
+  "property": {
+    "event": "result",
+    "name": "dists:foldcauchy(4.716467345583189,)",
+    "kind": "grid",
+    "examples": 5,
+    "failures": [
+      {
+        "site": "cases_scipy_dists.py:81",
+        "first": [
+          "far_and_narrow"
+        ],
+        "minimal": [
+          "identity"
+        ],
+        "error": [
+          "AssertionError",
+          "foldcauchy(4.716467345583189,) identity: logcdf array([-2.30258499e+01, -9.21034037e+00, -2.30258509e+00, -6.93147181e-01,"
+        ]
+      }
+    ]
+  }
+}

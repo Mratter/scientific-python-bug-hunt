@@ -1,0 +1,37 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "sklearn_sparse",
+  "at": "2026-11-28T05:17:46.911811+00:00",
+  "environment_python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "property": {
+    "event": "result",
+    "name": "sparse:IsolationForest#0",
+    "kind": "grid",
+    "examples": 12,
+    "failures": [
+      {
+        "site": "cases_sklearn_sparse.py:65",
+        "first": [
+          "nan_only_col",
+          "csc",
+          "none"
+        ],
+        "minimal": [
+          "nan_only_col",
+          "csr",
+          "none"
+        ],
+        "error": [
+          "AssertionError",
+          "IsolationForest#0 predict (nan_only_col, csr, y=none): values differ"
+        ]
+      }
+    ]
+  }
+}
