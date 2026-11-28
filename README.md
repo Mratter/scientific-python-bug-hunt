@@ -22,23 +22,28 @@ NumPy functions added in 2.x, SciPy (sparse arrays against dense, n-D COO, `diff
 `tanhsinh`, `nsum`, `cumulative_simpson`, the new distribution classes against the old
 ones) and scikit-learn (metrics with weights against repeated rows, clustering metrics
 against their definitions, sparse against dense transformers, encoder round trips,
-`partial_fit` against `fit`).
+`partial_fit` against `fit`). Round three: one generic property over a whole surface,
+every scikit-learn estimator instance from scikit-learn's common-test generator and every
+public metric (input mutation, sparse against dense, weights against repetition), and
+every continuous distribution in SciPy's test list through the new distribution
+infrastructure, under shifts and scalings, against the old objects and impossible values.
 
 ## Result
 
-| Outcome | Round 1 | Round 2 | Total |
-| --- | ---: | ---: | ---: |
-| Candidates generated | 21 | 25 | 46 |
-| Queued (meets every bar) | 1 | 4 | 5 |
-| Uncertain (one or more checks missing) | 2 | 1 | 3 |
-| Rejected: already reported upstream | 9 | 3 | 12 |
-| Rejected: harness error | 6 | 9 | 15 |
-| Rejected: fixed on the development build or main | 1 | 3 | 4 |
-| Rejected: documented, by design, or invalid input | 2 | 3 | 5 |
-| Rejected: same root cause as a queued finding, or under upstream discussion | 0 | 2 | 2 |
+| Outcome | Round 1 | Round 2 | Round 3 | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Candidates generated | 21 | 25 | 21 | 67 |
+| Queued (meets every bar) | 1 | 4 | 3 | 8 |
+| Uncertain (one or more checks missing) | 2 | 1 | 1 | 4 |
+| Rejected: already reported upstream | 9 | 3 | 0 | 12 |
+| Rejected: harness error | 6 | 9 | 7 | 22 |
+| Rejected: fixed on the development build or main | 1 | 3 | 0 | 4 |
+| Rejected: documented, by design, or invalid input | 2 | 3 | 5 | 10 |
+| Rejected: within tolerance or floating-point noise | 0 | 0 | 3 | 3 |
+| Rejected: merged into another item, or under upstream discussion | 0 | 2 | 2 | 4 |
 
-The counts come from `scripts/check.ps1` (`results/check.json`, by round; the run of
-28 November is saved as `results/check-round2.out`). Raw runs are in `results/runs/`.
+The counts come from `scripts/check.ps1` (`results/check.json`, by round; the round-two
+and round-three runs are saved as `results/check-round2.out` and `results/check-round3.out`). Raw runs are in `results/runs/`.
 Round one's ONNX Runtime duplicate, found by web search, is now recorded in its
 candidate file too.
 
@@ -46,11 +51,15 @@ Round one's yield was low: the trackers of the most popular libraries already ho
 reports from similar automated campaigns. Round two moved to newer or rarely combined
 code paths and to relations with exact answers, and queued four findings (three in
 scikit-learn, one in SciPy), each with a tested patch. Three real round-two mismatches
-were still duplicates, one filed the same morning.
+were still duplicates, one filed the same morning. Round three queued three more
+(TfidfTransformer and SpectralEmbedding in scikit-learn, quadrature-based moments in
+SciPy) from 21 candidates; the input-mutation sweep over 228 estimators and 79 metrics
+found nothing beyond the OrdinalEncoder bug already queued.
 
 ## Limits
 
-- PyTorch, ONNX and the RL libraries were not revisited in round two.
+- PyTorch, ONNX and the RL libraries were not revisited after round one; pandas and
+  polars were not reached.
 - ONNX export was tested on the development build with eight examples per operator.
 - Microsoft's repositories could not be searched from this PC, so two findings rest on a
   web search instead of a tracker search.

@@ -103,13 +103,41 @@ a mapping that lengthens a string is cut. A wider input dtype gives the right an
 which isolates the cause. No patch: widening costs a pass over the data, and whether to
 widen or to document is NumPy's decision.
 
+Round three added three findings from sweeps that run one property over a whole library
+surface (every estimator instance scikit-learn's own common tests build, every metric,
+every continuous distribution in SciPy's test list):
+
+(6) scikit-learn TfidfTransformer counts explicitly stored zeros as occurrences. The
+docstring defines the document frequency as "the number of documents in the document
+set that contain the term t"; a stored 0 is not an occurrence, yet the same counts with
+stored zeros give idf_ = [1, 1] instead of [1.2877, 1.2877]. The helper counts stored
+entries (np.bincount(X.indices)). Patch: count only non-zero stored values.
+
+(7) scikit-learn SpectralEmbedding.fit on sparse input sets self.affinity = "rbf". The
+library's own common check says an estimator "should not change or mutate the parameter
+... during fit"; here one sparse fit changes get_params(), clone() and every later dense
+fit. The common check only uses dense data. Patch: two lines.
+
+(8) SciPy's new distributions compute moments without a formula by integrating over the
+whole support; if the mass is far from zero the integrator never sees it, reports
+failure, and the code uses the result anyway. abs(Normal(mu=1e4)).mean() is 1.3e-119
+instead of 1e4. That the mean of |X| for X ~ N(1e4, 1) is 1e4 needs no reference. No
+patch: the remedy (split at the median, return NaN on failure, or warn) is a design choice.
+
+The mutation sweep (228 estimator instances, 8 input kinds, every public method, plus
+79 metrics) found nothing new; it re-found the queued OrdinalEncoder bug, which is
+evidence the sweep works rather than a second finding. Since round three every failing
+property's raw output is kept in its own timestamped file in results\runs\failures\.
+
 
 4. TWENTY-FIVE QUESTIONS A SKEPTICAL MAINTAINER OR INTERVIEWER WOULD ASK
 
-Q1. Forty-six candidates and five findings. Is that not a poor hit rate?
-A. Yes, and it is reported as measured. Most candidates were harness errors (15) or real
-behaviour already reported upstream (12). The bar is meant to throw candidates away; a
-higher queue count would mean a weaker bar, not a better campaign.
+Q1. Sixty-seven candidates and eight findings. Is that not a poor hit rate?
+A. It is reported as measured. Most candidates were harness errors (22), documented or
+by-design behaviour (10), or real behaviour already reported upstream (12). The bar is
+meant to throw candidates away; a higher queue count would mean a weaker bar. The yield
+per round rose (1 of 21, 4 of 25, 3 of 21) once effort moved to recent code and to
+whole-surface sweeps.
 
 Q2. Why did round one find almost nothing?
 A. It targeted old, heavily used APIs (PyTorch eager ops, Gymnasium, Stable-Baselines3)
@@ -130,7 +158,9 @@ nightly. For each queued finding the relevant source file on main was fetched an
 compared with the nightly's copy: identical for the three scikit-learn files; for SciPy
 the file moved in a refactor two days after the nightly, and the Uniform class is
 textually unchanged; for NumPy main changed strings.py after the nightly, but not the
-lines at fault. Where main was only read, not run, the reports say so.
+lines at fault. In round three the TfidfTransformer and SpectralEmbedding files were
+identical to main; the SciPy quadrature code is the same on main after the refactor (read,
+not run). Where main was only read, not run, the reports say so.
 
 Q5. Isn't the Uniform result just floating-point error, which SciPy does not promise to
 avoid?
@@ -174,8 +204,9 @@ versions first, and run in isolated mode so nothing from the project leaks in.
 Q11. Did the patches pass the upstream test suite?
 A. The relevant test modules, yes: sklearn/impute/tests (381 passed), the encoder tests
 (235 passed) and the encoder and imputer common tests, the hinge tests and metrics common
-tests, and SciPy's test_new_distributions.py (3244 passed) and test_continuous.py (1295
-passed). Not the full suites, and not on a source build: the patched files were dropped
+tests, SciPy's test_new_distributions.py (3244 passed) and test_continuous.py (1295
+passed), and in round three sklearn/feature_extraction/tests (195 passed) and the
+spectral embedding and clustering tests (78 passed) with their common tests. Not the full suites, and not on a source build: the patched files were dropped
 into a copy of the nightly wheel. Ten warning tests in sklearn's test_classification.py
 fail with and without the patch in this environment; that is recorded.
 
@@ -209,14 +240,15 @@ shapes only). The narrowing is written in the case file with the reason, so a re
 can see what is no longer tested.
 
 Q17. Why were the failing runs overwritten?
-A. matrix.py writes one file per suite and track, and reruns after harness fixes
-replaced the earlier files. That is a weakness. The evidence for each finding survives
-in its queue folder (versions.json from verify.py) and in its candidate record. A future
-change should timestamp run files.
+A. In round two, matrix.py wrote one file per suite and track, and reruns after harness
+fixes replaced the earlier files. The evidence for each round-two finding survives in its
+queue folder (versions.json from verify.py) and its candidate record. From round three,
+matrix.py also writes every failing property's output to its own timestamped file in
+resultsunsailures\, which later runs never overwrite.
 
 Q18. Are you sure each finding reproduces on the release, not only on dev?
 A. verify.py ran every repro in both interpreters and records reproduces_on_both. All
-five are true. Two round-two candidates were rejected precisely because they appeared
+eight are true. Two round-two candidates were rejected precisely because they appeared
 on only one build (fixed on dev).
 
 Q19. Why count np.strings.translate as rejected rather than a sixth finding?
@@ -240,7 +272,7 @@ A. Nothing, deliberately. The brief restricts the campaign to correctness. No te
 crashed an interpreter in round two, so queue\_crashes\ gained nothing.
 
 Q23. How much did this cost in downloads?
-A. Round two: a few megabytes of small wheels (Hypothesis, mpmath, pytest and their
+A. Round three: nothing. Round two: a few megabytes of small wheels (Hypothesis, mpmath, pytest and their
 dependencies) through the shared cache, plus source files and search results through
 the GitHub API. No download over 20 MB. Newer nightlies were checked first by their
 listing and not downloaded because they were not newer than the relevant main changes.
@@ -249,7 +281,7 @@ Q24. What would you do with more time?
 A. Run the suites with more examples in the areas that came up clean (scipy.differentiate,
 tanhsinh, nsum, sparse indexing, NumPy 2.x functions); compare scipy.special against
 mpmath at edge arguments; test pandas and polars string and datetime operations;
-timestamp the run files; and rerun the NumPy and SciPy repros on the first nightlies
+extend the scikit-learn sweeps to string and multi-output inputs; and rerun the NumPy and SciPy repros on the first nightlies
 built after the late-November main changes.
 
 Q25. Why should anyone trust these numbers?
@@ -257,3 +289,17 @@ A. Because they can be recomputed: scripts\check.ps1 rebuilds the tallies from t
 candidate files, every rejection has a reason and usually a link, every queued finding
 has a repro that anyone can run in two interpreters, and the searches are saved with
 their results. The low yield is part of the record, not hidden by it.
+
+Q26 (round three). Every scikit-learn estimator and no mutation bug besides one already
+queued: does that mean the sweep is too weak?
+A. The sweep re-found the known OrdinalEncoder bug from a generic property, so it can see
+this class of bug. 228 instances on 8 input kinds with every public method is broad but
+shallow: one small dataset per kind, default or test parameters only. A clean result is
+evidence that input mutation is rare in scikit-learn, not proof that it is absent.
+
+Q27 (round three). Why reject documented sparse/dense differences instead of reporting
+them as surprising?
+A. The bar excludes documented behaviour. Each rejection quotes the sentence that allows
+it (for example "Only available when X is dense" for LinearRegression.singular_, the
+sparse intercept decay for SGD, "the best found split may vary" for forests). A
+maintainer would close these as expected, and that cost is what the bar avoids.

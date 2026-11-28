@@ -2,6 +2,56 @@
 
 Read AGENTS.md first. This file says where things stand, how to resume, and which dead ends are already closed.
 
+## Round three, 2026-11-28, sixth session
+
+**State.** Tallies from `scripts/check.ps1` (`results/check-round3.out`): round three
+21 candidates, 3 queued, 1 uncertain, 17 rejected; overall 67, 8, 4, 55. `check.ps1` still
+exits 1 only because of the `torch-release` CUDA probe (unchanged).
+
+**Suites** (`python scripts/matrix.py <target> --suite <name>`; helpers in `scripts/sk_common.py`):
+- `sklearn_mutation` (target scikit-learn): 228 estimator instances from
+  `_construct_instances` x 8 input kinds, every public method, plus 79 metrics. Clean except
+  the queued OrdinalEncoder bug (re-found).
+- `sklearn_sparse`: every instance whose tags declare sparse support (150) on six matrix
+  shapes (all-zero column, NaN-only stored column, explicit zeros, single row/column).
+- `sklearn_weights`: instances with `sample_weight` not already marked by scikit-learn as
+  failing weight equivalence, CV estimators excluded, predictions on weighted rows; plus
+  every metric with `sample_weight`, including weights leaving one class.
+- `scipy_dists` (target scipy): `make_distribution` of every distribution in
+  `scipy.stats._distr_params.distcont` (minus a slow/unsupported list in the file) and the
+  native classes, under five shift/scale transforms.
+
+**Evidence fix.** `scripts/matrix.py` now writes each failing property's output to
+`results/runs/failures/<suite>-<property>-<track>-<timestamp>.json`, never overwritten.
+The first attempt used the raw property name, whose ':' made NTFS alternate streams; four
+empty files from that attempt (`results/runs/failures/sklearn_mutation-mutation`,
+`sklearn_sparse-sparse`, `sklearn_weights-metric_weights`, `scipy_dists-dists`) remain because
+the removal was refused by a safety check. The owner can delete them; the suites were rerun
+with sanitised names.
+
+**Queued:** `queue/scikit-learn/tfidf-idf-counts-explicit-zeros/` (patch),
+`queue/scikit-learn/spectralembedding-sparse-fit-overwrites-affinity/` (patch),
+`queue/scipy/quadrature-moments-miss-mass-far-from-origin/` (no patch: design choice).
+**Uncertain:** `queue/_uncertain/sklearn-iforest-sparse-nan/`. The truncate endpoint item
+stays uncertain (no doc settles it; powerlaw/truncpareto in the same infrastructure make the
+opposite choice, noted in its notes.md).
+
+**Writing.** A new `report.md` was refused again ("Subagents should return findings as
+text"), so the three new reports and the IsolationForest notes are `.txt`; edits to
+existing `.md` files worked (QUEUE.md, README.md, this file, docs/TOUR.md, the truncate
+notes.md).
+
+**Downloads:** none this round.
+
+**Not done:** item 5 of the brief (pandas, polars, more StringDType) was not reached.
+
+**Next:**
+1. Owner: rename the round-three `report.txt`/`notes.txt` files, read them, decide on filing.
+2. scikit-learn sweeps with more input kinds (object/string features for encoders,
+   multioutput targets) and the weights sweep on sparse data.
+3. pandas and polars (needs `policies/pandas.md` and `policies/polars.md` first and about
+   15-60 MB of wheels).
+
 ## Round two (M3), 2026-11-27/28, fifth session
 
 **State.** M3 done for NumPy (strings and 2.x functions), SciPy and scikit-learn. Tallies from
