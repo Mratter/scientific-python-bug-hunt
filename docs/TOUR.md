@@ -244,7 +244,8 @@ A. In round two, matrix.py wrote one file per suite and track, and reruns after 
 fixes replaced the earlier files. The evidence for each round-two finding survives in its
 queue folder (versions.json from verify.py) and its candidate record. From round three,
 matrix.py also writes every failing property's output to its own timestamped file in
-resultsunsailures\, which later runs never overwrite.
+results
+unsailures\, which later runs never overwrite.
 
 Q18. Are you sure each finding reproduces on the release, not only on dev?
 A. verify.py ran every repro in both interpreters and records reproduces_on_both. All
