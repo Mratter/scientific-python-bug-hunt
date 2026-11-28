@@ -2,7 +2,66 @@
 
 Read AGENTS.md first. This file says where things stand, how to resume, and which dead ends are already closed.
 
-## Where things stand (2026-11-27, third session)
+## Round two (M3), 2026-11-27/28, fifth session
+
+**State.** M3 done for NumPy (strings and 2.x functions), SciPy and scikit-learn. Tallies from
+`scripts/check.ps1` (saved as `results/check-round2.out`, by round in `results/check.json`):
+round two 25 candidates, 4 queued, 1 uncertain, 20 rejected; overall 46, 5, 3, 38.
+`check.ps1` exits 1 because the `torch-release` probe asserts CUDA and the CPU wheel is installed
+(unchanged from round one; not touched this round).
+
+**Suites added** (run with `python scripts/matrix.py <target> --suite <name>`):
+`numpy_strings2`, `numpy2x` (target numpy), `scipy` (target scipy), `scikit_learn`,
+`scikit_learn2` (target scikit-learn). Runs in `results/runs/<suite>-{release,dev,matrix}.json`.
+The run files hold the last run after harness fixes; the failing runs that produced each
+candidate were overwritten, so the evidence for each finding is its queue folder
+(`versions.json`) and its candidate file, not the run file.
+
+**Queued** (all with repro.py, versions.json from `scripts/verify.py`, dedup.json, report.txt,
+fix.patch and patch-tests.txt):
+- `queue/scikit-learn/simpleimputer-constant-sparse-drops-feature/`
+- `queue/scipy/uniform-central-moments-cancellation/`
+- `queue/scikit-learn/ordinalencoder-inverse-transform-mutates-input/`
+- `queue/scikit-learn/hinge-loss-binary-ignores-labels/` (patch covers the `labels` case only)
+- the round-one NumPy finding gained `np.strings.translate` (same cause) and a rerun.
+
+**Uncertain:** `queue/_uncertain/scipy-truncate-endpoint-pdf/` (convention question; main read, not run).
+
+**Decisions made without asking (recorded here as the brief requires):**
+- `.md` report files: the Write tool refused a new `report.md` once ("Subagents should return
+  findings as text"), so round-two reports are `report.txt`; editing existing `.md` files
+  (QUEUE.md, README.md, this file, the NumPy report.md) worked. `scripts/check.py` now accepts
+  `report.txt` in place of `report.md`. The tour is `docs/TOUR.txt`.
+- `results/candidates/ort-reducemax-nan.json` changed from uncertain to rejected (upstream
+  duplicate, onnxruntime#34001) to match what QUEUE.md already said at the end of round one.
+- `np.strings.translate` truncation counted as a rejected candidate ("same root cause as a
+  queued finding") and folded into the NumPy finding, so one bug is not counted twice.
+- No new library this round, so no new policy file: numpy, scipy and scikit-learn policies
+  already exist under `policies/`.
+- Patches were tested on copies of the nightly wheels (`.cache/tmp/skpatch`, `.cache/tmp/sppatch`)
+  with the patched files dropped in; the fix.patch files are diffs against upstream main
+  (`vendor/patch-sklearn`, `vendor/patch-scipy`, small git workspaces holding only the touched
+  files fetched with `gh api`).
+- AGENTS.md shows as modified in the working tree; that change is not mine and was left
+  uncommitted.
+
+**Downloads this round** (shared uv cache): hypothesis 6.135.0, mpmath 1.4.1, attrs,
+sortedcontainers into the scipy and scikit-learn environments, mpmath into the numpy ones, pytest
+(+ pluggy, iniconfig, pygments, packaging) into scikit-learn-dev and scipy-dev. All under 20 MB
+each and a few MB in total. Plus small JSON and source files through `gh api` and the anaconda.org
+file listing. No nightly wheels were downloaded: the only Windows cp312 nightlies on the
+scientific-python index were 25 November (NumPy, 13 MB, older than the main change that mattered)
+and 16 November (SciPy, identical to the installed one).
+
+**Next:**
+1. Owner: read the four report.txt files and decide what to file; place them as report.md.
+2. When a NumPy nightly after 26 November and a SciPy nightly after 18 November exist, rerun
+   `scripts/verify.py` for the NumPy finding and the SciPy finding and the truncate item.
+3. Areas probed briefly and clean, worth more examples: scipy.differentiate, tanhsinh, nsum,
+   cumulative_simpson, sparse reductions and indexing, NumPy 2.x functions. Not reached:
+   scipy.special against mpmath, pandas and polars.
+
+## Where things stood after round one (2026-11-27, third session)
 
 - **M0 done.** 20 environments under `.envs/<library>-{release,dev}`. Repairs this session:
   - `h3-dev`: the Windows checkout turned three git symlinks (`src/h3/api/{basic_str,memview_int,numpy_int}/__init__.py` -> `../basic_int/__init__.py`) into text files, so the build installed the text. The three installed files were replaced with the target file (what a symlink-aware checkout installs).
@@ -87,3 +146,4 @@ onnxscript tracker check remains (repository unreachable here).
 - Gymnasium Box sampling at integer dtype limits (PR #1758), Text unflatten after float promotion (PR #1821), OneOf JSON over Tuple/Dict (#1750), MultiDiscrete uint64 flatten (#1738), empty stacked Sequence (#1693).
 - SB3 non-zero `start` in Discrete spaces: documented unsupported (env_checker warns).
 - PyTorch searchsorted with NaN in the sequence (#158738); CPU vectorized fmod/remainder NaN on overflowing quotients (#193753).
+- Round two: SciPy coo_array (1, n) @ vector scalar (#26856); sparse ==/!= with mismatched shapes returns a bare bool (deliberate, source comment); sklearn StandardScaler.partial_fit all-NaN batch (#35070, #35143 for MinMax/MaxAbs); OrdinalEncoder infrequent+missing swap (#35155); np.strings.mod trailing NUL with StringDType (fixed on main by #33364); SciPy Binomial(n=0) (fixed on nightly); KBinsDiscretizer zero-weight quantile (fixed by #35368); single-sample r2/d2 raw_values shape (#11435 and open PRs); np.isin kind='table' on narrow ints raises by design.

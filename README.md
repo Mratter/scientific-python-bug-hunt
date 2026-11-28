@@ -16,36 +16,49 @@ survive a strict bar. Nothing has been filed upstream; see [QUEUE.md](QUEUE.md).
   documentation, and searched for in the upstream tracker, with the searches recorded.
 
 Libraries covered in round one: Gymnasium, Stable-Baselines3, NumPy, PyTorch (eager and
-ONNX export), h3 and XGBoost.
+ONNX export), h3 and XGBoost. Round two: the rest of `numpy.strings` (bytes arrays,
+`translate`, `mod`, mixed StringDType and fixed-width arguments, string-to-number casts),
+NumPy functions added in 2.x, SciPy (sparse arrays against dense, n-D COO, `differentiate`,
+`tanhsinh`, `nsum`, `cumulative_simpson`, the new distribution classes against the old
+ones) and scikit-learn (metrics with weights against repeated rows, clustering metrics
+against their definitions, sparse against dense transformers, encoder round trips,
+`partial_fit` against `fit`).
 
 ## Result
 
-| Outcome | Count |
-| --- | ---: |
-| Candidates generated | 21 |
-| Queued (meets every bar) | 1 |
-| Uncertain (one or more checks missing) | 2 |
-| Rejected: already reported upstream | 9 |
-| Rejected: harness error | 6 |
-| Rejected: fixed on the development build | 1 |
-| Rejected: documented behaviour | 1 |
-| Rejected: invalid input | 1 |
+| Outcome | Round 1 | Round 2 | Total |
+| --- | ---: | ---: | ---: |
+| Candidates generated | 21 | 25 | 46 |
+| Queued (meets every bar) | 1 | 4 | 5 |
+| Uncertain (one or more checks missing) | 2 | 1 | 3 |
+| Rejected: already reported upstream | 9 | 3 | 12 |
+| Rejected: harness error | 6 | 9 | 15 |
+| Rejected: fixed on the development build or main | 1 | 3 | 4 |
+| Rejected: documented, by design, or invalid input | 2 | 3 | 5 |
+| Rejected: same root cause as a queued finding, or under upstream discussion | 0 | 2 | 2 |
 
-The counts come from `scripts/check.ps1` (`results/check.json`), plus one duplicate found
-afterwards by web search; raw runs are in `results/runs/`.
+The counts come from `scripts/check.ps1` (`results/check.json`, by round; the run of
+28 November is saved as `results/check-round2.out`). Raw runs are in `results/runs/`.
+Round one's ONNX Runtime duplicate, found by web search, is now recorded in its
+candidate file too.
 
-The honest headline is that yield was low. The trackers of the most popular libraries
-already contain many reports from similar automated campaigns, so most real mismatches
-turned out to be known. One finding, in NumPy, is new as far as 27 recorded searches can
-tell.
+Round one's yield was low: the trackers of the most popular libraries already hold many
+reports from similar automated campaigns. Round two moved to newer or rarely combined
+code paths and to relations with exact answers, and queued four findings (three in
+scikit-learn, one in SciPy), each with a tested patch. Three real round-two mismatches
+were still duplicates, one filed the same morning.
 
 ## Limits
 
-- Round one only; SciPy and scikit-learn were not tested.
+- PyTorch, ONNX and the RL libraries were not revisited in round two.
 - ONNX export was tested on the development build with eight examples per operator.
 - Microsoft's repositories could not be searched from this PC, so two findings rest on a
   web search instead of a tracker search.
-- No fix patches were written.
+- Patches were tested against copies of the nightly wheels with the patched files
+  dropped in, not source builds; the SciPy patch targets main's new file layout, which
+  no available nightly has yet.
+- Some development fixes landed on main after the newest Windows nightly (NumPy
+  25 November, SciPy 16 November); for those, "still on main" rests on reading the source.
 
 ## Reproducing
 
