@@ -1,0 +1,296 @@
+{
+  "at": "2026-11-28T04:43:32.188036+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss single class",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Enforce positive sample_weight",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/15531",
+          "state": "open"
+        },
+        {
+          "title": "FIX `LogisticRegressionCV.score` and `_BaseScorer` metadata routing",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/30859",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Implementing Averaged SGD",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3480",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss labels ignored binary",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss one class y_true",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FEA Add array API support for hinge_loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34749",
+          "state": "closed"
+        },
+        {
+          "title": "FIX `LogisticRegressionCV.score` and `_BaseScorer` metadata routing",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/30859",
+          "state": "closed"
+        },
+        {
+          "title": "FIX classification metrics raise on empty input",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32549",
+          "state": "closed"
+        },
+        {
+          "title": "FEAT: Add adjusted_r2_score metric",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32143",
+          "state": "closed"
+        },
+        {
+          "title": "FEAT: Add adjusted_r2_score metric",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32142",
+          "state": "closed"
+        },
+        {
+          "title": "Feature adjusted r2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32141",
+          "state": "closed"
+        },
+        {
+          "title": "fix(areaScores): consistency b/w aupr auroc",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/26176",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Raises error in hinge_loss when 'pred_decision' is invalid",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19643",
+          "state": "closed"
+        },
+        {
+          "title": "Add sample weight support to more metrics",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/3450",
+          "state": "closed"
+        },
+        {
+          "title": "roc_auc_score fails if dtype is object",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/2723",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "FIX bug where hinge_loss(..., neg_label=1) would produce incorrect results",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1883",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss all positive",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Enforce positive sample_weight",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/15531",
+          "state": "open"
+        },
+        {
+          "title": "pos_label in PrecisionRecallDisplay and RocCurveDisplay",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/18101",
+          "state": "open"
+        },
+        {
+          "title": "Add sample weight support to more metrics",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/3450",
+          "state": "closed"
+        },
+        {
+          "title": "MSE is negative when returned by cross_val_score ",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/2439",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "FIX bug where hinge_loss(..., neg_label=1) would produce incorrect results",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1883",
+          "state": "closed"
+        },
+        {
+          "title": "WIP: Adding Passive Aggressive learning rates",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1259",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss LabelBinarizer",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FEA Add array API support for hinge_loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34749",
+          "state": "closed"
+        },
+        {
+          "title": "Make more of the \"tools\" of scikit-learn Array API compatible",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/26024",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "FIX bug where hinge_loss(..., neg_label=1) would produce incorrect results",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1883",
+          "state": "closed"
+        },
+        {
+          "title": "Testing log_loss and hinge_loss under THRESHOLDED_METRICS",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2717",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss wrong binary labels",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "Testing log_loss and hinge_loss under THRESHOLDED_METRICS",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2717",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss only one label",
+      "kind": "issues",
+      "total": 13,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Enforce positive sample_weight",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/15531",
+          "state": "open"
+        },
+        {
+          "title": "FEA Add array API support for hinge_loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34749",
+          "state": "closed"
+        },
+        {
+          "title": "Make more of the \"tools\" of scikit-learn Array API compatible",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/26024",
+          "state": "closed"
+        },
+        {
+          "title": "FEA Implementation of \"threshold-dependent metric per threshold value\" curve",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25639",
+          "state": "closed"
+        },
+        {
+          "title": "FIX classification metrics raise on empty input",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32549",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Raises error in hinge_loss when 'pred_decision' is invalid",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19643",
+          "state": "closed"
+        },
+        {
+          "title": "Add sample weight support to more metrics",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/3450",
+          "state": "closed"
+        },
+        {
+          "title": "roc_auc_score fails if dtype is object",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/2723",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] Implements Multiclass hinge loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3607",
+          "state": "closed"
+        },
+        {
+          "title": "FIX bug where hinge_loss(..., neg_label=1) would produce incorrect results",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1883",
+          "state": "closed"
+        },
+        {
+          "title": "Testing log_loss and hinge_loss under THRESHOLDED_METRICS",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2717",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Implementing Averaged SGD",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3480",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn hinge_loss committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "DOC Fix and amend `hinge_loss` docstring (#33054)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/bb4b88c090b76678f6670feaa90f13d2b536acc0"
+        },
+        {
+          "title": "DOC: Add reference links to hinge loss API documentation (#33169)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/680faf4c4b4721a325092b5419e074fb0c40f8d3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "at": "2026-11-28T04:25:22.778556+00:00",
+  "searches": [
+    {
+      "query": "repo:numpy/numpy strings.mod StringDType",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: Some functions in `numpy.strings` cannot be overridden via __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/28732",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.strings.mod null",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy StringDType trailing null mod",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy _to_bytes_or_str_array StringDType",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: Some functions in `numpy.strings` cannot be overridden via __array_function__",
+          "url": "https://github.com/numpy/numpy/issues/28732",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy StringDType trailing nul lost",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: preserve StringDType strings in isin",
+          "url": "https://github.com/numpy/numpy/pull/32436",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:numpy/numpy np.char.mod StringDType",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy StringDType na_object mod",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy _to_bytes_or_str_array committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:numpy/numpy strings mod StringDType committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

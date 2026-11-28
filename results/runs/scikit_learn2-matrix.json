@@ -1,0 +1,180 @@
+{
+  "target": "scikit-learn",
+  "suite": "scikit_learn2",
+  "only": null,
+  "at": "2026-11-28T04:28:46.143714+00:00",
+  "versions": {
+    "release": "1.9.1",
+    "dev": "1.10.dev0"
+  },
+  "properties": [
+    "dcg_ndcg_match_definition",
+    "kbins_weights_equal_repetition",
+    "onehot_roundtrip",
+    "ordinal_roundtrip",
+    "partial_fit_equals_fit",
+    "top_k_accuracy_matches_definition"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "dcg_ndcg_match_definition | AssertionError | cases_scikit_learn2.py:25",
+      "both": true,
+      "property": "dcg_ndcg_match_definition",
+      "error": [
+        "AssertionError",
+        "dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: dcg_ndcg_match_definition(\n    n=2,  # or any other generated value\n    data=data(...),\n    k=None,  # or any other generated value\n    ignore_ties=True,\n)",
+          "Draw 1: [0.0, 1.0]",
+          "Draw 2: [0.0, 0.0]",
+          "dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]: got=1.0 expected=0.6309297535714575"
+        ],
+        "dev": [
+          "Falsifying example: dcg_ndcg_match_definition(\n    n=2,  # or any other generated value\n    data=data(...),\n    k=None,  # or any other generated value\n    ignore_ties=True,\n)",
+          "Draw 1: [0.0, 1.0]",
+          "Draw 2: [0.0, 0.0]",
+          "dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]: got=1.0 expected=0.6309297535714575"
+        ]
+      }
+    },
+    {
+      "signature": "kbins_weights_equal_repetition | AssertionError | cases_scikit_learn2.py:24",
+      "both": false,
+      "property": "kbins_weights_equal_repetition",
+      "error": [
+        "AssertionError",
+        "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: shape (1,) != (2,)"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: kbins_weights_equal_repetition(\n    values=[-2.0, -2.0, 0.0],\n    data=data(...),\n    strategy='quantile',\n    n_bins=2,  # or any other generated value\n)",
+          "Draw 1: [0, 0, 2]",
+          "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: got=array([0.]) expected=array([-inf,  inf])"
+        ]
+      }
+    },
+    {
+      "signature": "kbins_weights_equal_repetition | AssertionError | cases_scikit_learn2.py:25",
+      "both": false,
+      "property": "kbins_weights_equal_repetition",
+      "error": [
+        "AssertionError",
+        "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]"
+      ],
+      "tracks": {
+        "dev": [
+          "Falsifying example: kbins_weights_equal_repetition(\n    values=[-2.0, -2.0, 0.0],\n    data=data(...),\n    strategy='quantile',\n    n_bins=2,  # or any other generated value\n)",
+          "Draw 1: [0, 0, 2]",
+          "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: got=array([0., 0.]) expected=array([-inf,  inf])"
+        ]
+      }
+    },
+    {
+      "signature": "onehot_roundtrip | ValueError | validation.py:1115",
+      "both": false,
+      "property": "onehot_roundtrip",
+      "error": [
+        "ValueError",
+        "Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required."
+      ],
+      "tracks": {
+        "dev": [
+          "Falsifying example: onehot_roundtrip(\n    # The test sometimes passed when commented parts were varied together.\n    rows=[('a', 1.0)],\n    drop='first',\n    min_frequency=None,  # or any other generated value\n    max_categories=None,  # or any other generated value\n    sparse_output=False,  # or any other generated value\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\sklearn\\utils\\validation.py:1115",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\sklearn\\utils\\validation.py:1116"
+        ]
+      }
+    },
+    {
+      "signature": "onehot_roundtrip | ValueError | validation.py:1122",
+      "both": false,
+      "property": "onehot_roundtrip",
+      "error": [
+        "ValueError",
+        "Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required."
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: onehot_roundtrip(\n    # The test sometimes passed when commented parts were varied together.\n    rows=[('a', 1.0)],\n    drop='first',\n    min_frequency=None,  # or any other generated value\n    max_categories=None,  # or any other generated value\n    sparse_output=False,  # or any other generated value\n)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\utils\\validation.py:1122",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\utils\\validation.py:1123"
+        ]
+      }
+    },
+    {
+      "signature": "ordinal_roundtrip | AssertionError | cases_scikit_learn2.py:82",
+      "both": true,
+      "property": "ordinal_roundtrip",
+      "error": [
+        "AssertionError",
+        ""
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: ordinal_roundtrip(\n    # The test always failed when commented parts were varied together.\n    rows=[('a', 1.0), ('a', 2.0), ('a', nan)],\n    min_frequency=None,  # or any other generated value\n    max_categories=2,\n    encoded_missing=nan,  # or any other generated value\n)",
+          "column 0 row 0: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 0 row 1: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 0 row 2: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 1 row 0: X=1.0 code=np.float64(1.0) back=nan infrequent=array([1.0], dtype=object)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:400",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:461"
+        ],
+        "dev": [
+          "Falsifying example: ordinal_roundtrip(\n    # The test always failed when commented parts were varied together.\n    rows=[('a', 1.0), ('a', 2.0), ('a', nan)],\n    min_frequency=None,  # or any other generated value\n    max_categories=2,\n    encoded_missing=nan,  # or any other generated value\n)",
+          "column 0 row 0: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 0 row 1: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 0 row 2: X='a' code=np.float64(0.0) back='a' infrequent=None",
+          "column 1 row 0: X=1.0 code=np.float64(1.0) back=nan infrequent=array([1.0], dtype=object)",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:402",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:463"
+        ]
+      }
+    },
+    {
+      "signature": "partial_fit_equals_fit | AssertionError | cases_scikit_learn2.py:25",
+      "both": true,
+      "property": "partial_fit_equals_fit",
+      "error": [
+        "AssertionError",
+        "StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: partial_fit_equals_fit(\n    # The test always failed when commented parts were varied together.\n    rows=[[-3.0, -3.0], [-3.0, nan]],\n    chunks=2,\n    weighted=False,  # or any other generated value\n    name='StandardScaler',  # or any other generated value\n)",
+          "StandardScaler.mean_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([-3., -3.]) expected=array([-3., -3.])",
+          "StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([ 0., nan]) expected=array([0., 0.])",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1096",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1097",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1106",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1107"
+        ],
+        "dev": [
+          "Falsifying example: partial_fit_equals_fit(\n    # The test always failed when commented parts were varied together.\n    rows=[[-3.0, -3.0], [-3.0, nan]],\n    chunks=2,\n    weighted=False,  # or any other generated value\n    name='StandardScaler',  # or any other generated value\n)",
+          "StandardScaler.mean_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([-3., -3.]) expected=array([-3., -3.])",
+          "StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([ 0., nan]) expected=array([0., 0.])",
+          "Explanation:",
+          "    These lines were always and only run by failing examples:",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1097",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1107",
+          "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-dev\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1108"
+        ]
+      }
+    }
+  ]
+}

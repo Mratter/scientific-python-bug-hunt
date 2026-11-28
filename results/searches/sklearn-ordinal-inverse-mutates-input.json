@@ -1,0 +1,143 @@
+{
+  "at": "2026-11-28T04:32:48.592995+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform modifies input",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn inverse_transform modifies input in place",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG] ENH: Adds inverse_transform to ColumnTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11639",
+          "state": "open"
+        },
+        {
+          "title": "ENH Adds infrequent categories to OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16018",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] ENH allow extraction of subsequence pipeline",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8431",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Add fixed width discretization to scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/7668",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform in-place",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds nan passthrough in OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19069",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] NaN Support for OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13028",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] allow unknowns in OrdinalEncoder transform",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16959",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn inverse_transform mutates X encoded_missing_value",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform changes array",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "`OrdinalEncoder` surprising behavior: missing values are treated as unknown categories first",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/34387",
+          "state": "open"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] New Feature - CyclicalEncorder (cosine/sine) in preprocessing",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/20259",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds nan passthrough in OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19069",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] NaN Support for OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13028",
+          "state": "closed"
+        },
+        {
+          "title": "FEA allow unknowns in OrdinalEncoder transform",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/17406",
+          "state": "closed"
+        },
+        {
+          "title": "Handle Error Policy in OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/13488",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Handle missing values in OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12045",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] allow unknowns in OrdinalEncoder transform",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16959",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Unary encoder -- continued",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12893",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] OrdinalEncoder functionality for unknown categories when transforming",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13808",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG + 1] ENH: new CategoricalEncoder class",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/9151",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

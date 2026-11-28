@@ -1,0 +1,490 @@
+{
+  "at": "2026-11-28T04:19:01.845688+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer constant sparse",
+      "kind": "issues",
+      "total": 36,
+      "complete": true,
+      "matches": [
+        {
+          "title": "inconsistent treatment of None and np.NaN in SimpleImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/17625",
+          "state": "open"
+        },
+        {
+          "title": "[MRG] SimpleImputer: Handle string features where all values are missing",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/18860",
+          "state": "open"
+        },
+        {
+          "title": "I think OneHotEncoder should be able to handle mixed data types",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/18073",
+          "state": "open"
+        },
+        {
+          "title": "[MRG] ENH add an option to drop full missing features in MissingIndicator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13491",
+          "state": "closed"
+        },
+        {
+          "title": "Support standard data science use-case",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/10603",
+          "state": "closed"
+        },
+        {
+          "title": "FIX SimpleImputer: fix inverse_transform for all-NaN columns with add_indicator=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34008",
+          "state": "closed"
+        },
+        {
+          "title": "Restrictive casting check for imputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/32692",
+          "state": "closed"
+        },
+        {
+          "title": "MNT Clean-up deprecations for 1.8: Imputer drops empty feature when keep_empty_features=False even if strategy='constant'",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32266",
+          "state": "closed"
+        },
+        {
+          "title": "FEA add Cholesky based Newton solver to GLMs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/23314",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Add support for np.nan values in SplineTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28043",
+          "state": "closed"
+        },
+        {
+          "title": "Partial dependence broken when categorical_features has an empty list",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/31077",
+          "state": "closed"
+        },
+        {
+          "title": "Mixed-type imputation for IterativeImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/17087",
+          "state": "closed"
+        },
+        {
+          "title": "FIX make sure IterativeImputer does not skip iterative process when keep_empty_features=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29779",
+          "state": "closed"
+        },
+        {
+          "title": "Using ColumnTransformer when not all specified columns present in data",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/15781",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] ENH Add 'minimum' and 'maximum' strategies to SimpleImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27986",
+          "state": "closed"
+        },
+        {
+          "title": "Inconsistent numbers of samples issue with fit_params in CalibratedClassifierCV",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/23422",
+          "state": "closed"
+        },
+        {
+          "title": "sklearn.compose.ColumnTransformer do not keep transformers` desired dtype of output",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/24182",
+          "state": "closed"
+        },
+        {
+          "title": "PartialDependence categorical not working with missings",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/25401",
+          "state": "closed"
+        },
+        {
+          "title": "SimpleImputer cannot impute pd.DataFrame of StringDtype",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/21112",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add categorical imputation to IterativeImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/17346",
+          "state": "closed"
+        },
+        {
+          "title": "FIX Fixes encoders for string dtypes",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15763",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Allow precomputed mask as input for MissingIndicator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15089",
+          "state": "closed"
+        },
+        {
+          "title": "SimpleImputer to crash on constant Imputation with string value when dataset is encoded numerically",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/17421",
+          "state": "closed"
+        },
+        {
+          "title": "ColumnTransformer requires at least one column for each part it transforms",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/12071",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Adds Permutation Importance",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13146",
+          "state": "closed"
+        },
+        {
+          "title": "HashingVectorizer fails when data has None values",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/12347",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Native support for missing values in GBDTs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13911",
+          "state": "closed"
+        },
+        {
+          "title": "Confusing pretty print repr for nested Pipeline",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/13372",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Parameter for stacking missing indicator into imputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12583",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG + 1] Fix pprint ellipsis",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13436",
+          "state": "closed"
+        },
+        {
+          "title": "ColumnTransformer not dropping string columns after encoding without Pipeline",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11969",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] SimpleImputer(strategy=\"constant\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11211",
+          "state": "closed"
+        },
+        {
+          "title": "TST test_bagging_regressor/classifier_with_missing_inputs fails with SimpleImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11482",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] MissingIndicator transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8075",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Basic version of MICE Imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8478",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer sparse drops column",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Release 1.7.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32092",
+          "state": "closed"
+        },
+        {
+          "title": "Inconsistent numbers of samples issue with fit_params in CalibratedClassifierCV",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/23422",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add categorical imputation to IterativeImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/17346",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Adds KNNImputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12852",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer sparse keep_empty_features constant",
+      "kind": "issues",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX SimpleImputer: fix inverse_transform for all-NaN columns with add_indicator=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34008",
+          "state": "closed"
+        },
+        {
+          "title": "MNT Clean-up deprecations for 1.8: Imputer drops empty feature when keep_empty_features=False even if strategy='constant'",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32266",
+          "state": "closed"
+        },
+        {
+          "title": "FIX make sure IterativeImputer does not skip iterative process when keep_empty_features=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29779",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer implicit zeros constant",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Handle np.nan / missing values in SplineTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/26793",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] SimpleImputer(strategy=\"constant\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11211",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] DOC add mixed categorical / continuous example with ColumnTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11197",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] MissingIndicator transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8075",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn _sparse_fit constant",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH Allow precomputed mask as input for MissingIndicator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15089",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] SimpleImputer(strategy=\"constant\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11211",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer sparse empty column removed",
+      "kind": "issues",
+      "total": 10,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG] ENH add an option to drop full missing features in MissingIndicator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13491",
+          "state": "closed"
+        },
+        {
+          "title": "FIX SimpleImputer: fix inverse_transform for all-NaN columns with add_indicator=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34008",
+          "state": "closed"
+        },
+        {
+          "title": "Release 1.7.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32092",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Display the number and names of output features",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/31937",
+          "state": "closed"
+        },
+        {
+          "title": "\u26a0\ufe0f CI failed on Linux_Docker.debian_atlas_32bit (last failure: Sep 03, 2024) \u26a0\ufe0f",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/25686",
+          "state": "closed"
+        },
+        {
+          "title": "Inconsistent numbers of samples issue with fit_params in CalibratedClassifierCV",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/23422",
+          "state": "closed"
+        },
+        {
+          "title": "Restore incremental quick build for docs",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11299",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] MissingIndicator transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8075",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] SimpleImputer(strategy=\"constant\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11211",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Basic version of MICE Imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8478",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer sparse all zeros column",
+      "kind": "issues",
+      "total": 14,
+      "complete": true,
+      "matches": [
+        {
+          "title": "SimpleImputer fails for columns with pandas string type",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/27349",
+          "state": "open"
+        },
+        {
+          "title": "`SimpleImputer` Fails with pyarrow String Types in sklearn",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/29291",
+          "state": "open"
+        },
+        {
+          "title": "Add missing values and categorical features when generating datasets",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/28952",
+          "state": "open"
+        },
+        {
+          "title": "[MRG] ENH add an option to drop full missing features in MissingIndicator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13491",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Add support for np.nan values in SplineTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28043",
+          "state": "closed"
+        },
+        {
+          "title": "FIX make sure IterativeImputer does not skip iterative process when keep_empty_features=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29779",
+          "state": "closed"
+        },
+        {
+          "title": "\u26a0\ufe0f CI failed on Linux_Docker.debian_atlas_32bit (last failure: Sep 03, 2024) \u26a0\ufe0f",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/25686",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Adds Permutation Importance",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13146",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] ENH Add support for dataframe in PDP",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/14028",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Warns when reference can not be found.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13365",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] MissingIndicator transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8075",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] SimpleImputer(strategy=\"constant\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11211",
+          "state": "closed"
+        },
+        {
+          "title": "Improve Imputer 'most_frequent' strategy",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/2888",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Basic version of MICE Imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8478",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn imputer sparse statistics_ nan constant",
+      "kind": "issues",
+      "total": 6,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX SimpleImputer: fix inverse_transform for all-NaN columns with add_indicator=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34008",
+          "state": "closed"
+        },
+        {
+          "title": "MNT Clean-up deprecations for 1.8: Imputer drops empty feature when keep_empty_features=False even if strategy='constant'",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32266",
+          "state": "closed"
+        },
+        {
+          "title": "FIX make sure IterativeImputer does not skip iterative process when keep_empty_features=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29779",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Parameter for stacking missing indicator into imputer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12583",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Basic version of MICE Imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8478",
+          "state": "closed"
+        },
+        {
+          "title": "FIX: Imputer fix for indicator_matrix in add_indicator_features option",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/6782",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn SimpleImputer sparse committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn impute constant sparse committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn keep_empty_features committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

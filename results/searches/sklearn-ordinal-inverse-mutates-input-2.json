@@ -1,0 +1,100 @@
+{
+  "at": "2026-11-28T04:33:35.965799+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform overwrites",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn inverse_transform side effect input array",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX SimpleImputer: fix inverse_transform for all-NaN columns with add_indicator=True",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34008",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] sample props (proposal 4)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16079",
+          "state": "closed"
+        },
+        {
+          "title": "FEA Add Self Training Estimator",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11682",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Unary encoder -- continued",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12893",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Add fixed width discretization to scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/7668",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Merge discrete branch into master",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/9342",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] QuantileTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8363",
+          "state": "closed"
+        },
+        {
+          "title": "MRG added OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1279",
+          "state": "closed"
+        },
+        {
+          "title": "MRG feature hashing transformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/909",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Missing values imputation",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2148",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Logistic Regression CV",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2862",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: RANSAC algorithm",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2025",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder encoded_missing_value inverse_transform input",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "OrdinalEncoder fails inverse_transform with np.nan as ",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/24082",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn inverse_transform copy committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

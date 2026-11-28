@@ -1,0 +1,45 @@
+{
+  "target": "scikit-learn",
+  "suite": "scikit-learn",
+  "only": null,
+  "at": "2026-11-28T04:29:43.551410+00:00",
+  "versions": {
+    "release": "1.9.1",
+    "dev": "1.10.dev0"
+  },
+  "properties": [
+    "clustering_metrics_match_definitions",
+    "imputer_weights_and_sparse",
+    "label_metric_permutation_invariant",
+    "label_metric_weights_equal_repetition",
+    "regression_multioutput_matches_columns",
+    "regression_weights_equal_repetition",
+    "score_metric_weights_equal_repetition",
+    "transformer_sparse_equals_dense"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "score_metric_weights_equal_repetition | AssertionError | cases_scikit_learn.py:29",
+      "both": true,
+      "property": "score_metric_weights_equal_repetition",
+      "error": [
+        "AssertionError",
+        "hinge weights=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] y_true=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] score=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: score_metric_weights_equal_repetition(\n    data=(array([0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]),\n     array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]),\n     array([0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]),\n     array([0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.])),\n    name='hinge',\n)",
+          "hinge weights=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] y_true=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] score=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]: got=2.0 expected=0.0"
+        ],
+        "dev": [
+          "Falsifying example: score_metric_weights_equal_repetition(\n    data=(array([0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]),\n     array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]),\n     array([0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]),\n     array([0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.])),\n    name='hinge',\n)",
+          "hinge weights=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] y_true=[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0] score=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]: got=2.0 expected=0.0"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+numpy release [('bytes_unary', 0), ('bytes_search', 0), ('bytes_replace', 0), ('bytes_padding', 0), ('bytes_partition', 0), ('translate_matches_str', 1), ('mod_matches_percent', 1), ('mixed_dtype_arguments', 0), ('multiply_matches_str', 0), ('cast_to_number_matches_python', 0)] 
+numpy dev [('bytes_unary', 0), ('bytes_search', 0), ('bytes_replace', 0), ('bytes_padding', 0), ('bytes_partition', 0), ('translate_matches_str', 1), ('mod_matches_percent', 1), ('mixed_dtype_arguments', 0), ('multiply_matches_str', 0), ('cast_to_number_matches_python', 0)] 
+   BOTH mod_matches_percent | AssertionError | cases_numpy_strings2.py:33 :: mod(0) differs from the Python method
+   BOTH translate_matches_str | AssertionError | cases_numpy_strings2.py:33 :: translate({97: 'SS'}) differs from the Python method

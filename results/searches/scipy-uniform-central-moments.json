@@ -1,0 +1,376 @@
+{
+  "at": "2026-11-28T04:36:31.650895+00:00",
+  "searches": [
+    {
+      "query": "repo:scipy/scipy Uniform skewness",
+      "kind": "issues",
+      "total": 15,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: scipy.stats.poisson_binom vectorization does not work for >64 inputs",
+          "url": "https://github.com/scipy/scipy/issues/24860",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats._distribution_infrastructure: add CuPy support",
+          "url": "https://github.com/scipy/scipy/pull/26381",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.ContinuousDistribution.lmoment: add population L-moments",
+          "url": "https://github.com/scipy/scipy/pull/23766",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: multivariate Wasserstein distance/EMD",
+          "url": "https://github.com/scipy/scipy/pull/17473",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: add Landau distribution",
+          "url": "https://github.com/scipy/scipy/pull/19145",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.lmoment: add function to calculate sample L-moments",
+          "url": "https://github.com/scipy/scipy/pull/19475",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: stats.ContinuousDistribution: improve doc generation; fix broken doctests by making `stats.Uniform` public again",
+          "url": "https://github.com/scipy/scipy/pull/22027",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: `gaussian_kde`'s `bw_method='silverman'` deviates from expected behavior",
+          "url": "https://github.com/scipy/scipy/issues/22403",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: ttest_rel and other tests return nan p-value when denominator is 0 but numerator is also 0, rather than 1 or 0.5 (as appropriate)",
+          "url": "https://github.com/scipy/scipy/issues/20179",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: beta negative binomial distribution",
+          "url": "https://github.com/scipy/scipy/pull/19385",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: allow single observation for equal variance in `stats.ttest_ind`",
+          "url": "https://github.com/scipy/scipy/pull/18081",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: use Boost implementation of skewnorm cdf/ppf",
+          "url": "https://github.com/scipy/scipy/pull/16770",
+          "state": "closed"
+        },
+        {
+          "title": "scipy.stats.skew doesn't work correctly for float point numbers",
+          "url": "https://github.com/scipy/scipy/issues/11086",
+          "state": "closed"
+        },
+        {
+          "title": "fix moments for invgamma",
+          "url": "https://github.com/scipy/scipy/pull/2849",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: wrong variance in powerlaw.stats (Trac #1548)",
+          "url": "https://github.com/scipy/scipy/issues/2073",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy Uniform kurtosis wrong",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: sunsetting `scipy.stats.mstats`",
+          "url": "https://github.com/scipy/scipy/issues/22194",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats._distribution_infrastructure: add CuPy support",
+          "url": "https://github.com/scipy/scipy/pull/26381",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.lmoment: add function to calculate sample L-moments",
+          "url": "https://github.com/scipy/scipy/pull/19475",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: beta negative binomial distribution",
+          "url": "https://github.com/scipy/scipy/pull/19385",
+          "state": "closed"
+        },
+        {
+          "title": "TST: stats: make `check_sample_var` two-sided",
+          "url": "https://github.com/scipy/scipy/pull/15723",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: added Moyal distribution to scipy.stats",
+          "url": "https://github.com/scipy/scipy/pull/8223",
+          "state": "closed"
+        },
+        {
+          "title": "fix moments for invgamma",
+          "url": "https://github.com/scipy/scipy/pull/2849",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy stats.Uniform moment central",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy new infrastructure moment cancellation",
+      "kind": "issues",
+      "total": 9,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "Tracking issue: custom methods for continuous distributions",
+          "url": "https://github.com/scipy/scipy/issues/17832",
+          "state": "open"
+        },
+        {
+          "title": "WIP: stats.UnivariateDistribution: add PyTorch support",
+          "url": "https://github.com/scipy/scipy/pull/26550",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.Binomial: add binomial distribution with new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/22312",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.lmoment: add function to calculate sample L-moments",
+          "url": "https://github.com/scipy/scipy/pull/19475",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: Add the Irwin-Hall distribution",
+          "url": "https://github.com/scipy/scipy/pull/20481",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add `scipy.special._ufuncs._iv_ratio`",
+          "url": "https://github.com/scipy/scipy/pull/20457",
+          "state": "closed"
+        },
+        {
+          "title": "TST: use Hypothesis for property-based tests",
+          "url": "https://github.com/scipy/scipy/pull/18927",
+          "state": "closed"
+        },
+        {
+          "title": "method to calculate Weibull parameters `c` and `scale` from mean and standard deviation",
+          "url": "https://github.com/scipy/scipy/issues/12134",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy central moment from raw moments cancellation",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats: Add the Irwin-Hall distribution",
+          "url": "https://github.com/scipy/scipy/pull/20481",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy Uniform moment large location",
+      "kind": "issues",
+      "total": 21,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: Failing tests on multiple architectures when building scipy 1.10.0 for Fedora",
+          "url": "https://github.com/scipy/scipy/issues/17912",
+          "state": "open"
+        },
+        {
+          "title": "RFC: stats: univariate distribution infrastructure",
+          "url": "https://github.com/scipy/scipy/issues/15928",
+          "state": "open"
+        },
+        {
+          "title": "ENH: linalg.qr: move the batching loop to C",
+          "url": "https://github.com/scipy/scipy/pull/24268",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: signal: add Whittaker-Henderson smoothing",
+          "url": "https://github.com/scipy/scipy/pull/22580",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: ILP64 BLAS/LAPACK support",
+          "url": "https://github.com/scipy/scipy/pull/22743",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: linalg.solve: implement banded solver in cpp",
+          "url": "https://github.com/scipy/scipy/pull/24123",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.lmoment: add function to calculate sample L-moments",
+          "url": "https://github.com/scipy/scipy/pull/19475",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add stats.qmc module with quasi Monte Carlo functionality",
+          "url": "https://github.com/scipy/scipy/pull/10844",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: parallelisation of `optimize._numdiff.approx_derivative`",
+          "url": "https://github.com/scipy/scipy/pull/22141",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: linalg: Rewrite `sqrtm` in C with low-level nD support",
+          "url": "https://github.com/scipy/scipy/pull/22406",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.Mixture`: add mixture distributions for new infrastructure",
+          "url": "https://github.com/scipy/scipy/pull/21700",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: `stats.Normal`: add new continuous distribution infrastructure + normal distribution",
+          "url": "https://github.com/scipy/scipy/pull/21050",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: fix vonmises fit for bad guess of location parameter",
+          "url": "https://github.com/scipy/scipy/pull/18190",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: add nonparametric one-sample quantile test and CI",
+          "url": "https://github.com/scipy/scipy/pull/12680",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: 1.10.0 release notes",
+          "url": "https://github.com/scipy/scipy/pull/17534",
+          "state": "closed"
+        },
+        {
+          "title": "[BUG] 1.8.0: pytest is failing in 5 units",
+          "url": "https://github.com/scipy/scipy/issues/16080",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: Integrate library UNU.RAN in `scipy.stats` [GSoC 2021]",
+          "url": "https://github.com/scipy/scipy/pull/14215",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Fix LatinHypercubes",
+          "url": "https://github.com/scipy/scipy/pull/13654",
+          "state": "closed"
+        },
+        {
+          "title": "ENH add generalized inverse Gaussian distribution to scipy.stats",
+          "url": "https://github.com/scipy/scipy/pull/8681",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Finite difference approximation of Jacobian matrix",
+          "url": "https://github.com/scipy/scipy/pull/4884",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add shgo for global optimization of NLPs.",
+          "url": "https://github.com/scipy/scipy/pull/8098",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy kurtosis negative Uniform",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: stats._distribution_infrastructure: add CuPy support",
+          "url": "https://github.com/scipy/scipy/pull/26381",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats.lmoment: add function to calculate sample L-moments",
+          "url": "https://github.com/scipy/scipy/pull/19475",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: stats.ContinuousDistribution: improve doc generation; fix broken doctests by making `stats.Uniform` public again",
+          "url": "https://github.com/scipy/scipy/pull/22027",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: beta negative binomial distribution",
+          "url": "https://github.com/scipy/scipy/pull/19385",
+          "state": "closed"
+        },
+        {
+          "title": "[DOC] Add example for kurtosis",
+          "url": "https://github.com/scipy/scipy/pull/10438",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy _moment_central_formula Uniform",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy Uniform moment committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy central moment committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

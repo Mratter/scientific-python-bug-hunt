@@ -1,0 +1,135 @@
+{
+  "at": "2026-11-28T04:19:38.138021+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn r2_score single sample multioutput raw_values",
+      "kind": "issues",
+      "total": 1,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX explained_variance_score returns NaN for single-sample inputs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34754",
+          "state": "open"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn r2_score n_samples less than two nan shape",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG] Partial dependence plots -- continued",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12599",
+          "state": "closed"
+        },
+        {
+          "title": "MRG: AdaBoost for regression and multi-class classification",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/522",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn d2_pinball_score single sample",
+      "kind": "issues",
+      "total": 9,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX explained_variance_score returns NaN for single-sample inputs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34754",
+          "state": "open"
+        },
+        {
+          "title": "`d2_tweedie_score` raises `ZeroDivisionError` when y_true is constant",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35402",
+          "state": "open"
+        },
+        {
+          "title": "FIX explained_variance_score is undefined with a single sample",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34623",
+          "state": "open"
+        },
+        {
+          "title": "Metrics which are degenerate with a single sample should raise an error if passed a single sample",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11435",
+          "state": "open"
+        },
+        {
+          "title": "TST add missing coverage for the D^2 single-sample guards",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34633",
+          "state": "closed"
+        },
+        {
+          "title": "FIX Handle zero-weight samples in regression scores",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34798",
+          "state": "closed"
+        },
+        {
+          "title": "FIX explained_variance_score is not well-defined with a single sample",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34756",
+          "state": "closed"
+        },
+        {
+          "title": "Made `_weighted_percentile` raise value error when weights are all zero.",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/31041",
+          "state": "closed"
+        },
+        {
+          "title": "TST Add common test for mixed array API inputs for metrics",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32755",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn raw_values returns float nan",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: Add overlay_dx_score metric for regression evaluation",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/32621",
+          "state": "closed"
+        },
+        {
+          "title": "Added mean_absolute_percentage_error in metrics fixes #10708",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15007",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn r2_score one sample returns nan scalar multioutput",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX explained_variance_score returns NaN for single-sample inputs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34754",
+          "state": "open"
+        },
+        {
+          "title": "`d2_tweedie_score` raises `ZeroDivisionError` when y_true is constant",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35402",
+          "state": "open"
+        },
+        {
+          "title": "Call to estimator.score() in RANSAC even if the produced input data set is too small - fix proposed",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/32908",
+          "state": "open"
+        },
+        {
+          "title": "ENH Use Array API in `r2_score`",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27904",
+          "state": "closed"
+        }
+      ]
+    }
+  ]
+}

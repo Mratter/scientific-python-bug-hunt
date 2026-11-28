@@ -1,0 +1,417 @@
+{
+  "at": "2026-11-28T04:29:47.341924+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn StandardScaler partial_fit nan",
+      "kind": "issues",
+      "total": 22,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: MinMaxScaler and MaxAbsScaler partial_fit produce NaN statistics after an all-NaN batch",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35143",
+          "state": "open"
+        },
+        {
+          "title": "Partial_fit for ColumnTransformer",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/22170",
+          "state": "open"
+        },
+        {
+          "title": "[RFC] Deprecate n_samples_seen_ in MaxAbsScaler and MinMaxScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11300",
+          "state": "open"
+        },
+        {
+          "title": "Fix MinMaxScaler and MaxAbsScaler partial_fit poisoned by all-NaN batch",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35281",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Make callbacks metadata routers",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34137",
+          "state": "open"
+        },
+        {
+          "title": "sklearn.preprocessing.StandardScaler gets NaN variance when partial_fit with sparse data",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16448",
+          "state": "closed"
+        },
+        {
+          "title": "Make an instance of ColumnTransformer pass the common test",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/27741",
+          "state": "closed"
+        },
+        {
+          "title": "ruff format",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28025",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16066",
+          "state": "closed"
+        },
+        {
+          "title": "Add support pd.Na in preprocessing module",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16498",
+          "state": "closed"
+        },
+        {
+          "title": "BUG avoid nan variance with sparse input in StandardScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16466",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15798",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Estimator tags",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/8022",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] GSoC 2014: Standard Extreme Learning Machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3306",
+          "state": "closed"
+        },
+        {
+          "title": "n_jobs in GridSearchCV issue (again in 0.18.1)",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/9264",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] ENH: Ignore NaNs in StandardScaler and scale",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11206",
+          "state": "closed"
+        },
+        {
+          "title": "Consistency issue in StandardScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/11234",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Disregard nan fix",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10457",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] FIX: enforce consistency between dense and sparse cases in StandardScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11235",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Ignore and pass-through NaN values in MaxAbsScaler and maxabs_scale",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11011",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1-1]  Refactoring and expanding sklearn.preprocessing scaling",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2514",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG + 2] Mlp with adam, nesterov's momentum, early stopping",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/5214",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn partial_fit all nan column variance",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ruff format",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28025",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] GSoC 2014: Standard Extreme Learning Machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3306",
+          "state": "closed"
+        },
+        {
+          "title": "n_jobs in GridSearchCV issue (again in 0.18.1)",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/9264",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Disregard nan fix",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10457",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] ENH: Ignore NaNs in StandardScaler and scale",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11206",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Multi-layer perceptron (MLP)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2120",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1-1]  Refactoring and expanding sklearn.preprocessing scaling",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2514",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn _incremental_mean_and_var nan",
+      "kind": "issues",
+      "total": 19,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: StandardScaler.partial_fit replaces an existing variance with NaN when a new dense batch has an all-NaN feature",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35070",
+          "state": "open"
+        },
+        {
+          "title": "FIX: prevent overflow in _incremental_mean_and_var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35250",
+          "state": "closed"
+        },
+        {
+          "title": "ENH add ARPACK solver to `IncrementalPCA` to avoid densifying sparse data",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29512",
+          "state": "open"
+        },
+        {
+          "title": "FIX: Prevent StandardScaler.partial_fit from replacing variance with \u2026",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35206",
+          "state": "closed"
+        },
+        {
+          "title": "BUG handle zero-count features in incremental variance",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35072",
+          "state": "closed"
+        },
+        {
+          "title": "FIX prevent overflow in _incremental_mean_and_var for large values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34664",
+          "state": "closed"
+        },
+        {
+          "title": "MNT Avoid catastrophic cancellation in mean_variance_axis",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19766",
+          "state": "closed"
+        },
+        {
+          "title": "FIX SplineTransformer does not output `nan` for constant features",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28421",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Make `y` and `groups` optional in StratifiedGroupKFold.split",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/31815",
+          "state": "closed"
+        },
+        {
+          "title": "Make standard scaler compatible to Array API",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27113",
+          "state": "closed"
+        },
+        {
+          "title": "ruff format",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28025",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT Parameters validation for sklearn.utils.row_norms ",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27084",
+          "state": "closed"
+        },
+        {
+          "title": "Consolidate _incremental_weighted_mean_and_var into _incremental_mean_and_var (Issue18573)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19422",
+          "state": "closed"
+        },
+        {
+          "title": "MRG fix Normalize for linear models when used with sample_weight",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19426",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16066",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15798",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Disregard nan fix",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10457",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] ENH: Ignore NaNs in StandardScaler and scale",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11206",
+          "state": "closed"
+        },
+        {
+          "title": "increment_mean_and_var can now handle NaN values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/10618",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn StandardScaler partial_fit var_ nan",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "sklearn.preprocessing.StandardScaler gets NaN variance when partial_fit with sparse data",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16448",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] FIX: enforce consistency between dense and sparse cases in StandardScaler",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11235",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn incremental variance nan batch",
+      "kind": "issues",
+      "total": 17,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: StandardScaler.partial_fit replaces an existing variance with NaN when a new dense batch has an all-NaN feature",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35070",
+          "state": "open"
+        },
+        {
+          "title": "TST: Use assert functions from `array-api-extra`",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34868",
+          "state": "open"
+        },
+        {
+          "title": "ENH add ARPACK solver to `IncrementalPCA` to avoid densifying sparse data",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29512",
+          "state": "open"
+        },
+        {
+          "title": "BUG handle zero-count features in incremental variance",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35072",
+          "state": "closed"
+        },
+        {
+          "title": "FIX: Prevent StandardScaler.partial_fit from replacing variance with \u2026",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35206",
+          "state": "closed"
+        },
+        {
+          "title": "Implementing partial_fit for NearestCentroid #12952",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/33335",
+          "state": "closed"
+        },
+        {
+          "title": "sklearn.preprocessing.StandardScaler gets NaN variance when partial_fit with sparse data",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16448",
+          "state": "closed"
+        },
+        {
+          "title": "Make standard scaler compatible to Array API",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/27113",
+          "state": "closed"
+        },
+        {
+          "title": "IncrementalPCA error",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/14851",
+          "state": "closed"
+        },
+        {
+          "title": "Consolidate _incremental_weighted_mean_and_var into _incremental_mean_and_var (Issue18573)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19422",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16066",
+          "state": "closed"
+        },
+        {
+          "title": "Incremental weighted mean and var",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/15798",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Release 0.21.3",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/14188",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] GSoC 2014: Standard Extreme Learning Machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3306",
+          "state": "closed"
+        },
+        {
+          "title": "n_jobs in GridSearchCV issue (again in 0.18.1)",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/9264",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Multi-layer perceptron (MLP)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/2120",
+          "state": "closed"
+        },
+        {
+          "title": "Added Restricted Boltzmann machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1200",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn partial_fit missing values batch entirely nan",
+      "kind": "issues",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "[MRG] GSoC 2014: Standard Extreme Learning Machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3306",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Locality Sensitive Hashing for approximate nearest neighbor search(GSoC)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/3304",
+          "state": "closed"
+        },
+        {
+          "title": "Added Restricted Boltzmann machines",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/1200",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn _incremental_mean_and_var committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn StandardScaler partial_fit committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

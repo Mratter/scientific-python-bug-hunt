@@ -1,0 +1,149 @@
+{
+  "target": "scikit-learn",
+  "track": "release",
+  "suite": "scikit_learn2",
+  "only": null,
+  "at": "2026-11-28T04:28:35.211622+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "cloudpickle": "3.1.3",
+      "hypothesis": "6.135.0",
+      "joblib": "1.6.0",
+      "mpmath": "1.4.1",
+      "narwhals": "2.29.0",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "sortedcontainers": "2.4.0",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "onehot_roundtrip",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "validation.py:1122",
+          "error": [
+            "ValueError",
+            "Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required."
+          ],
+          "minimal": [
+            "Falsifying example: onehot_roundtrip(\n    # The test sometimes passed when commented parts were varied together.\n    rows=[('a', 1.0)],\n    drop='first',\n    min_frequency=None,  # or any other generated value\n    max_categories=None,  # or any other generated value\n    sparse_output=False,  # or any other generated value\n)",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\utils\\validation.py:1122",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\utils\\validation.py:1123"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "ordinal_roundtrip",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scikit_learn2.py:82",
+          "error": [
+            "AssertionError",
+            ""
+          ],
+          "minimal": [
+            "Falsifying example: ordinal_roundtrip(\n    # The test always failed when commented parts were varied together.\n    rows=[('a', 1.0), ('a', 2.0), ('a', nan)],\n    min_frequency=None,  # or any other generated value\n    max_categories=2,\n    encoded_missing=nan,  # or any other generated value\n)",
+            "column 0 row 0: X='a' code=np.float64(0.0) back='a' infrequent=None",
+            "column 0 row 1: X='a' code=np.float64(0.0) back='a' infrequent=None",
+            "column 0 row 2: X='a' code=np.float64(0.0) back='a' infrequent=None",
+            "column 1 row 0: X=1.0 code=np.float64(1.0) back=nan infrequent=array([1.0], dtype=object)",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:400",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\sklearn\\preprocessing\\_encoders.py:461"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "partial_fit_equals_fit",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scikit_learn2.py:25",
+          "error": [
+            "AssertionError",
+            "StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]"
+          ],
+          "minimal": [
+            "Falsifying example: partial_fit_equals_fit(\n    # The test always failed when commented parts were varied together.\n    rows=[[-3.0, -3.0], [-3.0, nan]],\n    chunks=2,\n    weighted=False,  # or any other generated value\n    name='StandardScaler',  # or any other generated value\n)",
+            "StandardScaler.mean_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([-3., -3.]) expected=array([-3., -3.])",
+            "StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]: got=array([ 0., nan]) expected=array([0., 0.])",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1096",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1097",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1106",
+            "        E:\\Flagships\\bughunt\\.envs\\scikit-learn-release\\Lib\\site-packages\\numpy\\_core\\arrayprint.py:1107"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "kbins_weights_equal_repetition",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scikit_learn2.py:24",
+          "error": [
+            "AssertionError",
+            "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: shape (1,) != (2,)"
+          ],
+          "minimal": [
+            "Falsifying example: kbins_weights_equal_repetition(\n    values=[-2.0, -2.0, 0.0],\n    data=data(...),\n    strategy='quantile',\n    n_bins=2,  # or any other generated value\n)",
+            "Draw 1: [0, 0, 2]",
+            "KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: got=array([0.]) expected=array([-inf,  inf])"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "top_k_accuracy_matches_definition",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "dcg_ndcg_match_definition",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scikit_learn2.py:25",
+          "error": [
+            "AssertionError",
+            "dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]"
+          ],
+          "minimal": [
+            "Falsifying example: dcg_ndcg_match_definition(\n    n=2,  # or any other generated value\n    data=data(...),\n    k=None,  # or any other generated value\n    ignore_ties=True,\n)",
+            "Draw 1: [0.0, 1.0]",
+            "Draw 2: [0.0, 0.0]",
+            "dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]: got=1.0 expected=0.6309297535714575"
+          ]
+        }
+      ],
+      "skipped": null
+    }
+  ]
+}

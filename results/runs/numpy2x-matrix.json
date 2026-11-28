@@ -1,0 +1,26 @@
+{
+  "target": "numpy",
+  "suite": "numpy2x",
+  "only": null,
+  "at": "2026-11-28T04:11:15.887843+00:00",
+  "versions": {
+    "release": "2.5.5",
+    "dev": "2.6.0.dev0"
+  },
+  "properties": [
+    "bitwise_count_matches_int",
+    "cumulative_matches_cumsum",
+    "isin_kinds_match_membership",
+    "sort_kinds_agree",
+    "trapezoid_matches_formula",
+    "unique_functions_agree",
+    "vecdot_matvec_vecmat_match_einsum",
+    "vector_norm_matches_formula",
+    "weighted_quantile_matches_repetition"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": []
+}

@@ -1,0 +1,121 @@
+{
+  "at": "2026-11-28T04:32:42.346705+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform IndexError",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX OrdinalEncoder.inverse_transform with infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35158",
+          "state": "closed"
+        },
+        {
+          "title": "OrdinalEncoder fails inverse_transform with np.nan as ",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/24082",
+          "state": "closed"
+        },
+        {
+          "title": "FIX Error for sparse matrix in OrdinalEncoder.inverse_transform",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19879",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] Handle missing values in OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12045",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform missing infrequent",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "OrdinalEncoder.inverse_transform swaps infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35155",
+          "state": "closed"
+        },
+        {
+          "title": "FIX OrdinalEncoder.inverse_transform with infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35158",
+          "state": "closed"
+        },
+        {
+          "title": "FEA add 'infrequent_if_exist' handle_unknown option to OrdinalEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/31910",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] allow unknowns in OrdinalEncoder transform",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16959",
+          "state": "closed"
+        },
+        {
+          "title": "[WIP] OrdinalEncoder functionality for unknown categories when transforming",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/13808",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform wrong nan",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "OrdinalEncoder.inverse_transform swaps infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35155",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG + 1] ENH: new CategoricalEncoder class",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/9151",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder max_categories inverse_transform",
+      "kind": "issues",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn infrequent_sklearn nan inverse_transform",
+      "kind": "issues",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "OrdinalEncoder.inverse_transform swaps infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35155",
+          "state": "closed"
+        },
+        {
+          "title": "FIX OrdinalEncoder.inverse_transform with infrequent and missing values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35158",
+          "state": "closed"
+        },
+        {
+          "title": "ENH Adds infrequent categories to OneHotEncoder",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/16018",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn OrdinalEncoder inverse_transform committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

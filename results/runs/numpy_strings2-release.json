@@ -1,0 +1,115 @@
+{
+  "target": "numpy",
+  "track": "release",
+  "suite": "numpy_strings2",
+  "only": null,
+  "at": "2026-11-28T04:12:10.698868+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "hypothesis": "6.135.0",
+      "mpmath": "1.4.1",
+      "numpy": "2.5.5",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "bytes_unary",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "bytes_search",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "bytes_replace",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "bytes_padding",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "bytes_partition",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "translate_matches_str",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy_strings2.py:33",
+          "error": [
+            "AssertionError",
+            "translate({97: 'SS'}) differs from the Python method"
+          ],
+          "minimal": [
+            "Falsifying example: translate_matches_str(\n    values=['a'],\n    kind='U',\n    table={97: 'SS'},\n)",
+            "translate({97: 'SS'}): got=['S'] expected=['SS'] input=['a']"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "mod_matches_percent",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_numpy_strings2.py:33",
+          "error": [
+            "AssertionError",
+            "mod(0) differs from the Python method"
+          ],
+          "minimal": [
+            "Falsifying example: mod_matches_percent(\n    fmts=['%c'],\n    kind='T',  # or any other generated value\n    value=0,\n)",
+            "mod(0): got=[''] expected=['\\x00'] input=['%c']"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "mixed_dtype_arguments",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "multiply_matches_str",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "cast_to_number_matches_python",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    }
+  ]
+}

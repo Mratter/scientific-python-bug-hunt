@@ -1,0 +1,235 @@
+{
+  "at": "2026-11-28T04:30:03.344481+00:00",
+  "searches": [
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer sample_weight zero",
+      "kind": "issues",
+      "total": 18,
+      "complete": true,
+      "matches": [
+        {
+          "title": "List of estimators with known incorrect handling of `sample_weight`",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/16298",
+          "state": "open"
+        },
+        {
+          "title": "KBinsDiscretizer raises NumPy reduction error for all-zero sample weights",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35435",
+          "state": "closed"
+        },
+        {
+          "title": "FEA add newton-lsmr solver to LogisticRegression and GLMs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25462",
+          "state": "open"
+        },
+        {
+          "title": "ENH Add Friedman's H-squared",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28375",
+          "state": "open"
+        },
+        {
+          "title": "BaggingClassifier vs LinearSVC training slow",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/14191",
+          "state": "open"
+        },
+        {
+          "title": "Quantile transformer sample weight",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32761",
+          "state": "closed"
+        },
+        {
+          "title": "Added sample weight handling to BinMapper under HGBT",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29641",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] new K-means implementation for improved performances",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11950",
+          "state": "closed"
+        },
+        {
+          "title": "FEA add Cholesky based Newton solver to GLMs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/23314",
+          "state": "closed"
+        },
+        {
+          "title": "Fix sample weight passing in `KBinsDiscretizer`",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29907",
+          "state": "closed"
+        },
+        {
+          "title": "ENH migrate GLMs / TweedieRegressor to linear loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/22548",
+          "state": "closed"
+        },
+        {
+          "title": "MNT  `_weighted_percentile` supports np.nan values",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29034",
+          "state": "closed"
+        },
+        {
+          "title": "Refactor check_sample_weights_invariance into a more general repetition/reweighting equivalence check",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29818",
+          "state": "closed"
+        },
+        {
+          "title": "ENH multiclass/multinomial newton cholesky for LogisticRegression",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/28840",
+          "state": "closed"
+        },
+        {
+          "title": "ENH add support for sample_weight in KBinsDiscretizer(strategy=\"quantile\")",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/24935",
+          "state": "closed"
+        },
+        {
+          "title": "ENH add support for sample_weight in KBinsDiscretizer(strategy=\"quantile\") ",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/22048",
+          "state": "closed"
+        },
+        {
+          "title": "Release 1.2.1",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/25442",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer zero weight constant feature",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX Keep the top bin of KBinsDiscretizer when quantiles tie at the max",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35368",
+          "state": "closed"
+        },
+        {
+          "title": "FEA Add support for missing values in tree estimators with `criterion=\"absolute_error\"` by greatly simplifying the logic",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/32119",
+          "state": "closed"
+        },
+        {
+          "title": "ENH migrate GLMs / TweedieRegressor to linear loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/22548",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG] Unary encoder -- continued",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/12893",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer quantile sample_weight bin_edges",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "Fix sample weight passing in `KBinsDiscretizer`",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/29907",
+          "state": "closed"
+        },
+        {
+          "title": "Incorrect sample weight handling in `KBinsDiscretizer`",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/29906",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer n_bins_ 0",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "KBinsDiscretizer can produce zero bins for near-constant features, causing IndexError",
+          "url": "https://github.com/scikit-learn/scikit-learn/issues/35300",
+          "state": "closed"
+        },
+        {
+          "title": "FIX Keep the top bin of KBinsDiscretizer when quantiles tie at the max",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/35368",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Add fixed width discretization to scikit-learn",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/7668",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+2] Implement two non-uniform strategies for KBinsDiscretizer (discrete branch)",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/11272",
+          "state": "closed"
+        },
+        {
+          "title": "[MRG+1] discrete branch: add encoding option to KBinsDiscretizer",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/9647",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer sample_weight constant",
+      "kind": "issues",
+      "total": 4,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX use averaged inverted CDF in weighted DummyRegressor median",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/34776",
+          "state": "open"
+        },
+        {
+          "title": "FEA add Cholesky based Newton solver to GLMs",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/23314",
+          "state": "closed"
+        },
+        {
+          "title": "ENH migrate GLMs / TweedieRegressor to linear loss",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/22548",
+          "state": "closed"
+        },
+        {
+          "title": "Release 0.24.2",
+          "url": "https://github.com/scikit-learn/scikit-learn/pull/19954",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scikit-learn/scikit-learn KBinsDiscretizer committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 3,
+      "complete": true,
+      "matches": [
+        {
+          "title": "FIX Keep the top bin of KBinsDiscretizer when quantiles tie at the max (#35368)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/19ca9c861a7adb948a19484337159a748feede54"
+        },
+        {
+          "title": "MNT Clean-up deprecations for 1.9: quantile_method in KBinsDiscretizer (2) (#33828)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/199b55ec0620e2ddd034a75ac0ebd5f4e5e9c946"
+        },
+        {
+          "title": "MNT Clean-up deprecations for 1.9: default quantile_method of KBinsDiscretizer (#33763)",
+          "url": "https://github.com/scikit-learn/scikit-learn/commit/7b6d1bd554f1c4b9f3a61b8e2aaeb8b53f8e2a2c"
+        }
+      ]
+    }
+  ]
+}

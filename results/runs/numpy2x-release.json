@@ -1,0 +1,84 @@
+{
+  "target": "numpy",
+  "track": "release",
+  "suite": "numpy2x",
+  "only": null,
+  "at": "2026-11-28T04:11:11.350401+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "hypothesis": "6.135.0",
+      "mpmath": "1.4.1",
+      "numpy": "2.5.5",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "isin_kinds_match_membership",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "unique_functions_agree",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "cumulative_matches_cumsum",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "vecdot_matvec_vecmat_match_einsum",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "weighted_quantile_matches_repetition",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "vector_norm_matches_formula",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "bitwise_count_matches_int",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "trapezoid_matches_formula",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "sort_kinds_agree",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    }
+  ]
+}

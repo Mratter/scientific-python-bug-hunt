@@ -1,0 +1,503 @@
+{
+  "at": "2026-11-28T04:17:02.718239+00:00",
+  "searches": [
+    {
+      "query": "repo:scipy/scipy coo_array matmul scalar",
+      "kind": "issues",
+      "total": 5,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: sparse: coo_array of shape (1, n) @ vector returns a 0-d result instead of shape (1,)",
+          "url": "https://github.com/scipy/scipy/issues/26856",
+          "state": "open"
+        },
+        {
+          "title": "BUG: sparse: `np.dot` gives element-wise multiplication for sparse arrays",
+          "url": "https://github.com/scipy/scipy/issues/18938",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add 1d support to dok format and update coo-1d code. Add tests.",
+          "url": "https://github.com/scipy/scipy/pull/19688",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy coo_array @ vector shape",
+      "kind": "issues",
+      "total": 11,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: sparse: coo_array of shape (1, n) @ vector returns a 0-d result instead of shape (1,)",
+          "url": "https://github.com/scipy/scipy/issues/26856",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: N-dimensional COO arrays",
+          "url": "https://github.com/scipy/scipy/issues/21169",
+          "state": "open"
+        },
+        {
+          "title": "ENH: stats: multivariate Wasserstein distance/EMD",
+          "url": "https://github.com/scipy/scipy/pull/17473",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: COO sparse array does not save/load correctly for >2D",
+          "url": "https://github.com/scipy/scipy/issues/23605",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: spatial.HalfspaceIntersection: raise on non-feasible half space",
+          "url": "https://github.com/scipy/scipy/pull/20035",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: extend COO arrays to n-dimensions",
+          "url": "https://github.com/scipy/scipy/pull/21197",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Wrong attributes when multiplying sparse array with dense vector",
+          "url": "https://github.com/scipy/scipy/issues/19477",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: scipy.sparse.linalg.norm does not work on sparse arrays",
+          "url": "https://github.com/scipy/scipy/issues/16031",
+          "state": "closed"
+        },
+        {
+          "title": "Add an array API to scipy.sparse",
+          "url": "https://github.com/scipy/scipy/pull/14822",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy coo matvec scalar 1-D",
+      "kind": "issues",
+      "total": 7,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: sparse: add nD support for element-wise and reduction operations",
+          "url": "https://github.com/scipy/scipy/pull/21613",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse.linalg.LinearOperator: adding `__linop_priority__`",
+          "url": "https://github.com/scipy/scipy/issues/24613",
+          "state": "open"
+        },
+        {
+          "title": "TST: sparse.linalg: prepare `test_iterative` for batching ",
+          "url": "https://github.com/scipy/scipy/pull/24745",
+          "state": "closed"
+        },
+        {
+          "title": "ENH/DEP: sparse.linalg.LinearOperator: n-D batch support",
+          "url": "https://github.com/scipy/scipy/pull/23836",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: vectorize scipy.fft for more CPU architectures",
+          "url": "https://github.com/scipy/scipy/issues/10463",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy coo_array dot returns scalar",
+      "kind": "issues",
+      "total": 2,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "Add an array API to scipy.sparse",
+          "url": "https://github.com/scipy/scipy/pull/14822",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy sparse array matvec single row shape",
+      "kind": "issues",
+      "total": 12,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BENCH: sparse.linalg.cg: benchmarks via SAPS",
+          "url": "https://github.com/scipy/scipy/issues/26217",
+          "state": "open"
+        },
+        {
+          "title": "ENH: linalg: randomized svd and eigh decomposition (faster but approximate)",
+          "url": "https://github.com/scipy/scipy/issues/23145",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: add nD support for element-wise and reduction operations",
+          "url": "https://github.com/scipy/scipy/pull/21613",
+          "state": "open"
+        },
+        {
+          "title": "ENH: Parallelize CSR (sparse matrix) methods",
+          "url": "https://github.com/scipy/scipy/pull/19717",
+          "state": "open"
+        },
+        {
+          "title": "TST: sparse.linalg: prepare `test_iterative` for batching ",
+          "url": "https://github.com/scipy/scipy/pull/24745",
+          "state": "closed"
+        },
+        {
+          "title": "ENH/DEP: sparse.linalg.LinearOperator: n-D batch support",
+          "url": "https://github.com/scipy/scipy/pull/23836",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: refactor 2-D COO sparse-dense matrix-matrix multiplication",
+          "url": "https://github.com/scipy/scipy/pull/21240",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: extend COO arrays to n-dimensions",
+          "url": "https://github.com/scipy/scipy/pull/21197",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "Test failures with Intel compilers",
+          "url": "https://github.com/scipy/scipy/issues/17075",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: add fast toeplitz matrix multiplication using FFT",
+          "url": "https://github.com/scipy/scipy/pull/11346",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy coo_array (1, n)",
+      "kind": "issues",
+      "total": 25,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: sparse: coo_array of shape (1, n) @ vector returns a 0-d result instead of shape (1,)",
+          "url": "https://github.com/scipy/scipy/issues/26856",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: N-dimensional COO arrays",
+          "url": "https://github.com/scipy/scipy/issues/21169",
+          "state": "open"
+        },
+        {
+          "title": "BUG: sparse: `np.dot` gives element-wise multiplication for sparse arrays",
+          "url": "https://github.com/scipy/scipy/issues/18938",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: New nD sparse array functions",
+          "url": "https://github.com/scipy/scipy/issues/21923",
+          "state": "open"
+        },
+        {
+          "title": "BUG: sparse: fix zeroslike typo in COO assignment broadcast",
+          "url": "https://github.com/scipy/scipy/pull/25996",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: sparse: fix zeroslike typo in COO assignment broadcast",
+          "url": "https://github.com/scipy/scipy/pull/25994",
+          "state": "closed"
+        },
+        {
+          "title": "DEP: spatial: kdtree deprecation warnings for output_type values ",
+          "url": "https://github.com/scipy/scipy/pull/25937",
+          "state": "closed"
+        },
+        {
+          "title": "QUERY: sparse.coo_array.tocsc does not pass copy to self._coo_to_compressed",
+          "url": "https://github.com/scipy/scipy/issues/24676",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: implement `matrix_transpose` and `.mT`",
+          "url": "https://github.com/scipy/scipy/pull/24157",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: CI failures with new `pydata/sparse` release",
+          "url": "https://github.com/scipy/scipy/issues/24629",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: stats: multivariate Wasserstein distance/EMD",
+          "url": "https://github.com/scipy/scipy/pull/17473",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: sparse: nD sparse save_npz and load_npz",
+          "url": "https://github.com/scipy/scipy/pull/23465",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: SciPy 1.17.0 release notes",
+          "url": "https://github.com/scipy/scipy/pull/24100",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: Invalid example under sparse.coo_array.tensordot",
+          "url": "https://github.com/scipy/scipy/issues/23049",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: extend COO arrays to n-dimensions",
+          "url": "https://github.com/scipy/scipy/pull/21197",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "BUG/DOC: sparse: ND COO unexpected behaviour 1.15.0rc1",
+          "url": "https://github.com/scipy/scipy/issues/22112",
+          "state": "closed"
+        },
+        {
+          "title": "MAINT: sparse: Fix 3 code typos that are minor bugs, add tests",
+          "url": "https://github.com/scipy/scipy/pull/20274",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: csr_array can no longer be initialized with 1D array",
+          "url": "https://github.com/scipy/scipy/issues/20415",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: sparse.linalg: Segfault in `arpack` with `ifx`",
+          "url": "https://github.com/scipy/scipy/issues/20728",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "DOC: sparse: update sparse portion of roadmap.rst and roadmap-detailed.rst",
+          "url": "https://github.com/scipy/scipy/pull/19941",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: Add `fast_matrix_market` to scipy.io",
+          "url": "https://github.com/scipy/scipy/pull/18631",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: change sparse dok from subclass of dict to have attribute dict",
+          "url": "https://github.com/scipy/scipy/pull/18929",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: Tests fail due to DeprecationWarning on imp",
+          "url": "https://github.com/scipy/scipy/issues/18912",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy _matmul_vector coo",
+      "kind": "issues",
+      "total": 6,
+      "complete": true,
+      "matches": [
+        {
+          "title": "BUG: sparse: coo_array of shape (1, n) @ vector returns a 0-d result instead of shape (1,)",
+          "url": "https://github.com/scipy/scipy/issues/26856",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: N-dimensional COO arrays",
+          "url": "https://github.com/scipy/scipy/issues/21169",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: add nD support for element-wise and reduction operations",
+          "url": "https://github.com/scipy/scipy/pull/21613",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse.linalg: add fast path for matvec of a CSR array",
+          "url": "https://github.com/scipy/scipy/pull/23790",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: extend COO arrays to n-dimensions",
+          "url": "https://github.com/scipy/scipy/pull/21197",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy sparse coo matvec result shape",
+      "kind": "issues",
+      "total": 16,
+      "complete": true,
+      "matches": [
+        {
+          "title": "ENH: sparse: N-dimensional COO arrays",
+          "url": "https://github.com/scipy/scipy/issues/21169",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse: add nD support for element-wise and reduction operations",
+          "url": "https://github.com/scipy/scipy/pull/21613",
+          "state": "open"
+        },
+        {
+          "title": "ENH: sparse.linalg.LinearOperator: adding `__linop_priority__`",
+          "url": "https://github.com/scipy/scipy/issues/24613",
+          "state": "open"
+        },
+        {
+          "title": "ENH: Parallelize CSR (sparse matrix) methods",
+          "url": "https://github.com/scipy/scipy/pull/19717",
+          "state": "open"
+        },
+        {
+          "title": "ENH: array-api for sparse arrays (as much as possible)",
+          "url": "https://github.com/scipy/scipy/issues/18915",
+          "state": "open"
+        },
+        {
+          "title": "TST: sparse.linalg: prepare `test_iterative` for batching ",
+          "url": "https://github.com/scipy/scipy/pull/24745",
+          "state": "closed"
+        },
+        {
+          "title": "ENH/DEP: sparse.linalg.LinearOperator: n-D batch support",
+          "url": "https://github.com/scipy/scipy/pull/23836",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: refactor 2-D COO sparse-dense matrix-matrix multiplication",
+          "url": "https://github.com/scipy/scipy/pull/21240",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: extend COO arrays to n-dimensions",
+          "url": "https://github.com/scipy/scipy/pull/21197",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Add nD COO support for matmul, dot and tensordot",
+          "url": "https://github.com/scipy/scipy/pull/21435",
+          "state": "closed"
+        },
+        {
+          "title": "TST: sparse: Prepare `test_base.py` tests to work for sparray or spmatrix classes",
+          "url": "https://github.com/scipy/scipy/pull/20894",
+          "state": "closed"
+        },
+        {
+          "title": "BUG: sparse: Two new XSLOW test failures",
+          "url": "https://github.com/scipy/scipy/issues/21144",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: sparse: Generalize coo_array to support 1d shapes",
+          "url": "https://github.com/scipy/scipy/pull/18530",
+          "state": "closed"
+        },
+        {
+          "title": "Support LinearOperator in expm_multiply",
+          "url": "https://github.com/scipy/scipy/pull/14143",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: vectorize scipy.fft for more CPU architectures",
+          "url": "https://github.com/scipy/scipy/issues/10463",
+          "state": "closed"
+        },
+        {
+          "title": "ENH: avoid unnecessary array copies in matrix product",
+          "url": "https://github.com/scipy/scipy/pull/11478",
+          "state": "closed"
+        }
+      ]
+    },
+    {
+      "query": "repo:scipy/scipy coo matvec committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    },
+    {
+      "query": "repo:scipy/scipy coo _matmul_vector committer-date:>=2025-11-28",
+      "kind": "commits",
+      "total": 0,
+      "complete": true,
+      "matches": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "target": "numpy",
+  "suite": "numpy_strings2",
+  "only": null,
+  "at": "2026-11-28T04:12:16.906535+00:00",
+  "versions": {
+    "release": "2.5.5",
+    "dev": "2.6.0.dev0"
+  },
+  "properties": [
+    "bytes_padding",
+    "bytes_partition",
+    "bytes_replace",
+    "bytes_search",
+    "bytes_unary",
+    "cast_to_number_matches_python",
+    "mixed_dtype_arguments",
+    "mod_matches_percent",
+    "multiply_matches_str",
+    "translate_matches_str"
+  ],
+  "exit_codes": {
+    "release": 0,
+    "dev": 0
+  },
+  "failures": [
+    {
+      "signature": "mod_matches_percent | AssertionError | cases_numpy_strings2.py:33",
+      "both": true,
+      "property": "mod_matches_percent",
+      "error": [
+        "AssertionError",
+        "mod(0) differs from the Python method"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: mod_matches_percent(\n    fmts=['%c'],\n    kind='T',  # or any other generated value\n    value=0,\n)",
+          "mod(0): got=[''] expected=['\\x00'] input=['%c']"
+        ],
+        "dev": [
+          "Falsifying example: mod_matches_percent(\n    fmts=['%c'],\n    kind='T',  # or any other generated value\n    value=0,\n)",
+          "mod(0): got=[''] expected=['\\x00'] input=['%c']"
+        ]
+      }
+    },
+    {
+      "signature": "translate_matches_str | AssertionError | cases_numpy_strings2.py:33",
+      "both": true,
+      "property": "translate_matches_str",
+      "error": [
+        "AssertionError",
+        "translate({97: 'SS'}) differs from the Python method"
+      ],
+      "tracks": {
+        "release": [
+          "Falsifying example: translate_matches_str(\n    values=['a'],\n    kind='U',\n    table={97: 'SS'},\n)",
+          "translate({97: 'SS'}): got=['S'] expected=['SS'] input=['a']"
+        ],
+        "dev": [
+          "Falsifying example: translate_matches_str(\n    values=['a'],\n    kind='U',\n    table={97: 'SS'},\n)",
+          "translate({97: 'SS'}): got=['S'] expected=['SS'] input=['a']"
+        ]
+      }
+    }
+  ]
+}

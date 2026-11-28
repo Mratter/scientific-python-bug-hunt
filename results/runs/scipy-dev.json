@@ -1,0 +1,157 @@
+{
+  "target": "scipy",
+  "track": "dev",
+  "suite": "scipy",
+  "only": null,
+  "at": "2026-11-28T04:28:25.172197+00:00",
+  "exit_code": 0,
+  "environment": {
+    "event": "environment",
+    "python": "3.12.13",
+    "packages": {
+      "attrs": "26.1.0",
+      "hypothesis": "6.135.0",
+      "mpmath": "1.4.1",
+      "numpy": "2.6.0.dev0",
+      "scipy": "2.0.0.dev0",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "properties": [
+    {
+      "event": "result",
+      "name": "sparse_reductions_match_dense",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "sparse_minmax_nonfinite",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "sparse_binary_match_dense",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "sparse_scalar_ops_match_dense",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "sparse_indexing_matches_dense",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "nd_coo_matches_numpy",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scipy.py:47",
+          "error": [
+            "AssertionError",
+            "coo nd @ vector: shape () != (1,)"
+          ],
+          "minimal": [
+            "coo nd add: got=array([[0.]]) expected=array([[0.]])",
+            "coo nd multiply: got=array([[0.]]) expected=array([[0.]])",
+            "Draw 4: [0.0]",
+            "coo nd @ vector: got=array(0.) expected=array([0.])",
+            "Explanation:",
+            "    These lines were always and only run by failing examples:",
+            "        E:\\Flagships\\bughunt\\.envs\\scipy-dev\\Lib\\site-packages\\scipy\\sparse\\_base.py:893",
+            "        E:\\Flagships\\bughunt\\.envs\\scipy-dev\\Lib\\site-packages\\scipy\\sparse\\_coo.py:107",
+            "        E:\\Flagships\\bughunt\\.envs\\scipy-dev\\Lib\\site-packages\\scipy\\sparse\\_coo.py:108",
+            "        E:\\Flagships\\bughunt\\.envs\\scipy-dev\\Lib\\site-packages\\scipy\\sparse\\_coo.py:308",
+            "        E:\\Flagships\\bughunt\\.envs\\scipy-dev\\Lib\\site-packages\\scipy\\sparse\\_coo.py:309",
+            "        (and 5 more with settings.verbosity >= verbose)"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "derivative_matches_analytic",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "tanhsinh_matches_analytic",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "nsum_matches_closed_form",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "cumulative_simpson_exact_on_quadratics",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "new_distributions_match_old",
+      "kind": "hypothesis",
+      "failures": [
+        {
+          "site": "cases_scipy.py:289",
+          "error": [
+            "AssertionError",
+            "skewness"
+          ],
+          "minimal": [
+            "uniform(2.352846061384186,0.109375).ccdf(x=0.0, y=0.0, p=0.5) -> np.float64(1.0); old np.float64(1.0)",
+            "uniform(2.352846061384186,0.109375).logcdf(x=0.0, y=0.0, p=0.5) -> np.float64(-inf); old np.float64(-inf)",
+            "uniform(2.352846061384186,0.109375).logccdf(x=0.0, y=0.0, p=0.5) -> np.float64(0.0); old np.float64(0.0)",
+            "uniform(2.352846061384186,0.109375).icdf(x=0.0, y=0.0, p=0.5) -> np.float64(2.407533561384186); old np.float64(2.407533561384186)",
+            "uniform(2.352846061384186,0.109375).iccdf(x=0.0, y=0.0, p=0.5) -> np.float64(2.407533561384186); old np.float64(2.407533561384186)",
+            "uniform(2.352846061384186,0.109375).ilogcdf(x=0.0, y=0.0, p=0.5) -> np.float64(2.407533561384186); old np.float64(2.407533561384186)",
+            "uniform(2.352846061384186,0.109375).mean(x=0.0, y=0.0, p=0.5) -> np.float64(2.4075335613841884); old np.float64(2.407533561384186)",
+            "uniform(2.352846061384186,0.109375).variance(x=0.0, y=0.0, p=0.5) -> np.float64(0.0009969075520833333); old np.float64(0.0009969075520833333)",
+            "uniform(2.352846061384186,0.109375).std(x=0.0, y=0.0, p=0.5) -> np.float64(0.03157384284630766); old np.float64(0.03157384284630766)",
+            "uniform(2.352846061384186,0.109375).median(x=0.0, y=0.0, p=0.5) -> np.float64(2.407533561384186); old np.float64(2.407533561384186)",
+            "uniform(2.352846061384186,0.109375).entropy(x=0.0, y=0.0, p=0.5) -> np.float64(-2.2129729343043585); old np.float64(-2.2129729343043585)",
+            "uniform(2.352846061384186,0.109375).skewness(x=0.0, y=0.0, p=0.5) -> np.float64(1.241568153387885e-09); old np.float64(0.0)"
+          ]
+        }
+      ],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "transformed_distributions_match_reference",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    },
+    {
+      "event": "result",
+      "name": "binomial_matches_old",
+      "kind": "hypothesis",
+      "failures": [],
+      "skipped": null
+    }
+  ]
+}

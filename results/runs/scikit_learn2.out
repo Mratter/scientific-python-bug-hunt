@@ -1,0 +1,9 @@
+scikit-learn release [('onehot_roundtrip', 1), ('ordinal_roundtrip', 1), ('partial_fit_equals_fit', 1), ('kbins_weights_equal_repetition', 1), ('top_k_accuracy_matches_definition', 0), ('dcg_ndcg_match_definition', 1)] 
+scikit-learn dev [('onehot_roundtrip', 1), ('ordinal_roundtrip', 1), ('partial_fit_equals_fit', 1), ('kbins_weights_equal_repetition', 1), ('top_k_accuracy_matches_definition', 0), ('dcg_ndcg_match_definition', 1)] 
+   BOTH dcg_ndcg_match_definition | AssertionError | cases_scikit_learn2.py:25 :: dcg k=None ties=True rel=[0.0, 1.0] score=[0.0, 0.0]
+   ONE  kbins_weights_equal_repetition | AssertionError | cases_scikit_learn2.py:24 :: KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]: shape (1,) != (2,)
+   ONE  kbins_weights_equal_repetition | AssertionError | cases_scikit_learn2.py:25 :: KBins(quantile, 2) edges, weights=[0, 0, 2] X=[-2.0, -2.0, 0.0]
+   ONE  onehot_roundtrip | ValueError | validation.py:1115 :: Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required.
+   ONE  onehot_roundtrip | ValueError | validation.py:1122 :: Found array with 0 feature(s) (shape=(1, 0)) while a minimum of 1 is required.
+   BOTH ordinal_roundtrip | AssertionError | cases_scikit_learn2.py:82 :: 
+   BOTH partial_fit_equals_fit | AssertionError | cases_scikit_learn2.py:25 :: StandardScaler.var_ chunks=2 weighted=False X=[[-3.0, -3.0], [-3.0, nan]]
