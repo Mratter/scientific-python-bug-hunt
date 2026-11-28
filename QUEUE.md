@@ -19,8 +19,8 @@ Tallies (from `scripts/check.ps1`, in `results/check.json`, output in
 | of which merged into another finding or under upstream discussion | 0 | 2 | 2 |
 
 Round two also extended the round-one NumPy finding (item 5) with `np.strings.translate`.
-The report files of round two are `report.txt`, because the agent's file tool refused new
-`.md` files; `scripts/check.py` accepts either.
+The orchestrator reran every queued `repro.py` on both builds on 27 November 2026 and
+repeated a handful of tracker searches; all five still fail as described.
 
 ## 1. scikit-learn: `SimpleImputer(strategy="constant")` drops sparse features that are not empty (queued)
 
@@ -89,7 +89,11 @@ The report files of round two are `report.txt`, because the agent's file tool re
 - **Patch:** partial on purpose: uses `labels` when given, with a regression test. The
   `labels=None` single-class case needs a maintainer decision and is described, not
   patched.
-- **Confidence:** high with `labels`, medium without. **Impact:** low to moderate.
+- **Confidence:** medium. The value is plainly wrong, but the docstring says of `labels`
+  "Used in multiclass hinge loss", so a maintainer may answer that the binary branch is
+  documented as ignoring it and that a single-class `y_true` is degenerate input. The
+  better argument is the weight check in `repro.py`: the same two rows give 1.0 when a
+  third row with weight 0 is present. **Impact:** low to moderate. File this one last.
 - **Policy:** as item 1.
 
 ## 5. NumPy: `np.strings` case functions silently truncate (queued)

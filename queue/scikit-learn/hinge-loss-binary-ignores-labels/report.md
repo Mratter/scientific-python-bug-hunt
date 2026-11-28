@@ -51,7 +51,11 @@ maintainers (raise, warn, or read +1 as positive). Say this in the issue.
 
 CONFIDENCE
 
-High for the labels case (the argument is silently ignored and the result is wrong).
-Medium for the labels=None case (clearly surprising, but the fix is a judgment call).
+Medium overall (orchestrator's reading, 27 November 2026). The value is wrong and the
+argument is silently ignored, but the docstring's line for `labels` ends "Used in
+multiclass hinge loss.", so a maintainer may answer that the binary branch is documented
+as ignoring it and that a single-class y_true is degenerate input. Lead with the weight
+check: the same two rows score 1.0 when a third row with weight 0 is present, and 1.5
+when it is absent. The labels=None case is a judgment call for the maintainers.
 Impact is low to moderate: hinge_loss is used for evaluating linear SVM-style models, and
 per-batch or per-group evaluation can easily produce a group with one class.

@@ -17,7 +17,7 @@ The run files hold the last run after harness fixes; the failing runs that produ
 candidate were overwritten, so the evidence for each finding is its queue folder
 (`versions.json`) and its candidate file, not the run file.
 
-**Queued** (all with repro.py, versions.json from `scripts/verify.py`, dedup.json, report.txt,
+**Queued** (all with repro.py, versions.json from `scripts/verify.py`, dedup.json, report.md,
 fix.patch and patch-tests.txt):
 - `queue/scikit-learn/simpleimputer-constant-sparse-drops-feature/`
 - `queue/scipy/uniform-central-moments-cancellation/`
@@ -29,9 +29,9 @@ fix.patch and patch-tests.txt):
 
 **Decisions made without asking (recorded here as the brief requires):**
 - `.md` report files: the Write tool refused a new `report.md` once ("Subagents should return
-  findings as text"), so round-two reports are `report.txt`; editing existing `.md` files
-  (QUEUE.md, README.md, this file, the NumPy report.md) worked. `scripts/check.py` now accepts
-  `report.txt` in place of `report.md`. The tour is `docs/TOUR.txt`.
+  findings as text"), so the agent wrote round-two reports as `report.txt` and the tour as `docs/TOUR.txt`. The
+  orchestrator renamed them to `report.md`, `notes.md` and `docs/TOUR.md` afterwards.
+  `scripts/check.py` still accepts `report.txt` in place of `report.md`.
 - `results/candidates/ort-reducemax-nan.json` changed from uncertain to rejected (upstream
   duplicate, onnxruntime#34001) to match what QUEUE.md already said at the end of round one.
 - `np.strings.translate` truncation counted as a rejected candidate ("same root cause as a
@@ -54,7 +54,7 @@ scientific-python index were 25 November (NumPy, 13 MB, older than the main chan
 and 16 November (SciPy, identical to the installed one).
 
 **Next:**
-1. Owner: read the four report.txt files and decide what to file; place them as report.md.
+1. Owner: read the four new report.md files and decide what to file.
 2. When a NumPy nightly after 26 November and a SciPy nightly after 18 November exist, rerun
    `scripts/verify.py` for the NumPy finding and the SciPy finding and the truncate item.
 3. Areas probed briefly and clean, worth more examples: scipy.differentiate, tanhsinh, nsum,
