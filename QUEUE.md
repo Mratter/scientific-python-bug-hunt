@@ -25,7 +25,8 @@ sweep), which is a check that the generic properties work.
 
 Round two also extended the round-one NumPy finding (item 7) with `np.strings.translate`.
 The orchestrator reran every queued `repro.py` on both builds on 27 November 2026 and
-repeated a handful of tracker searches; all five still fail as described.
+repeated a handful of tracker searches; the five findings queued at that point still
+failed as described. All eight were rechecked against upstream main on 15 December 2026.
 
 ## 1. scikit-learn: `SimpleImputer(strategy="constant")` drops sparse features that are not empty (queued)
 

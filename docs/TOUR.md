@@ -86,8 +86,9 @@ support is far from zero. Patch: the closed form (0 for odd n, (ab/2)^n/(n+1) fo
 (3) scikit-learn OrdinalEncoder.inverse_transform writes into its argument. After
 inverse_transform(Z), the NaN (or chosen encoded_missing_value) entries of the caller's
 own Z have become the integer index of the missing category. A function that returns its
-result must not change its input unless documented; here a second inverse_transform(Z)
-even decodes differently. Cause: assignment through a view of X. Patch: np.where.
+result must not change its input unless documented. A second inverse_transform(Z) still
+returns the same values, so the harm is the silently changed array, not a wrong decode.
+Cause: assignment through a view of X. Patch: np.where.
 
 (4) scikit-learn hinge_loss, binary case, ignores labels. hinge_loss([1, 1], [-1, 2],
 labels=[-1, 1]) is 1.5; by the documented definition mean(max(0, 1 - y f)) it is
