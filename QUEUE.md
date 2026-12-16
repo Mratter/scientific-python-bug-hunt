@@ -52,7 +52,9 @@ repeated a handful of tracker searches; all five still fail as described.
   replaces the encoded missing value in the caller's `Z` (NaN or the chosen
   `encoded_missing_value`) with the missing category's index, in place.
 - **Why it counts:** transformers must not mutate their input and nothing documents it;
-  a second `inverse_transform(Z)` then decodes the row as a different category.
+  any later use of `Z` sees a code the encoder never produced (`[nan, 1.]` becomes
+  `[2., 1.]`). A second `inverse_transform(Z)` still returns the same values (checked on
+  1.9.1 on 15 December 2026), so the harm is the silently changed array, not a wrong decode.
 - **Evidence:** 1.9.1 and the nightly (file identical to main); 13 searches. A related
   bug in the same function (infrequent and missing swapped) was already reported as
   #35155 and is recorded as a duplicate.
